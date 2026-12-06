@@ -1,0 +1,105 @@
+name: macOS DMG
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  dmg:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: desktop/src-tauri -> target
+
+      - name: Require Apple Silicon runner
+        run: |
+          uname -m
+          test "$(uname -m)" = "arm64"
+
+      - name: Install dependencies
+        run: |
+          npm ci --omit=dev --no-audit --no-fund
+          npm ci --prefix desktop --no-audit --no-fund
+
+      - name: Generate icons
+        working-directory: desktop
+        run: npx tauri icon app-icon.svg
+
+      - name: Stage node resource
+        run: |
+          mkdir -p desktop/src-tauri/resources
+          cp "$(command -v node)" desktop/src-tauri/resources/node
+          chmod +x desktop/src-tauri/resources/node
+
+      - name: Build macOS app and DMG
+        working-directory: desktop
+        run: npx tauri build
+
+      - name: Verify bundle and bundled server
+        shell: bash
+        run: |
+          set -euo pipefail
+          APP="desktop/src-tauri/target/release/bundle/macos/DavX.app"
+          test -d "$APP" || { find desktop/src-tauri/target/release/bundle -maxdepth 3; exit 1; }
+          test -f "$APP/Contents/Resources/server/index.js"
+          test -x "$APP/Contents/Resources/node"
+          test -d "$APP/Contents/Resources/node_modules"
+          test -d "$APP/Contents/Resources/public"
+          test -f "$APP/Contents/Resources/package.json"
+          TMP="$(mktemp -d)"
+          PORT=18888 DAVX_HOST=127.0.0.1 DAVX_CONFIG="$TMP/config.json" DAVX_ROOT="$TMP/data" \
+            DAVX_USER=davx DAVX_PASS=davx "$APP/Contents/Resources/node" "$APP/Contents/Resources/server/index.js" \
+            >"$TMP/server.out" 2>"$TMP/server.err" &
+          PID=$!
+          ok=0
+          for _ in $(seq 1 40); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -u davx:davx -X PROPFIND -H 'Depth: 0' http://127.0.0.1:18888/dav/ || true)
+            if [ "$code" = "207" ]; then ok=1; break; fi
+            sleep 0.5
+          done
+          kill $PID 2>/dev/null || true
+          if [ "$ok" != "1" ]; then
+            echo "--- server.err ---"; cat "$TMP/server.err" || true
+            exit 1
+          fi
+          echo "bundled server PROPFIND 207"
+
+      - name: Package DMG
+        shell: bash
+        run: |
+          set -euo pipefail
+          VERSION="$(node -p "require('./desktop/src-tauri/tauri.conf.json').version")"
+          DMG_SRC="$(ls desktop/src-tauri/target/release/bundle/dmg/*.dmg | head -1)"
+          DMG="DavX-${VERSION}-macos-arm64.dmg"
+          cp "$DMG_SRC" "$DMG"
+          shasum -a 256 "$DMG" | tee "$DMG.sha256"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          echo "DMG=$DMG" >> "$GITHUB_ENV"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: DavX-macos-arm64
+          path: |
+            DavX-*-macos-arm64.dmg
+            DavX-*-macos-arm64.dmg.sha256
+
+      - name: Attach to release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release view "v$VERSION" >/dev/null
+          gh release upload "v$VERSION" "$DMG" "$DMG.sha256" --clobber

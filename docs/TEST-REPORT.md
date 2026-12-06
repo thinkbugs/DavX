@@ -2,7 +2,7 @@
 
 - 日期：2026-12-06
 - 环境：Windows 11 x64 / Node v24.22.1 / Rust 1.99 / VS BuildTools 18 / WebView2 158 / Tauri CLI 2.13
-- 结论：**264/264 PASS**（WebDAV 协议 28 + 控制面 API 32 + 设置 API 25 + 本机文件 15 + 远端本机文件通道 19 + 多账户权限 33 + 浏览器双节点 UI 34 + Windows 桌面客户端 41 + 重启链路 6 + 自动更新 31），页面无 console error；另有安装包安装/通知/更新真机演练通过
+- 结论：**266/266 PASS**（WebDAV 协议 28 + 控制面 API 32 + 设置 API 25 + 本机文件 15 + 远端本机文件通道 19 + 多账户权限 33 + 浏览器双节点 UI 34 + Windows 桌面客户端 41 + 重启链路 6 + 自动更新 33），页面无 console error；另有安装包安装/通知/更新真机演练通过
 - 端口说明：本机 8787 被 FileDrop 占用，浏览器节点使用 **8790**；未终止该进程
 
 ## 本轮架构变更
@@ -49,7 +49,7 @@ DAVX_BASE=http://127.0.0.1:8790 npm run test:ui  # 34 项 UI；测试会自行�
 
 cd desktop && node verify.mjs                    # 41 项桌面验收（含托盘/关闭隐藏/托盘退出）
 cd desktop && node restart-test.mjs              # 6 项重启链路验收
-npm run update                                   # 31 项更新：直连清单 + GitHub API 资产两条路径
+npm run update                                   # 33 项更新：直连清单 + GitHub API 资产 + 非 Windows 手动更新
 ```
 
 `test:ui` 会在随机端口启动第二台 davx（独立临时 `DAVX_ROOT`），通过 A 的界面连接 B，验证双方浏览、按钮/拖拽直传、目录复制，并直接读取 B 的磁盘文件核对字节。`settings` 自起临时桌面模式节点；`verify`/`restart-test` 会启动真实 exe（WebView2 CDP），并清理测试文件。
@@ -66,7 +66,7 @@ npm run update                                   # 31 项更新：直连清单 +
 
 说明：关闭按钮不再结束 Node，因此把原「关闭即停 Node」断言替换为「关闭隐藏 + 托盘退出停 Node」两条；新增托盘命令断言 1 条，桌面验收从 39 增至 41。
 
-## 自动更新断言（31/31 PASS）
+## 自动更新断言（33/33 PASS）
 
 更新链路分两段：Node 负责「检查 + 静默下载安装包 + 落盘交接」，Tauri 壳负责「下次启动校验 + 静默安装 + 重启」。
 
@@ -81,6 +81,7 @@ npm run update                                   # 31 项更新：直连清单 +
 | 去重 | 已有匹配 pending 时复用，不再请求下载 |
 | GitHub API 路径 | 读取 releases/latest 资产清单 → 下载 latest.json → 按名称匹配 setup.exe → 经 assets/<id> 下载 → 哈希一致才落盘 |
 | API 404 | latest release 不存在 -> `no-release` |
+| 非 Windows | `platform=darwin` -> `unsupported`，不下载安装包 |
 
 ### 0.3.1 安装包与通知身份
 
@@ -93,6 +94,13 @@ npm run update                                   # 31 项更新：直连清单 +
   - 关闭窗口后进程仍存活（后台/托盘），通知截图应用名为 **DavX**（不再是 Windows PowerShell）。
   - 更新演练：写入官方 setup 的 `pending-update.exe/json` → 重启安装版 → `update.log` 记录 `applying pending update v0.3.1` → 静默运行 setup → pending 清理 → 新版进程启动并重新拉起 Node。
   - 安装版的 关于 → 检查更新 返回 `state=current, current=0.3.1, latest=0.3.1`，GitHub API + 系统代理链路正常。
+
+## macOS 构建（0.3.2）
+
+- 平台化 Tauri 配置：`tauri.windows.conf.json`（NSIS、node.exe 资源）、`tauri.macos.conf.json`（DMG、bundle 内 `node` 资源）；基础配置不再绑定平台资源。
+- Rust 裁剪：`winreg` / PowerShell 静默更新 / 注册表代理 / `LOCALAPPDATA` 只编译 Windows；macOS 使用 Tauri app data、资源内 `node`（补 +x）并关闭安装式更新（返回 `unsupported`）。
+- GitHub Actions `macos-14`（arm64）构建 `.app/.dmg`；CI 解包检查 `Contents/Resources/server|node|public|node_modules|package.json`，并直接运行 bundle 内 Node + server 完成 `/dav/` PROPFIND 207 冒烟。
+- DMG 未签名/未公证；当前开发环境为 Windows，macOS GUI 运行需在 Mac 上右键打开验证。
 
 ## WebDAV 协议断言（28/28 PASS）
 

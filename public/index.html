@@ -181,11 +181,11 @@
             </span></label>
           </div>
           <h4>启动</h4>
-          <div class="card desktop-only">
+          <div class="card desktop-only" id="startupCard">
             <label class="switch-row"><span><strong>开机自启</strong><small>登录 Windows 后在托盘后台启动 DavX</small></span><input type="checkbox" id="setAutostart" class="switch" /></label>
             <label class="switch-row"><span><strong>自启时隐藏到托盘</strong><small>仅通过开机自启启动时生效；不弹出窗口</small></span><input type="checkbox" id="setStartMin" class="switch" /></label>
           </div>
-          <p class="settings-note desktop-only">自启命令会写入当前用户的 Windows 启动项。关闭窗口只会隐藏到托盘，传输与远程访问继续；退出请用托盘菜单。</p>
+          <p class="settings-note desktop-only" id="startupNote">自启命令会写入当前用户的 Windows 启动项。关闭窗口只会隐藏到托盘，传输与远程访问继续；退出请用托盘菜单。</p>
           <p class="settings-note" id="webOnlyNote" hidden>当前是网页节点：开机自启、托盘与后台常驻等桌面能力仅在 Windows 客户端中可用。</p>
         </section>
 
@@ -321,7 +321,8 @@
             <div class="runtime-line">当前版本 <span id="updateCurrent">—</span> · 最新版本 <span id="updateLatest">—</span></div>
             <p class="update-notes" id="updateNotes"></p>
             <div class="actions-row"><button type="button" class="btn sm" id="updateCheck">检查更新</button></div>
-            <div class="runtime-line">新版本会在后台静默下载，下次启动客户端时自动安装。</div>
+      <div class="runtime-line" id="updatePlatformNote" hidden>macOS 首版请手动下载新版 DMG；Windows 客户端的自动更新不受影响。</div>
+            <div class="runtime-line" id="updateWinNote">Windows：新版本会在后台静默下载，下次启动时自动安装。</div>
           </div>
         </section>
       </div>

@@ -180,6 +180,20 @@ npx tauri build                   # 输出 src-tauri/target/release/bundle/nsis/
 - 发布由 `.github/workflows/release.yml` 完成：读取三处版本（必须一致）→ 生成图标 → 复制 `node.exe` 资源 → `tauri build`（NSIS）→ 收集安装包 → 计算 SHA-256 → 写 `latest.json` → GitHub REST API 创建 Release 并上传安装包与清单。已存在同版本 Release 时自动跳过。
 - 发新版：把三处版本号一起提升并推送到 `main`，工作流产出新的 setup；旧客户端下次检查即可更新。
 
+## macOS 客户端（Apple Silicon）
+
+- 同一 Release 附带 `DavX-<version>-macos-arm64.dmg`（Apple Silicon，由 GitHub Actions 的 macOS 14 runner 构建），与 Windows 安装包并列发布。
+- 未做 Apple 签名与公证：首次打开如被 Gatekeeper 拦截，右键“打开”，或执行：
+
+  ```bash
+  xattr -dr com.apple.quarantine /Applications/DavX.app
+  ```
+
+- 支持 WebDAV 节点、双栏传输、托盘/关闭隐藏、后台常驻；数据在 `~/Library/Application Support/com.davx.desktop`。
+- **macOS 首版手动更新**：设置 → 关于 显示“macOS 首版请手动下载新版 DMG”，不会下载 Windows 安装包；Windows 客户端自动更新不受影响。
+- Windows 专属能力（开机自启、盘符枚举、“服务方式”启动项）在 macOS 上隐藏/不可用；如需 LaunchAgent 登录自启可作为后续。
+- 构建：`.github/workflows/macos.yml`（手动 dispatch）；CI 会解包检查 `Contents/Resources/server|node|public|node_modules` 并直接运行 bundle 内 Node + server 做 PROPFIND 冒烟。
+
 ## 目录结构
 
 ```
@@ -267,11 +281,11 @@ npm run settings                                 # 25 项设置：持久化/校�
 npm run localfs                                  # 15 项本机文件：盘符/目录/上传/预览/本机↔远端复制（自起临时节点）
 npm run peerfiles                                # 19 项远端本机文件：/files 读写、探测、跨节点传输、开关
 npm run accounts                                 # 33 项多账户：哈希、授权目录、只读、控制台隔离、跨节点
-npm run update                                   # 31 项更新：版本比较、直连清单/API 资产两条路径、静默下载、哈希校验、pending 交接、Web 端只提示
+npm run update                                   # 33 项更新：版本比较、直连清单/API 资产两条路径、非 Windows 手动更新、静默下载、哈希校验、pending 交接
 DAVX_BASE=http://127.0.0.1:8790 npm run test:ui  # 34 项浏览器端到端，会自行拉起第二台 davx 节点
 cd desktop && node verify.mjs && node restart-test.mjs  # 41 + 6 项桌面/重启验收（隔离数据目录，含托盘）
 
-合计 264 项自动化断言；另有安装包「下载安装包 → 写入 pending → 启动 → 哈希校验 → 静默安装 → 重启」与安装后通知身份的真机演练（见 `docs/TEST-REPORT.md`）。
+合计 266 项自动化断言；另有安装包「下载安装包 → 写入 pending → 启动 → 哈希校验 → 静默安装 → 重启」与安装后通知身份的真机演练（见 `docs/TEST-REPORT.md`）。
 ```
 
 `test:ui` 默认使用 `C:/Program Files/Google/Chrome/Application/chrome.exe`，可用 `CHROME_PATH` 指定；账号可用 `DAVX_USER` / `DAVX_PASS` 覆盖。Linux 旧脚本 `scripts/restart.sh`、`scripts/smoke.sh` 仍保留，但路径是 `/mnt/work` 且不含新功能断言。

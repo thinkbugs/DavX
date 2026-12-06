@@ -419,6 +419,7 @@ export function createSettings({ projectRoot }) {
     return {
       desktop,
       supervised,
+      platform: process.platform,
       version,
       configPath: CONFIG_PATH,
       logDir: configDir,

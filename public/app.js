@@ -842,6 +842,7 @@ function renderUpdate(s) {
     'no-release': '暂无发布版本',
     error: `检查失败：${s.error || '未知错误'}`,
     'desktop-only': '自动更新仅桌面客户端',
+    unsupported: 'macOS 首版请手动下载新版 DMG',
   };
   const stateEl = $('updateState');
   stateEl.textContent = labels[s.state] || s.state || '—';
@@ -851,7 +852,7 @@ function renderUpdate(s) {
   $('updateCurrent').textContent = s.current || '—';
   $('updateLatest').textContent = s.latest || '—';
   $('updateNotes').textContent = s.notes || '';
-  $('updateCheck').disabled = s.state === 'checking' || s.state === 'downloading';
+  $('updateCheck').disabled = s.state === 'checking' || s.state === 'downloading' || s.state === 'unsupported';
 }
 
 async function loadUpdateStatus() {
@@ -897,6 +898,11 @@ function populateSettings() {
   const s = appState.settings;
   const r = appState.runtime || {};
   if (!s) return;
+  const win = (r.platform || 'win32') === 'win32';
+  $('startupCard').hidden = !win;
+  $('startupNote').hidden = !win;
+  $('updatePlatformNote').hidden = win;
+  $('updateWinNote').hidden = !win;
   $('setTheme').value = s.ui.theme;
   $('setAuth').checked = !!s.server.auth;
   $('setRemoteFiles').checked = !!s.security?.allowRemoteFiles;
@@ -1264,7 +1270,7 @@ function collectSettingsPatch() {
     remotes: appState.remotesEdit,
   };
   if (pass) patch.server.password = pass;
-  if (appState.runtime?.desktop) {
+  if (appState.runtime?.desktop && appState.runtime?.platform === 'win32') {
     patch.desktop = { autostart: $('setAutostart').checked, startMinimized: $('setStartMin').checked };
   }
   return patch;

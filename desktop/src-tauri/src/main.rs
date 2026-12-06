@@ -1,11 +1,14 @@
-#![windows_subsystem = "windows"]
+#![cfg_attr(windows, windows_subsystem = "windows")]
 
+#[cfg(windows)]
 use base64::Engine as _;
 use serde::Deserialize;
+#[cfg(windows)]
 use sha2::{Digest, Sha256};
 use std::fs::{self, File, OpenOptions};
 use std::io::Write;
 use std::net::{TcpListener, TcpStream};
+#[cfg(windows)]
 use std::os::windows::process::CommandExt;
 use std::path::{Path, PathBuf};
 use std::process::{Child, Command, Stdio};
@@ -18,6 +21,7 @@ use tauri::tray::{MouseButton, MouseButtonState, TrayIconBuilder, TrayIconEvent}
 use tauri::{AppHandle, Manager, WebviewUrl, WebviewWindowBuilder};
 use tauri_plugin_notification::NotificationExt;
 
+#[cfg(windows)]
 const CREATE_NO_WINDOW: u32 = 0x0800_0000;
 
 #[derive(Deserialize, Default)]
@@ -92,6 +96,7 @@ fn probe_port(host: &str, want: u16) -> Option<u16> {
     Some(p)
 }
 
+#[cfg(windows)]
 fn system_proxy() -> Option<String> {
     use winreg::enums::{HKEY_CURRENT_USER, KEY_READ};
     use winreg::RegKey;
@@ -108,6 +113,11 @@ fn system_proxy() -> Option<String> {
         if value.is_empty() { None } else { Some(value.to_string()) }
     })?;
     Some(if host.contains("://") { host } else { format!("http://{host}") })
+}
+
+#[cfg(not(windows))]
+fn system_proxy() -> Option<String> {
+    None
 }
 
 fn kill_server(state: &NodeServer) {
@@ -243,6 +253,7 @@ fn watch_server(state: &NodeServer, log_path: PathBuf) {
     });
 }
 
+#[cfg(windows)]
 fn app_data_dir() -> Option<PathBuf> {
     if let Ok(v) = std::env::var("DAVX_APP_DATA") {
         if !v.trim().is_empty() {
@@ -254,10 +265,12 @@ fn app_data_dir() -> Option<PathBuf> {
         .map(|v| PathBuf::from(v).join("com.davx.desktop"))
 }
 
+#[cfg(windows)]
 fn ps_quote(s: &str) -> String {
     s.replace('\'', "''")
 }
 
+#[cfg(windows)]
 fn apply_pending_update() -> bool {
     let Some(dir) = app_data_dir() else { return false; };
     let pending_json = dir.join("pending-update.json");
@@ -384,6 +397,11 @@ fn apply_pending_update() -> bool {
     spawned
 }
 
+#[cfg(not(windows))]
+fn apply_pending_update() -> bool {
+    false
+}
+
 fn plain_path(p: PathBuf) -> PathBuf {
     let text = p.to_string_lossy().to_string();
     if let Some(rest) = text.strip_prefix("\\\\?\\UNC\\") {
@@ -453,13 +471,23 @@ fn main() {
             .map(Path::to_path_buf)
             .unwrap_or_else(|| repo_root.clone());
 
+        let node_name = if cfg!(windows) { "node.exe" } else { "node" };
         let node_bin = if let Ok(v) = std::env::var("DAVX_NODE_BIN") {
             PathBuf::from(v)
         } else {
-            let bundled = resource_dir.join("node.exe");
-            let sidecar = exe_dir.join("node.exe");
+            let bundled = resource_dir.join(node_name);
+            let sidecar = exe_dir.join(node_name);
             if bundled.exists() { bundled } else if sidecar.exists() { sidecar } else { PathBuf::from("node") }
         };
+        #[cfg(unix)]
+        if node_bin.is_absolute() {
+            use std::os::unix::fs::PermissionsExt;
+            if let Ok(meta) = fs::metadata(&node_bin) {
+                let mut perms = meta.permissions();
+                perms.set_mode(0o755);
+                let _ = fs::set_permissions(&node_bin, perms);
+            }
+        }
 
         let config_path = data_dir.join("config.json");
         let cfg: ConfigFile = fs::read_to_string(&config_path)
@@ -494,8 +522,9 @@ fn main() {
             .env("DAVX_DESKTOP_EXE", plain_path(std::env::current_exe().unwrap_or_default()))
             .stdin(Stdio::null())
             .stdout(Stdio::from(out))
-            .stderr(Stdio::from(err))
-            .creation_flags(CREATE_NO_WINDOW);
+            .stderr(Stdio::from(err));
+        #[cfg(windows)]
+        node_cmd.creation_flags(CREATE_NO_WINDOW);
         if let Some(p) = &proxy {
             node_cmd.env("DAVX_UPDATE_PROXY", p);
         }

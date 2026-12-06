@@ -74,7 +74,8 @@ function zipNameFrom(url) {
   }
 }
 
-export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = true }) {
+export function createUpdater({ dataDir, currentVersion, desktop, platform = process.platform, autoCheck = true }) {
+  const supported = platform === 'win32';
   const STATUS_PATH = path.join(dataDir, 'update-status.json');
   const PENDING_JSON = path.join(dataDir, 'pending-update.json');
   const pendingPathOf = (info) => {
@@ -87,7 +88,8 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
     current: currentVersion,
     latest: null,
     available: false,
-    state: desktop ? 'idle' : 'desktop-only',
+    state: !desktop ? 'desktop-only' : supported ? 'idle' : 'unsupported',
+    platform,
     checkedAt: null,
     downloadedAt: null,
     notes: '',
@@ -143,6 +145,7 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
       status.state = 'desktop-only';
     }
     if (!desktop) status.state = status.state === 'current' ? 'current' : 'desktop-only';
+    if (!supported) status.state = 'unsupported';
   }
 
   // Reads version/notes/hash and either a direct asset URL or an API asset descriptor.
@@ -191,6 +194,11 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
   }
 
   async function check() {
+    if (!supported) {
+      status = { ...status, state: 'unsupported', error: '' };
+      writeStatus();
+      return status;
+    }
     if (busy) return status;
     busy = true;
     status = { ...status, state: 'checking', error: '' };
@@ -287,7 +295,7 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
 
   loadStatus();
 
-  if (desktop && autoCheck) {
+  if (desktop && autoCheck && supported) {
     autoTimer = setTimeout(() => { check().catch(() => {}); }, 6000);
     autoTimer.unref?.();
     const interval = setInterval(() => { check().catch(() => {}); }, 6 * 3600 * 1000);

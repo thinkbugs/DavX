@@ -215,6 +215,15 @@ apiRelease = null;
   ok(s.state === 'no-release' && s.available === false, 'API 404 -> no release', s.state);
 }
 
+console.log('# non-Windows platforms stay manual');
+{
+  const darwinMod = await import(pathToFileURL(path.join(root, 'server', 'update.js')).href + `?darwin=${seq++}`);
+  const u = darwinMod.createUpdater({ dataDir: tempDir(), currentVersion: '1.0.0', desktop: true, platform: 'darwin', autoCheck: false });
+  const s = await u.check();
+  ok(s.state === 'unsupported' && s.platform === 'darwin', 'darwin update state unsupported', `${s.state}/${s.platform}`);
+  ok(!fs.existsSync(u.pendingPaths().file), 'darwin never downloads');
+}
+
 server.close();
 console.log(`\nupdate smoke: ${pass} passed, ${fail} failed`);
 process.exitCode = fail ? 1 : 0;

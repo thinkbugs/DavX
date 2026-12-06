@@ -21,6 +21,7 @@ const updater = createUpdater({
   dataDir: path.dirname(settings.configPath),
   currentVersion: settings.meta().version,
   desktop: settings.desktop,
+  platform: process.platform,
 });
 const RUNTIME = settings.runtimeServer();
 const DAV_ROOT = RUNTIME.root;

@@ -1,0 +1,17 @@
+{
+  "bundle": {
+    "targets": [
+      "dmg"
+    ],
+    "resources": {
+      "../../server": "server",
+      "../../public": "public",
+      "../../node_modules": "node_modules",
+      "../../package.json": "package.json",
+      "resources/node": "node"
+    },
+    "macOS": {
+      "minimumSystemVersion": "11.0"
+    }
+  }
+}

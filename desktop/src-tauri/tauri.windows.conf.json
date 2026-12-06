@@ -1,0 +1,25 @@
+{
+  "bundle": {
+    "targets": [
+      "nsis"
+    ],
+    "resources": {
+      "../../server": "server",
+      "../../public": "public",
+      "../../node_modules": "node_modules",
+      "../../package.json": "package.json",
+      "resources/node.exe": "node.exe"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "displayLanguageSelector": false,
+        "languages": [
+          "SimpChinese",
+          "English"
+        ],
+        "compression": "lzma"
+      }
+    }
+  }
+}
