@@ -1,6 +1,6 @@
-# davx · WebDAV 节点与双栏传输台
+# DavX · WebDAV 节点与双栏传输台
 
-每个 davx 进程既是 **WebDAV 服务端**（托管共享根 `DAVX_ROOT`；可选开启整机 `/files/` 通道），也是 **双栏传输控制台**：
+每个 DavX 进程既是 **WebDAV 服务端**（托管共享根 `DAVX_ROOT`；可选开启整机 `/files/` 通道），也是 **双栏传输控制台**：
 
 - 左边「本机」有两种来源：
   - **本机文件**：浏览运行 davx 的这台电脑的所有磁盘、目录和文档（桌面端默认；仅桌面端或本机回环访问可用）；
@@ -148,16 +148,6 @@ npm run build:debug        # 首次编译需要几分钟
 - 关闭窗口会一并结束后台 Node 进程（不做托盘常驻）。
 - 便携发行版：GitHub Releases 的 `DavX-<version>-win64.zip` 解压即用，内含 `davx-desktop.exe`、`node.exe`、`server/`、`public/` 与生产依赖，不要求本机安装 Node。从 exe 同目录加载 `server/index.js` 与 `node.exe`，因此整个目录可整体移动。
 - 开发模式：`npm run dev`；验收：`node verify.mjs`（启动 exe、CDP 检查、设置读写、窗口截图、关闭后端口释放）与 `node restart-test.mjs`（改端口 → 重启 → 新端口生效 → 复位）。
-
-### 自动更新（GitHub Releases）
-
-- 设置 → 关于 → **检查更新**：桌面端启动 6 秒后自动检查一次，之后每 6 小时一次；网页节点只展示可用版本，不下载。
-- 清单固定为 `https://github.com/thinkbugs/DavX/releases/latest/download/latest.json`，字段 `version` / `notes` / `url` / `sha256`。
-- 有新版本时 Node 后台静默下载 ZIP，边下边算 SHA-256，校验通过后写入 `%LOCALAPPDATA%\com.davx.desktop\pending-update.zip` + `pending-update.json`；下载失败或哈希不符会清掉临时文件并在「关于」显示错误。
-- **下次启动**时，Tauri 壳在拉起 Node 之前校验 pending 包：哈希一致且程序目录可写 → 启动隐藏的 PowerShell 助手等待当前进程退出 → 解压覆盖程序目录、删除 pending、启动新 exe。因此更新发生在下次启动，而不是运行中。
-- 程序目录只读（如 `C:\Program Files`）时会跳过自动安装并保留待安装包；便携版放在用户可写目录即可。
-- 发布由 `.github/workflows/release.yml` 完成：读取 `package.json` / `desktop/package.json` / `tauri.conf.json` 三处版本（必须一致）→ 生成图标 → `tauri build --no-bundle` → 组装含 `node.exe` 的便携 ZIP → 计算 SHA-256 → 写 `latest.json` → `gh release create`。已存在同版本 Release 时自动跳过，避免重复构建。
-- 发新版：把三处版本号一起提升并推送到 `main`，工作流会产出新 Release；旧客户端下次检查即可看到更新。
 
 ## 目录结构
 
