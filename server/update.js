@@ -76,8 +76,11 @@ function zipNameFrom(url) {
 
 export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = true }) {
   const STATUS_PATH = path.join(dataDir, 'update-status.json');
-  const PENDING_ZIP = path.join(dataDir, 'pending-update.zip');
   const PENDING_JSON = path.join(dataDir, 'pending-update.json');
+  const pendingPathOf = (info) => {
+    const name = String(info?.file || info?.zip || 'pending-update.zip');
+    return path.join(dataDir, path.basename(name));
+  };
   let busy = false;
   let autoTimer = null;
   let status = {
@@ -95,14 +98,16 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
 
   function readPending() {
     try {
-      if (!fs.existsSync(PENDING_JSON) || !fs.existsSync(PENDING_ZIP)) return null;
+      if (!fs.existsSync(PENDING_JSON)) return null;
       const info = JSON.parse(fs.readFileSync(PENDING_JSON, 'utf8'));
+      const filePath = pendingPathOf(info);
+      if (!fs.existsSync(filePath)) return null;
       if (!info.version || compareVersions(info.version, currentVersion) <= 0) {
-        fs.rmSync(PENDING_ZIP, { force: true });
+        fs.rmSync(filePath, { force: true });
         fs.rmSync(PENDING_JSON, { force: true });
         return null;
       }
-      return info;
+      return { ...info, filePath };
     } catch {
       return null;
     }
@@ -126,7 +131,7 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
       status.available = !!(old.latest && compareVersions(old.latest, currentVersion) > 0);
     } catch { /* first run */ }
     const pending = readPending();
-    status.pending = pending ? { version: pending.version, sha256: pending.sha256, zip: path.basename(PENDING_ZIP) } : null;
+    status.pending = pending ? { version: pending.version, sha256: pending.sha256, file: path.basename(pending.filePath) } : null;
     if (pending) {
       status.state = 'downloaded';
       status.latest = pending.version;
@@ -172,15 +177,16 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
     const latest = String(manifest.version || release.tag_name || '').replace(/^v/i, '');
     const sha256 = String(manifest.sha256 || '').toLowerCase();
     const want = zipNameFrom(manifest.url || '');
-    const zipAsset = (want && assets.find((a) => a.name === want))
+    const payloadAsset = (want && assets.find((a) => a.name === want))
+      || assets.find((a) => /\.exe$/i.test(String(a.name || '')))
       || assets.find((a) => /\.zip$/i.test(String(a.name || '')));
-    if (!zipAsset) throw new Error('发布信息缺少更新包');
+    if (!payloadAsset) throw new Error('发布信息缺少安装包');
     return {
       latest,
       notes: String(manifest.notes || release.body || '').slice(0, 4000),
       sha256,
       directUrl: '',
-      asset: zipAsset,
+      asset: payloadAsset,
     };
   }
 
@@ -206,7 +212,7 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
       if (!status.available) {
         const pending = readPending();
         if (pending && compareVersions(pending.version, currentVersion) <= 0) {
-          await fsp.rm(PENDING_ZIP, { force: true });
+          await fsp.rm(pending.filePath, { force: true });
           await fsp.rm(PENDING_JSON, { force: true });
         }
         status.pending = readPending() ? { version: latest, sha256 } : null;
@@ -218,7 +224,7 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
       const existing = readPending();
       if (existing && existing.version === latest && (!sha256 || existing.sha256 === sha256)) {
         status.state = 'downloaded';
-        status.pending = { version: existing.version, sha256: existing.sha256, zip: path.basename(PENDING_ZIP) };
+        status.pending = { version: existing.version, sha256: existing.sha256, file: path.basename(existing.filePath) };
         status.downloadedAt = existing.downloadedAt || status.downloadedAt;
         writeStatus();
         return status;
@@ -231,8 +237,11 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
       }
       if (!sha256) throw new Error('发布信息缺少 SHA-256');
 
+      const remoteName = rel.asset ? String(rel.asset.name || '') : zipNameFrom(rel.directUrl || '');
+      const ext = /\.exe$/i.test(remoteName) ? '.exe' : /\.zip$/i.test(remoteName) ? '.zip' : '.bin';
+      const pendingFile = path.join(dataDir, `pending-update${ext}`);
       status.state = 'downloading';
-      status.pending = { version: latest, sha256 };
+      status.pending = { version: latest, sha256, file: path.basename(pendingFile) };
       writeStatus();
 
       let dl;
@@ -246,7 +255,7 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
       }
       if (!dl.ok || !dl.body) throw new Error(`下载失败：HTTP ${dl.status}`);
 
-      const tmp = `${PENDING_ZIP}.tmp`;
+      const tmp = `${pendingFile}.tmp`;
       const hash = crypto.createHash('sha256');
       const hasher = new Transform({
         transform(chunk, _enc, cb) { hash.update(chunk); cb(null, chunk); },
@@ -257,14 +266,14 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
         await fsp.rm(tmp, { force: true });
         throw new Error('更新包校验失败（SHA-256 不一致）');
       }
-      await fsp.rename(tmp, PENDING_ZIP);
+      await fsp.rename(tmp, pendingFile);
       const downloadedAt = new Date().toISOString();
       await fsp.writeFile(PENDING_JSON, JSON.stringify({
-        version: latest, notes, sha256, zip: path.basename(PENDING_ZIP), downloadedAt,
+        version: latest, notes, sha256, file: path.basename(pendingFile), downloadedAt,
       }, null, 2));
       status.state = 'downloaded';
       status.downloadedAt = downloadedAt;
-      status.pending = { version: latest, sha256, zip: path.basename(PENDING_ZIP) };
+      status.pending = { version: latest, sha256, file: path.basename(pendingFile) };
       writeStatus();
     } catch (e) {
       status.state = 'error';
@@ -288,7 +297,10 @@ export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = tr
   return {
     check,
     status: () => ({ ...status }),
-    pendingPaths: () => ({ zip: PENDING_ZIP, json: PENDING_JSON }),
+    pendingPaths: () => {
+      const pending = readPending();
+      return { file: pending ? pending.filePath : path.join(dataDir, 'pending-update.zip'), json: PENDING_JSON };
+    },
     latestUrl: LATEST_URL,
   };
 }

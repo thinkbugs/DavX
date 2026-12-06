@@ -261,7 +261,6 @@ fn ps_quote(s: &str) -> String {
 fn apply_pending_update() -> bool {
     let Some(dir) = app_data_dir() else { return false; };
     let pending_json = dir.join("pending-update.json");
-    let pending_zip = dir.join("pending-update.zip");
     let log_path = dir.join("update.log");
     let _ = fs::create_dir_all(&dir);
     let write_log = |msg: &str| log(&log_path, msg);
@@ -279,12 +278,27 @@ fn apply_pending_update() -> bool {
     };
     let expected = info.get("sha256").and_then(|v| v.as_str()).unwrap_or("").to_ascii_lowercase();
     let version = info.get("version").and_then(|v| v.as_str()).unwrap_or("");
-    if !pending_zip.exists() || expected.is_empty() {
-        write_log("pending update missing zip/hash");
+    let file_name = info
+        .get("file")
+        .and_then(|v| v.as_str())
+        .or_else(|| info.get("zip").and_then(|v| v.as_str()))
+        .unwrap_or("pending-update.zip");
+    let safe_name = Path::new(file_name)
+        .file_name()
+        .and_then(|v| v.to_str())
+        .unwrap_or("pending-update.zip");
+    let pending_file = dir.join(safe_name);
+    if !pending_file.exists() || expected.is_empty() {
+        write_log("pending update missing payload/hash");
         return false;
     }
+    let installer = pending_file
+        .extension()
+        .and_then(|v| v.to_str())
+        .map(|e| e.eq_ignore_ascii_case("exe"))
+        .unwrap_or(false);
     let mut hasher = Sha256::new();
-    match File::open(&pending_zip) {
+    match File::open(&pending_file) {
         Ok(mut f) => {
             let mut buf = [0u8; 64 * 1024];
             loop {
@@ -292,14 +306,14 @@ fn apply_pending_update() -> bool {
                     Ok(0) => break,
                     Ok(n) => hasher.update(&buf[..n]),
                     Err(e) => {
-                        write_log(&format!("read pending zip failed: {e}"));
+                        write_log(&format!("read pending payload failed: {e}"));
                         return false;
                     }
                 }
             }
         }
         Err(e) => {
-            write_log(&format!("open pending zip failed: {e}"));
+            write_log(&format!("open pending payload failed: {e}"));
             return false;
         }
     }
@@ -333,12 +347,23 @@ fn apply_pending_update() -> bool {
             args = args,
         )
     };
+    let apply = if installer {
+        format!(
+            "Start-Process -FilePath '{payload}' -ArgumentList '/S' -Wait; Remove-Item -LiteralPath '{payload}' -Force -ErrorAction SilentlyContinue;",
+            payload = ps_quote(&pending_file.to_string_lossy()),
+        )
+    } else {
+        format!(
+            "$stage=Join-Path $env:TEMP ('davx-update-'+[guid]::NewGuid().ToString('N')); Expand-Archive -LiteralPath '{payload}' -DestinationPath $stage -Force; Copy-Item -Path (Join-Path $stage '*') -Destination '{app}' -Recurse -Force; Remove-Item -LiteralPath '{payload}' -Force -ErrorAction SilentlyContinue;",
+            payload = ps_quote(&pending_file.to_string_lossy()),
+            app = ps_quote(&app_dir.to_string_lossy()),
+        )
+    };
     let script = format!(
-        "$ErrorActionPreference='Stop'; $p={pid}; while (Get-Process -Id $p -ErrorAction SilentlyContinue) {{ Start-Sleep -Milliseconds 250 }}; $stage=Join-Path $env:TEMP ('davx-update-'+[guid]::NewGuid().ToString('N')); Expand-Archive -LiteralPath '{zip}' -DestinationPath $stage -Force; Copy-Item -Path (Join-Path $stage '*') -Destination '{app}' -Recurse -Force; Remove-Item -LiteralPath '{zip}' -Force -ErrorAction SilentlyContinue; Remove-Item -LiteralPath '{json}' -Force -ErrorAction SilentlyContinue; {start}",
+        "$ErrorActionPreference='Stop'; $p={pid}; while (Get-Process -Id $p -ErrorAction SilentlyContinue) {{ Start-Sleep -Milliseconds 250 }}; {apply} Remove-Item -LiteralPath '{json}' -Force -ErrorAction SilentlyContinue; {start}",
         pid = std::process::id(),
-        zip = ps_quote(&pending_zip.to_string_lossy()),
+        apply = apply,
         json = ps_quote(&pending_json.to_string_lossy()),
-        app = ps_quote(&app_dir.to_string_lossy()),
         start = start,
     );
     let utf16: Vec<u8> = script.encode_utf16().flat_map(|u| u.to_le_bytes()).collect();

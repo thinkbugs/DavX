@@ -48,7 +48,7 @@ const server = http.createServer((req, res) => {
     res.end(JSON.stringify({
       version: '1.4.0',
       notes: 'api flow',
-      url: 'https://github.com/thinkbugs/DavX/releases/download/v1.4.0/DavX-1.4.0-win64.zip',
+      url: 'https://github.com/thinkbugs/DavX/releases/download/v1.4.0/DavX-1.4.0-setup.exe',
       sha256: goodSha,
     }));
     return;
@@ -103,12 +103,12 @@ latest = { version: '1.1.0', notes: 'fixes', url: '/asset.zip', sha256: goodSha 
   ok(s.state === 'downloaded', 'state downloaded', `${s.state} ${s.error}`);
   ok(s.available === true && s.latest === '1.1.0', 'latest 1.1.0 available');
   ok(Boolean(s.pending && s.pending.version === '1.1.0'), 'pending recorded');
-  const { zip, json } = u.pendingPaths();
-  ok(fs.existsSync(zip) && fs.existsSync(json), 'pending zip + manifest on disk');
-  if (fs.existsSync(zip)) {
-    ok(fs.readFileSync(zip).equals(zipBody), 'downloaded bytes match');
+  const { file, json } = u.pendingPaths();
+  ok(fs.existsSync(file) && fs.existsSync(json), 'pending payload + manifest on disk');
+  if (fs.existsSync(file)) {
+    ok(fs.readFileSync(file).equals(zipBody), 'downloaded bytes match');
     const info = JSON.parse(fs.readFileSync(json, 'utf8'));
-    ok(info.sha256 === goodSha && info.version === '1.1.0' && info.zip === 'pending-update.zip', 'pending manifest fields');
+    ok(info.sha256 === goodSha && info.version === '1.1.0' && info.file === 'pending-update.zip', 'pending manifest fields');
   }
   const st = JSON.parse(fs.readFileSync(path.join(dir, 'update-status.json'), 'utf8'));
   ok(st.state === 'downloaded' && st.current === '1.0.0', 'status persisted');
@@ -133,7 +133,7 @@ latest = { version: '1.2.0', notes: '', url: '/asset.zip', sha256: 'f'.repeat(64
   const s = await u.check();
   ok(s.state === 'error', 'state error', `${s.state} ${s.error}`);
   ok(/SHA-256/.test(s.error || ''), 'error mentions sha', s.error);
-  ok(!fs.existsSync(u.pendingPaths().zip), 'no pending zip kept');
+  ok(!fs.existsSync(u.pendingPaths().file), 'no pending payload kept');
 }
 
 console.log('# missing hash / bad url');
@@ -171,7 +171,7 @@ latest = { version: '1.1.0', notes: 'x', url: '/asset.zip', sha256: goodSha };
   const s = await u.check();
   ok(s.state === 'available', 'state available', s.state);
   ok(s.available === true && !s.pending, 'available without pending');
-  ok(!fs.existsSync(u.pendingPaths().zip), 'no zip in web mode');
+  ok(!fs.existsSync(u.pendingPaths().file), 'no payload in web mode');
   ok(s.desktop === false, 'desktop flag false');
 }
 
@@ -197,16 +197,16 @@ apiRelease = {
   body: 'release body',
   assets: [
     { id: 1, name: 'latest.json' },
-    { id: 2, name: 'DavX-1.4.0-win64.zip' },
+    { id: 2, name: 'DavX-1.4.0-setup.exe' },
   ],
 };
 {
   const dir = tempDir();
   const u = apiMod.createUpdater({ dataDir: dir, currentVersion: '1.3.0', desktop: true, autoCheck: false });
   const s = await u.check();
-  ok(s.state === 'downloaded' && s.latest === '1.4.0', 'API release downloads through assets', `${s.state} ${s.error}`);
-  const zip = u.pendingPaths().zip;
-  ok(fs.existsSync(zip) && fs.readFileSync(zip).equals(zipBody), 'API asset bytes match');
+  ok(s.state === 'downloaded' && s.latest === '1.4.0', 'API release downloads the installer asset', `${s.state} ${s.error}`);
+  const file = u.pendingPaths().file;
+  ok(fs.existsSync(file) && fs.readFileSync(file).equals(zipBody), 'API asset bytes match');
 }
 apiRelease = null;
 {

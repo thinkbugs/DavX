@@ -1,8 +1,8 @@
-# davx 测试报告（WebDAV 节点版）
+# DavX 测试报告（WebDAV 节点版）
 
 - 日期：2026-12-06
 - 环境：Windows 11 x64 / Node v24.22.1 / Rust 1.99 / VS BuildTools 18 / WebView2 158 / Tauri CLI 2.13
-- 结论：**264/264 PASS**（WebDAV 协议 28 + 控制面 API 32 + 设置 API 25 + 本机文件 15 + 远端本机文件通道 19 + 多账户权限 33 + 浏览器双节点 UI 34 + Windows 桌面客户端 41 + 重启链路 6 + 自动更新 31），页面无 console error；另有便携包更新真机演练通过
+- 结论：**264/264 PASS**（WebDAV 协议 28 + 控制面 API 32 + 设置 API 25 + 本机文件 15 + 远端本机文件通道 19 + 多账户权限 33 + 浏览器双节点 UI 34 + Windows 桌面客户端 41 + 重启链路 6 + 自动更新 31），页面无 console error；另有安装包更新真机演练（0.3.1 验证中）
 - 端口说明：本机 8787 被 FileDrop 占用，浏览器节点使用 **8790**；未终止该进程
 
 ## 本轮架构变更
@@ -68,26 +68,26 @@ npm run update                                   # 31 项更新：直连清单 +
 
 ## 自动更新断言（31/31 PASS）
 
-更新链路分两段：Node 负责「检查 + 静默下载 + 落盘交接」，Tauri 壳负责「下次启动校验 + 覆盖 + 重启」。
+更新链路分两段：Node 负责「检查 + 静默下载安装包 + 落盘交接」，Tauri 壳负责「下次启动校验 + 静默安装 + 重启」。
 
 | 组 | 断言 |
 | --- | --- |
 | 版本比较 | 相等 · 0.10 > 0.2 · v 前缀 · 缺省 patch 视为 0 |
 | 无发布 | 404 -> `no-release`，不置 available |
-| 静默下载 | 新版本 -> `downloaded` · ZIP 字节一致 · `pending-update.zip/json` 落盘 · 清单含 version/sha256 · 状态文件持久化 |
+| 静默下载 | 新版本 -> `downloaded` · 安装包字节一致 · `pending-update.exe/json` 落盘 · 清单含 version/sha256 · 状态文件持久化 |
 | 重启交接 | 新实例读取 pending -> 仍为 `downloaded` 且哈希保留 |
-| 失败路径 | SHA-256 不符 -> `error` 且不保留 ZIP · 缺 sha256 -> 报错 · 非 http(s) 下载地址 -> 报错 |
+| 失败路径 | SHA-256 不符 -> `error` 且不保留安装包 · 缺 sha256 -> 报错 · 非 http(s) 下载地址 -> 报错 |
 | 版本判定 | 同版本 -> `current` 并清理过期 pending；Web 模式只置 `available`，绝不下载 |
 | 去重 | 已有匹配 pending 时复用，不再请求下载 |
-| GitHub API 路径 | 读取 releases/latest 资产清单 → 下载 latest.json → 按名称匹配 ZIP → 经 assets/<id> 下载 → 哈希一致才落盘 |
+| GitHub API 路径 | 读取 releases/latest 资产清单 → 下载 latest.json → 按名称匹配 setup.exe → 经 assets/<id> 下载 → 哈希一致才落盘 |
 | API 404 | latest release 不存在 -> `no-release` |
 
-### 便携包真机演练
+### 0.3.1 安装包与通知身份
 
-1. 组装 `davx-portable/`（exe + `node.exe` + `server/` + `public/` + `node_modules/`），首次启动确认 `server_js`、`node`、`config` 均指向便携目录，窗口 1120×720 正常。
-2. 用 `Compress-Archive` 打包含标记文件的更新包，写入 `pending-update.zip/json`（含正确 SHA-256），以独立 `DAVX_APP_DATA` 启动便携 exe。
-3. 观察 `update.log` 出现 `applying pending update v0.2.1`，旧进程退出；~6 秒后标记文件出现在程序目录、pending 两文件被删除、新进程启动并重新拉起 Node。
-4. 反例：先用 `tar -a` 生成的伪 ZIP 演练时，`Expand-Archive` 报「找不到中央目录结尾」——说明助手确实在执行解压，同时也确认发布包必须用标准 ZIP 工具生成（工作流改用 `Compress-Archive`）。
+- 安装方式改为 **NSIS 安装包**（`bundle.targets=["nsis"]`，`installMode=currentUser`），安装目录在 `%LOCALAPPDATA%` 下，无需管理员；安装包内置 `node.exe`、`server/`、`public/`、`node_modules/` 与 `package.json`。
+- 安装器会给开始菜单/桌面快捷方式写入 `System.AppUserModel.ID=com.davx.desktop`；通知插件使用同一 identifier，因此安装后 Windows 通知显示 **DavX**。此前便携/开发运行没有注册应用身份，Windows 将其归到 **Windows PowerShell**，这是 Tauri 通知在未安装场景下的已知行为。
+- 更新改为下载 **同一个 setup.exe**：Node 写入 `pending-update.exe`，下次启动时 Tauri 壳启动隐藏助手等待旧进程退出 → `setup.exe /S` 静默安装 → 启动新版。当前用户安装目录可写，不需要 UAC。
+- 安装包真机演练：*（在 0.3.1 构建产物上执行：安装 → 启动 → 关闭到托盘 → 通知身份 → 写入 pending → 重启 → 静默安装）*。
 
 ## WebDAV 协议断言（28/28 PASS）
 

@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  portable:
+  installer:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -75,55 +75,40 @@ jobs:
         working-directory: desktop
         run: npx tauri icon app-icon.svg
 
-      - name: Build portable exe
+      - name: Stage node.exe resource
+        if: steps.meta.outputs.exists == 'false'
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Path "desktop/src-tauri/resources" -Force | Out-Null
+          Copy-Item (Get-Command node).Source "desktop/src-tauri/resources/node.exe"
+
+      - name: Build NSIS installer
         if: steps.meta.outputs.exists == 'false'
         working-directory: desktop
-        run: npx tauri build --no-bundle
+        run: npx tauri build
 
-      - name: Package portable + update zips and manifest
+      - name: Package installer and manifest
         if: steps.meta.outputs.exists == 'false'
-        id: package
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
           $version = '${{ steps.meta.outputs.version }}'
-          $stage = Join-Path $env:RUNNER_TEMP "DavX-$version-win64"
-          New-Item -ItemType Directory -Path $stage -Force | Out-Null
-          Copy-Item "desktop/src-tauri/target/release/davx-desktop.exe" $stage
-          Copy-Item "package.json" $stage
-          Copy-Item "server" $stage -Recurse
-          Copy-Item "public" $stage -Recurse
-          Copy-Item "node_modules" $stage -Recurse
-          Copy-Item (Get-Command node).Source (Join-Path $stage "node.exe")
-
-          $zipFull = "DavX-$version-win64.zip"
-          if (Test-Path $zipFull) { Remove-Item $zipFull -Force }
-          Compress-Archive -Path (Join-Path $stage '*') -DestinationPath $zipFull -CompressionLevel Optimal
-
-          # Update package omits node.exe: existing installs already have it.
-          $updateStage = Join-Path $env:RUNNER_TEMP "DavX-$version-update"
-          New-Item -ItemType Directory -Path $updateStage -Force | Out-Null
-          Copy-Item "desktop/src-tauri/target/release/davx-desktop.exe" $updateStage
-          Copy-Item "package.json" $updateStage
-          Copy-Item "server" $updateStage -Recurse
-          Copy-Item "public" $updateStage -Recurse
-          Copy-Item "node_modules" $updateStage -Recurse
-          $zipUpdate = "DavX-$version-update.zip"
-          if (Test-Path $zipUpdate) { Remove-Item $zipUpdate -Force }
-          Compress-Archive -Path (Join-Path $updateStage '*') -DestinationPath $zipUpdate -CompressionLevel Optimal
-
-          $sha = (Get-FileHash $zipUpdate -Algorithm SHA256).Hash.ToLower()
-          $url = "https://github.com/${{ github.repository }}/releases/download/v$version/$zipUpdate"
+          $setup = Get-ChildItem "desktop/src-tauri/target/release/bundle/nsis/*.exe" | Select-Object -First 1
+          if (-not $setup) { throw "NSIS installer not found" }
+          $setupName = "DavX-$version-setup.exe"
+          if (Test-Path $setupName) { Remove-Item $setupName -Force }
+          Copy-Item $setup.FullName $setupName
+          $sha = (Get-FileHash $setupName -Algorithm SHA256).Hash.ToLower()
+          $url = "https://github.com/${{ github.repository }}/releases/download/v$version/$setupName"
           $manifest = [ordered]@{
             version = $version
-            notes   = "解压即用的完整版请下载 win64 包；已安装用户会自动使用不含 node.exe 的更新包。设置 → 关于 可检查更新，新版本静默下载并在下次启动时安装。"
+            notes   = "双击 setup 安装即可使用。安装后关闭窗口会隐藏到托盘；设置 → 关于 可检查更新，新版本会在后台下载并在下次启动时静默安装。"
             url     = $url
             sha256  = $sha
           }
           $json = $manifest | ConvertTo-Json -Depth 3
           [IO.File]::WriteAllText((Join-Path $PWD "latest.json"), $json, (New-Object Text.UTF8Encoding($false)))
-          Write-Host "full $zipFull bytes=$((Get-Item $zipFull).Length)"
-          Write-Host "update $zipUpdate sha256=$sha bytes=$((Get-Item $zipUpdate).Length)"
+          Write-Host "installer $setupName sha256=$sha bytes=$((Get-Item $setupName).Length)"
 
       - name: Publish GitHub release
         if: steps.meta.outputs.exists == 'false'
@@ -155,7 +140,7 @@ jobs:
             -Body ([Text.Encoding]::UTF8.GetBytes($payload))
           Write-Host "created release $($release.html_url) id=$($release.id)"
 
-          foreach ($file in @("DavX-$version-win64.zip", "DavX-$version-update.zip", "latest.json")) {
+          foreach ($file in @("DavX-$version-setup.exe", "latest.json")) {
             $name = Split-Path $file -Leaf
             $upload = Invoke-RestMethod -Method Post `
               -Uri "https://uploads.github.com/repos/$repo/releases/$($release.id)/assets?name=$name" `

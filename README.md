@@ -133,21 +133,32 @@ PORT=8791 DAVX_ROOT=.davx-b DAVX_USER=b DAVX_PASS=b npm start
 
 ## Windows 桌面客户端（Tauri）
 
+### 安装（推荐）
+
+从 GitHub Releases 下载 `DavX-<version>-setup.exe`，双击安装：
+
+- 默认按**当前用户**安装，不需要管理员权限；安装后生成开始菜单/桌面快捷方式；
+- 安装包自带 `node.exe`、`server/`、`public/` 与生产依赖，本机无需安装 Node；
+- 数据（配置、账号、传输记录、更新缓存）在 `%LOCALAPPDATA%\com.davx.desktop`，覆盖安装不丢失；
+- 安装后 Windows 通知会显示 **DavX**（未安装的开发/旧便携运行会被系统归为 Windows PowerShell，这是 Tauri 通知在未注册应用身份时的行为）。
+
+### 从源码构建
+
 ```bash
 cd desktop
 npm install
-npm run build:debug        # 首次编译需要几分钟
-./src-tauri/target/debug/davx-desktop.exe
+npm run dev                       # 开发运行（使用仓库 server/ 与 PATH 中的 node）
+# 安装包：先把 node.exe 放进资源目录，再打包 NSIS
+mkdir -p src-tauri/resources && cp "$(which node)" src-tauri/resources/node.exe
+npx tauri build                   # 输出 src-tauri/target/release/bundle/nsis/*-setup.exe
 ```
 
 - 桌面窗口默认 1120×720（按屏幕工作区兜底，可自行缩放）。
-- 桌面壳启动时读取 `%LOCALAPPDATA%\com.davx.desktop\config.json`，在配置的端口（自动或固定）拉起同一个 Node 服务，并用一次性 `DAVX_UI_TOKEN` 让 WebView 免 Basic 弹窗；`/dav/` 仍然要求节点账号。
+- 桌面壳启动时读取 `%LOCALAPPDATA%\com.davx.desktop\config.json`，在配置的端口（自动或固定）拉起 Node 服务，并用一次性 `DAVX_UI_TOKEN` 让 WebView 免 Basic 弹窗；`/dav/` 仍要求节点账号。
 - 设置页的端口/账户/存储变更会调用节点重启：Node 退出码 42 → 壳拉起 `--await-restart` 新实例（先等 1.5s 释放 WebView2 锁）。
-- 默认只监听 `127.0.0.1`；要让其他机器连接这个桌面节点，在设置里切换到「局域网」或设置 `DAVX_DESKTOP_HOST=0.0.0.0`（并建议同时改掉默认密码）。
+- 默认只监听 `127.0.0.1`；要允许其他机器连接，在设置里切换到「局域网」或设置 `DAVX_DESKTOP_HOST=0.0.0.0`（并建议改掉默认密码）。
 - 存储目录：`%LOCALAPPDATA%\com.davx.desktop\data`；配置/日志：`com.davx.desktop\config.json`、`desktop.log`、`server.out.log`、`server.err.log`。
-- 关闭窗口只会隐藏到托盘：Node、WebDAV 监听与进行中的服务端传输继续运行；从托盘菜单「退出 DavX」才真正结束进程。
-- 便携发行版：GitHub Releases 的 `DavX-<version>-win64.zip` 解压即用（首次安装用完整包），内含 `davx-desktop.exe`、`node.exe`、`server/`、`public/` 与生产依赖，不要求本机安装 Node。自动更新使用更小的 `DavX-<version>-update.zip`（不含 `node.exe`），由客户端在后台下载。
-- 开发模式：`npm run dev`；验收：`node verify.mjs`（启动 exe、CDP 检查、设置读写、窗口截图、托盘命令、关闭隐藏、托盘退出后端口释放）与 `node restart-test.mjs`（改端口 → 重启 → 新端口生效 → 复位）。
+- 开发验收：`node verify.mjs`（启动 exe、CDP 检查、设置读写、窗口截图、托盘命令、关闭隐藏、托盘退出后端口释放）与 `node restart-test.mjs`（改端口 → 重启 → 新端口生效 → 复位）。
 
 ### 托盘与后台常驻
 
@@ -161,14 +172,13 @@ npm run build:debug        # 首次编译需要几分钟
 ### 自动更新（GitHub Releases）
 
 - 设置 → 关于 → **检查更新**：桌面端启动 6 秒后自动检查一次，之后每 6 小时一次；网页节点只展示可用版本，不下载。
-- 桌面壳会读取 Windows 系统代理（`ProxyEnable` / `ProxyServer`），仅通过 `undici` 的 ProxyAgent 交给更新请求使用；WebDAV 与局域网传输不经过代理。无系统代理时直连。后台下载超时 2 小时。
-- 默认通过 GitHub API 读取最新 Release：`https://api.github.com/repos/thinkbugs/DavX/releases/latest`，再经 `releases/assets/<id>` + `Accept: application/octet-stream` 下载 `latest.json` 和便携 ZIP（手动跟随签名 CDN 重定向）。这样不依赖 `github.com/.../releases/download/...` 直连，部分网络只放行 API/CDN 时也能更新。
-- 自定义/镜像：设置 `DAVX_UPDATE_URL` 可切回直连清单（字段 `version` / `notes` / `url` / `sha256`），测试也走这条路径。
-- 有新版本时 Node 后台静默下载 ZIP，边下边算 SHA-256，校验通过后写入 `%LOCALAPPDATA%\com.davx.desktop\pending-update.zip` + `pending-update.json`；下载失败或哈希不符会清掉临时文件并在「关于」显示错误。
-- **下次启动**时，Tauri 壳在拉起 Node 之前校验 pending 包：哈希一致且程序目录可写 → 启动隐藏的 PowerShell 助手等待当前进程退出 → 解压覆盖程序目录、删除 pending、启动新 exe。因此更新发生在下次启动，而不是运行中。
-- 程序目录只读（如 `C:\Program Files`）时会跳过自动安装并保留待安装包；便携版放在用户可写目录即可。
-- 发布由 `.github/workflows/release.yml` 完成：读取 `package.json` / `desktop/package.json` / `tauri.conf.json` 三处版本（必须一致）→ 生成图标 → `tauri build --no-bundle` → 组装含 `node.exe` 的便携 ZIP → 计算 SHA-256 → 写 `latest.json` → GitHub REST API 创建 Release 并上传资产。已存在同版本 Release 时自动跳过，避免重复构建。
-- 发新版：把三处版本号一起提升并推送到 `main`，工作流会产出新 Release；旧客户端下次检查即可看到更新。
+- 桌面壳读取 Windows 系统代理（`ProxyEnable` / `ProxyServer`），仅通过 `undici` 的 ProxyAgent 交给更新请求；WebDAV 与局域网传输不经过代理。无系统代理时直连，后台下载超时 2 小时。
+- 默认通过 GitHub API 读取最新 Release：`https://api.github.com/repos/thinkbugs/DavX/releases/latest`，再经 `releases/assets/<id>` + `Accept: application/octet-stream` 下载 `latest.json` 和安装包（手动跟随签名 CDN 重定向），不依赖 `github.com/.../releases/download/...` 直连。
+- 自定义/镜像：设置 `DAVX_UPDATE_URL` 可切回直连清单（`version` / `notes` / `url` / `sha256`），测试也走这条路径。
+- 有新版本时 Node 后台静默下载安装包，边下边算 SHA-256，校验通过后写入 `%LOCALAPPDATA%\com.davx.desktop\pending-update.exe` + `pending-update.json`；下载失败或哈希不符会清掉临时文件并在「关于」显示错误。
+- **下次启动**时，Tauri 壳校验哈希，启动隐藏的 PowerShell 助手等待当前进程退出 → 静默运行安装包（当前用户，无 UAC）→ 删除 pending → 启动新版 DavX。因此更新发生在下次启动，而不是运行中。
+- 发布由 `.github/workflows/release.yml` 完成：读取三处版本（必须一致）→ 生成图标 → 复制 `node.exe` 资源 → `tauri build`（NSIS）→ 收集安装包 → 计算 SHA-256 → 写 `latest.json` → GitHub REST API 创建 Release 并上传安装包与清单。已存在同版本 Release 时自动跳过。
+- 发新版：把三处版本号一起提升并推送到 `main`，工作流产出新的 setup；旧客户端下次检查即可更新。
 
 ## 目录结构
 
@@ -261,7 +271,7 @@ npm run update                                   # 31 项更新：版本比较�
 DAVX_BASE=http://127.0.0.1:8790 npm run test:ui  # 34 项浏览器端到端，会自行拉起第二台 davx 节点
 cd desktop && node verify.mjs && node restart-test.mjs  # 41 + 6 项桌面/重启验收（隔离数据目录，含托盘）
 
-合计 264 项自动化断言；另有便携包「写入 pending → 启动 → 哈希校验 → 解压覆盖 → 重启」的真机演练（见 `docs/TEST-REPORT.md`）。
+合计 264 项自动化断言；另有安装包「下载安装包 → 写入 pending → 启动 → 哈希校验 → 静默安装 → 重启」的真机演练（见 `docs/TEST-REPORT.md`）。
 ```
 
 `test:ui` 默认使用 `C:/Program Files/Google/Chrome/Application/chrome.exe`，可用 `CHROME_PATH` 指定；账号可用 `DAVX_USER` / `DAVX_PASS` 覆盖。Linux 旧脚本 `scripts/restart.sh`、`scripts/smoke.sh` 仍保留，但路径是 `/mnt/work` 且不含新功能断言。
