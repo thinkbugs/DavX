@@ -1,14 +1,1 @@
-{
-  "name": "davx-desktop",
-  "private": true,
-  "version": "0.2.0",
-  "scripts": {
-    "dev": "tauri dev",
-    "build": "tauri build",
-    "build:debug": "tauri build --debug --no-bundle",
-    "verify": "node verify.mjs"
-  },
-  "devDependencies": {
-    "@tauri-apps/cli": "^2.9.0"
-  }
-}
+ew0KICAibmFtZSI6ICJkYXZ4LWRlc2t0b3AiLA0KICAicHJpdmF0ZSI6IHRydWUsDQogICJ2ZXJzaW9uIjogIjAuMy4wIiwNCiAgInNjcmlwdHMiOiB7DQogICAgImRldiI6ICJ0YXVyaSBkZXYiLA0KICAgICJidWlsZCI6ICJ0YXVyaSBidWlsZCIsDQogICAgImJ1aWxkOmRlYnVnIjogInRhdXJpIGJ1aWxkIC0tZGVidWcgLS1uby1idW5kbGUiLA0KICAgICJ2ZXJpZnkiOiAibm9kZSB2ZXJpZnkubWpzIg0KICB9LA0KICAiZGV2RGVwZW5kZW5jaWVzIjogew0KICAgICJAdGF1cmktYXBwcy9jbGkiOiAiXjIuOS4wIg0KICB9DQp9DQo=

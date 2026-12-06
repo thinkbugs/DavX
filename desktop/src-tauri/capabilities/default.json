@@ -1,6 +1,1 @@
-{
-  "identifier": "default",
-  "description": "davx desktop window",
-  "windows": ["main"],
-  "permissions": ["core:default"]
-}
+ew0KICAiaWRlbnRpZmllciI6ICJkZWZhdWx0IiwNCiAgImRlc2NyaXB0aW9uIjogIkRhdlggZGVza3RvcCB3aW5kb3cgc2VydmVkIGJ5IHRoZSBsb2NhbCBub2RlIiwNCiAgIndpbmRvd3MiOiBbDQogICAgIm1haW4iDQogIF0sDQogICJyZW1vdGUiOiB7DQogICAgInVybHMiOiBbDQogICAgICAiaHR0cDovLzEyNy4wLjAuMToqIg0KICAgIF0NCiAgfSwNCiAgInBlcm1pc3Npb25zIjogWw0KICAgICJjb3JlOmRlZmF1bHQiLA0KICAgICJhbGxvdy10cmF5LXNldC1zdGF0dXMiLA0KICAgICJhbGxvdy1kZXNrdG9wLXN0YXRlIiwNCiAgICAiYWxsb3ctZGVza3RvcC1ub3RpZnkiLA0KICAgICJhbGxvdy1zaG93LW1haW4iLA0KICAgICJhbGxvdy1xdWl0LWFwcCINCiAgXQ0KfQ==
