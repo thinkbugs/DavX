@@ -1,1 +1,164 @@
-Ly8gUmVzdGFydC1wYXRoIHRlc3Q6IGNoYW5naW5nIGEgc3RhcnR1cCBzZXR0aW5nIG11c3QgcmVzdGFydCB0aGUgVGF1cmkgYXBwIGFuZA0KLy8gYnJpbmcgdGhlIG5vZGUgYmFjayBvbiB0aGUgbmV3IHBvcnQsIHRoZW4gcmVzZXQgYmFjayB0byBhdXRvLg0KaW1wb3J0IHsgc3Bhd24sIGV4ZWNGaWxlU3luYyB9IGZyb20gJ25vZGU6Y2hpbGRfcHJvY2Vzcyc7DQppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcyc7DQppbXBvcnQgbmV0IGZyb20gJ25vZGU6bmV0JzsNCmltcG9ydCBvcyBmcm9tICdub2RlOm9zJzsNCmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCc7DQoNCmNvbnN0IEhFUkUgPSBwcm9jZXNzLmN3ZCgpOw0KY29uc3QgRVhFID0gcGF0aC5qb2luKEhFUkUsICdzcmMtdGF1cmknLCAndGFyZ2V0JywgJ2RlYnVnJywgJ2RhdngtZGVza3RvcC5leGUnKTsNCmNvbnN0IFRFU1RfREFUQSA9IGZzLm1rZHRlbXBTeW5jKHBhdGguam9pbihvcy50bXBkaXIoKSwgJ2RhdngtcmVzdGFydC1kYXRhLScpKTsNCmNvbnN0IENEUF9QT1JUID0gOTIyNzsNCmNvbnN0IEFVVEggPSAnQmFzaWMgJyArIEJ1ZmZlci5mcm9tKCdkYXZ4OmRhdngnKS50b1N0cmluZygnYmFzZTY0Jyk7DQpjb25zdCByZXN1bHRzID0gW107DQpjb25zdCBzbGVlcCA9IChtcykgPT4gbmV3IFByb21pc2UoKHIpID0+IHNldFRpbWVvdXQociwgbXMpKTsNCmNvbnN0IG9rID0gKG5hbWUsIGNvbmQsIGRldGFpbCA9ICcnKSA9PiB7DQogIHJlc3VsdHMucHVzaCh7IG5hbWUsIHBhc3M6ICEhY29uZCwgZGV0YWlsIH0pOw0KICBpZiAoIWNvbmQpIGNvbnNvbGUubG9nKGBGQUlMICAke25hbWV9ICAke2RldGFpbH1gKTsNCn07DQoNCmNvbnN0IGZyZWVQb3J0ID0gKCkgPT4gbmV3IFByb21pc2UoKHJlc29sdmUpID0+IHsNCiAgY29uc3QgcyA9IG5ldC5jcmVhdGVTZXJ2ZXIoKTsNCiAgcy5saXN0ZW4oMCwgJzEyNy4wLjAuMScsICgpID0+IHsgY29uc3QgcCA9IHMuYWRkcmVzcygpLnBvcnQ7IHMuY2xvc2UoKCkgPT4gcmVzb2x2ZShwKSk7IH0pOw0KfSk7DQoNCmFzeW5jIGZ1bmN0aW9uIGZpbmRUYXJnZXQoKSB7DQogIHRyeSB7DQogICAgY29uc3QgbGlzdCA9IGF3YWl0IChhd2FpdCBmZXRjaChgaHR0cDovLzEyNy4wLjAuMToke0NEUF9QT1JUfS9qc29uL2xpc3RgKSkuanNvbigpOw0KICAgIHJldHVybiBsaXN0LmZpbmQoKHQpID0+IHQudHlwZSA9PT0gJ3BhZ2UnICYmIC8xMjdcLjBcLjBcLjEvLnRlc3QodC51cmwgfHwgJycpKTsNCiAgfSBjYXRjaCB7IHJldHVybiBudWxsOyB9DQp9DQoNCmFzeW5jIGZ1bmN0aW9uIGNvbm5lY3QoKSB7DQogIGxldCB0YXJnZXQ7DQogIGZvciAobGV0IGkgPSAwOyBpIDwgMTIwICYmICF0YXJnZXQ7IGkrKykgeyB0YXJnZXQgPSBhd2FpdCBmaW5kVGFyZ2V0KCk7IGlmICghdGFyZ2V0KSBhd2FpdCBzbGVlcCgyNTApOyB9DQogIGlmICghdGFyZ2V0KSB0aHJvdyBuZXcgRXJyb3IoJ25vIENEUCBwYWdlIHRhcmdldCcpOw0KICBjb25zdCB3cyA9IG5ldyBXZWJTb2NrZXQodGFyZ2V0LndlYlNvY2tldERlYnVnZ2VyVXJsKTsNCiAgYXdhaXQgbmV3IFByb21pc2UoKHJlcywgcmVqKSA9PiB7IHdzLm9ub3BlbiA9IHJlczsgd3Mub25lcnJvciA9IHJlajsgfSk7DQogIGxldCBzZXEgPSAwOw0KICBjb25zdCBwZW5kaW5nID0gbmV3IE1hcCgpOw0KICB3cy5vbm1lc3NhZ2UgPSAoZXYpID0+IHsNCiAgICBjb25zdCBtID0gSlNPTi5wYXJzZShldi5kYXRhKTsNCiAgICBpZiAobS5pZCAmJiBwZW5kaW5nLmhhcyhtLmlkKSkgew0KICAgICAgY29uc3QgeyByZXMsIHJlaiB9ID0gcGVuZGluZy5nZXQobS5pZCk7DQogICAgICBwZW5kaW5nLmRlbGV0ZShtLmlkKTsNCiAgICAgIG0uZXJyb3IgPyByZWoobmV3IEVycm9yKG0uZXJyb3IubWVzc2FnZSkpIDogcmVzKG0ucmVzdWx0KTsNCiAgICB9DQogIH07DQogIGNvbnN0IHNlbmQgPSAobWV0aG9kLCBwYXJhbXMgPSB7fSkgPT4gbmV3IFByb21pc2UoKHJlcywgcmVqKSA9PiB7DQogICAgY29uc3QgaWQgPSArK3NlcTsNCiAgICBwZW5kaW5nLnNldChpZCwgeyByZXMsIHJlaiB9KTsNCiAgICB3cy5zZW5kKEpTT04uc3RyaW5naWZ5KHsgaWQsIG1ldGhvZCwgcGFyYW1zIH0pKTsNCiAgfSk7DQogIGNvbnN0IGV2YWxKUyA9IGFzeW5jIChleHByZXNzaW9uKSA9PiB7DQogICAgY29uc3QgciA9IGF3YWl0IHNlbmQoJ1J1bnRpbWUuZXZhbHVhdGUnLCB7IGV4cHJlc3Npb24sIGF3YWl0UHJvbWlzZTogdHJ1ZSwgcmV0dXJuQnlWYWx1ZTogdHJ1ZSB9KTsNCiAgICBpZiAoci5leGNlcHRpb25EZXRhaWxzKSB0aHJvdyBuZXcgRXJyb3Ioci5leGNlcHRpb25EZXRhaWxzLmV4Y2VwdGlvbj8uZGVzY3JpcHRpb24gfHwgci5leGNlcHRpb25EZXRhaWxzLnRleHQpOw0KICAgIHJldHVybiByLnJlc3VsdC52YWx1ZTsNCiAgfTsNCiAgYXdhaXQgc2VuZCgnUnVudGltZS5lbmFibGUnKTsNCiAgZm9yIChsZXQgaSA9IDA7IGkgPCAxNTA7IGkrKykgew0KICAgIHRyeSB7DQogICAgICBpZiAoYXdhaXQgZXZhbEpTKGBkb2N1bWVudC5yZWFkeVN0YXRlID09PSAnY29tcGxldGUnICYmICEhZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2xvY2FsRGF2SGludCcpYCkpIGJyZWFrOw0KICAgIH0gY2F0Y2ggeyAvKiBwYWdlIG5hdmlnYXRpbmcgKi8gfQ0KICAgIGF3YWl0IHNsZWVwKDIwMCk7DQogIH0NCiAgbGV0IGhpbnQgPSAnJzsNCiAgZm9yIChsZXQgaSA9IDA7IGkgPCAxMDA7IGkrKykgew0KICAgIHRyeSB7DQogICAgICBoaW50ID0gYXdhaXQgZXZhbEpTKGBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnbG9jYWxEYXZIaW50JykudGV4dENvbnRlbnRgKTsNCiAgICAgIGlmICgvXC9kYXZcLy8udGVzdChoaW50KSkgYnJlYWs7DQogICAgfSBjYXRjaCB7IC8qIGxvYWRpbmcgKi8gfQ0KICAgIGF3YWl0IHNsZWVwKDE1MCk7DQogIH0NCiAgcmV0dXJuIHsgd3MsIGV2YWxKUywgaGludCwgaWQ6IHRhcmdldC5pZCB9Ow0KfQ0KDQphc3luYyBmdW5jdGlvbiB3YWl0UmVzdGFydChwcmV2aW91cykgew0KICAvLyB0aGUgcmVzdGFydGVkIHByb2Nlc3MgYnJpbmdzIGEgbmV3IFdlYlZpZXcyIHRhcmdldA0KICBmb3IgKGxldCBpID0gMDsgaSA8IDE2MDsgaSsrKSB7DQogICAgYXdhaXQgc2xlZXAoMjUwKTsNCiAgICBjb25zdCB0ID0gYXdhaXQgZmluZFRhcmdldCgpOw0KICAgIGlmICghdCB8fCB0LmlkID09PSBwcmV2aW91cy5pZCkgY29udGludWU7DQogICAgdHJ5IHsNCiAgICAgIGNvbnN0IGMgPSBhd2FpdCBjb25uZWN0KCk7DQogICAgICBpZiAoYy5oaW50KSByZXR1cm4gYzsNCiAgICAgIGMud3MuY2xvc2UoKTsNCiAgICB9IGNhdGNoIHsgLyogbWlkLWJvb3QgdGFyZ2V0ICovIH0NCiAgfQ0KICB0aHJvdyBuZXcgRXJyb3IoJ2FwcCBkaWQgbm90IGNvbWUgYmFjayBhZnRlciByZXN0YXJ0Jyk7DQp9DQoNCmZ1bmN0aW9uIGNsb3NlQWxsKCkgew0KICB0cnkgew0KICAgIGV4ZWNGaWxlU3luYygncG93ZXJzaGVsbCcsIFsnLU5vUHJvZmlsZScsICctQ29tbWFuZCcsDQogICAgICAiR2V0LVByb2Nlc3MgZGF2eC1kZXNrdG9wIC1FcnJvckFjdGlvbiBTaWxlbnRseUNvbnRpbnVlIHwgRm9yRWFjaC1PYmplY3QgeyAkXy5DbG9zZU1haW5XaW5kb3coKSB8IE91dC1OdWxsIH07IFN0YXJ0LVNsZWVwIC1NaWxsaXNlY29uZHMgODAwOyBHZXQtUHJvY2VzcyBkYXZ4LWRlc2t0b3AgLUVycm9yQWN0aW9uIFNpbGVudGx5Q29udGludWUgfCBTdG9wLVByb2Nlc3MgLUZvcmNlIl0pOw0KICB9IGNhdGNoIHsgLyogaWdub3JlICovIH0NCn0NCg0KbGV0IGNoaWxkOw0KbGV0IGN1cnJlbnQ7DQp0cnkgew0KICBpZiAoIWZzLmV4aXN0c1N5bmMoRVhFKSkgdGhyb3cgbmV3IEVycm9yKGBtaXNzaW5nIGV4ZTogJHtFWEV9YCk7DQogIGNoaWxkID0gc3Bhd24oRVhFLCBbXSwgew0KICAgIHN0ZGlvOiAnaWdub3JlJywNCiAgICBlbnY6IHsNCiAgICAgIC4uLnByb2Nlc3MuZW52LA0KICAgICAgREFWWF9BUFBfREFUQTogVEVTVF9EQVRBLA0KICAgICAgV0VCVklFVzJfQURESVRJT05BTF9CUk9XU0VSX0FSR1VNRU5UUzogYC0tcmVtb3RlLWRlYnVnZ2luZy1wb3J0PSR7Q0RQX1BPUlR9IC0tcmVtb3RlLWFsbG93LW9yaWdpbnM9KmAsDQogICAgfSwNCiAgfSk7DQogIGN1cnJlbnQgPSBhd2FpdCBjb25uZWN0KCk7DQogIGNvbnN0IGZpcnN0ID0gY3VycmVudC5oaW50Lm1hdGNoKC86KFxkKylcL2RhdlwvLyk7DQogIG9rKCdhcHAgc3RhcnRzIHdpdGggYSBsb2NhbCBEQVYgcG9ydCcsICEhZmlyc3QsIGN1cnJlbnQuaGludCk7DQogIGNvbnN0IGZpcnN0UG9ydCA9IGZpcnN0ID8gTnVtYmVyKGZpcnN0WzFdKSA6IDA7DQogIGNvbnN0IG9yaWdpbiA9IGBodHRwOi8vMTI3LjAuMC4xOiR7Zmlyc3RQb3J0fWA7DQoNCiAgY29uc3QgZml4ZWQgPSBhd2FpdCBmcmVlUG9ydCgpOw0KICBjb25zdCBwYXRjaCA9IGF3YWl0IGZldGNoKGAke29yaWdpbn0vYXBpL3NldHRpbmdzYCwgew0KICAgIG1ldGhvZDogJ1BBVENIJywNCiAgICBoZWFkZXJzOiB7IEF1dGhvcml6YXRpb246IEFVVEgsICdDb250ZW50LVR5cGUnOiAnYXBwbGljYXRpb24vanNvbicgfSwNCiAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IHNlcnZlcjogeyBwb3J0OiBmaXhlZCB9IH0pLA0KICB9KTsNCiAgY29uc3QgcGF0Y2hKc29uID0gYXdhaXQgcGF0Y2guanNvbigpOw0KICBvaygncG9ydCBjaGFuZ2UgaXMgc2F2ZWQgYXMgcmVzdGFydC1yZXF1aXJlZCcsIHBhdGNoLm9rICYmIHBhdGNoSnNvbi5yZXN0YXJ0UmVxdWlyZWQuaW5jbHVkZXMoJ3NlcnZlci5wb3J0JyksIEpTT04uc3RyaW5naWZ5KHBhdGNoSnNvbi5yZXN0YXJ0UmVxdWlyZWQpKTsNCg0KICBjb25zdCBwcmV2ID0geyBpZDogY3VycmVudC5pZCB9Ow0KICBjdXJyZW50LndzLmNsb3NlKCk7DQogIGNvbnN0IHJlc3RhcnQgPSBhd2FpdCBmZXRjaChgJHtvcmlnaW59L2FwaS9zZXR0aW5ncy9yZXN0YXJ0YCwgeyBtZXRob2Q6ICdQT1NUJywgaGVhZGVyczogeyBBdXRob3JpemF0aW9uOiBBVVRIIH0gfSk7DQogIG9rKCdzdXBlcnZpc2VkIG5vZGUgYWNjZXB0cyByZXN0YXJ0JywgcmVzdGFydC5vaywgU3RyaW5nKHJlc3RhcnQuc3RhdHVzKSk7DQogIGF3YWl0IHJlc3RhcnQuYXJyYXlCdWZmZXIoKTsNCg0KICBjdXJyZW50ID0gYXdhaXQgd2FpdFJlc3RhcnQocHJldik7DQogIGNvbnN0IHNlY29uZCA9IGN1cnJlbnQuaGludC5tYXRjaCgvOihcZCspXC9kYXZcLy8pOw0KICBvaygncmVzdGFydGVkIGFwcCBiaW5kcyB0aGUgY29uZmlndXJlZCBwb3J0Jywgc2Vjb25kICYmIE51bWJlcihzZWNvbmRbMV0pID09PSBmaXhlZCwgYCR7Y3VycmVudC5oaW50fSB3YW50PSR7Zml4ZWR9YCk7DQogIGNvbnN0IG9yaWdpbjIgPSBgaHR0cDovLzEyNy4wLjAuMToke3NlY29uZCA/IHNlY29uZFsxXSA6IDB9YDsNCiAgY29uc3QgcyA9IGF3YWl0IChhd2FpdCBmZXRjaChgJHtvcmlnaW4yfS9hcGkvc2V0dGluZ3NgLCB7IGhlYWRlcnM6IHsgQXV0aG9yaXphdGlvbjogQVVUSCB9IH0pKS5qc29uKCk7DQogIG9rKCdzZXR0aW5ncyBzdXJ2aXZlZCB0aGUgcmVzdGFydCcsIE51bWJlcihzLnNldHRpbmdzLnNlcnZlci5wb3J0KSA9PT0gZml4ZWQgJiYgcy5ydW50aW1lLnBvcnQgPT09IGZpeGVkLCBKU09OLnN0cmluZ2lmeShzLnNldHRpbmdzLnNlcnZlcikpOw0KDQogIC8vIHJlc2V0IHRvIGF1dG8gYW5kIHJlc3RhcnQgYWdhaW4NCiAgY29uc3QgcmVzZXQgPSBhd2FpdCBmZXRjaChgJHtvcmlnaW4yfS9hcGkvc2V0dGluZ3NgLCB7DQogICAgbWV0aG9kOiAnUEFUQ0gnLCBoZWFkZXJzOiB7IEF1dGhvcml6YXRpb246IEFVVEgsICdDb250ZW50LVR5cGUnOiAnYXBwbGljYXRpb24vanNvbicgfSwNCiAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IHNlcnZlcjogeyBwb3J0OiAwIH0gfSksDQogIH0pOw0KICBhd2FpdCByZXNldC5hcnJheUJ1ZmZlcigpOw0KICBjb25zdCBwcmV2MiA9IHsgaWQ6IGN1cnJlbnQuaWQgfTsNCiAgY3VycmVudC53cy5jbG9zZSgpOw0KICBjb25zdCByZXN0YXJ0MiA9IGF3YWl0IGZldGNoKGAke29yaWdpbjJ9L2FwaS9zZXR0aW5ncy9yZXN0YXJ0YCwgeyBtZXRob2Q6ICdQT1NUJywgaGVhZGVyczogeyBBdXRob3JpemF0aW9uOiBBVVRIIH0gfSk7DQogIGF3YWl0IHJlc3RhcnQyLmFycmF5QnVmZmVyKCk7DQogIGN1cnJlbnQgPSBhd2FpdCB3YWl0UmVzdGFydChwcmV2Mik7DQogIGNvbnN0IHRoaXJkID0gY3VycmVudC5oaW50Lm1hdGNoKC86KFxkKylcL2RhdlwvLyk7DQogIG9rKCdhdXRvIHBvcnQgcGlja3MgYSBmcmVzaCBwb3J0IGFmdGVyIHJlc3RhcnQnLCB0aGlyZCAmJiBOdW1iZXIodGhpcmRbMV0pICE9PSBmaXhlZCwgY3VycmVudC5oaW50KTsNCn0gZmluYWxseSB7DQogIHRyeSB7IGN1cnJlbnQ/LndzPy5jbG9zZSgpOyB9IGNhdGNoIHsgLyogaWdub3JlICovIH0NCiAgY2xvc2VBbGwoKTsNCiAgdHJ5IHsgY2hpbGQ/LmtpbGwoKTsgfSBjYXRjaCB7IC8qIGlnbm9yZSAqLyB9DQogIHRyeSB7IGZzLnJtU3luYyhURVNUX0RBVEEsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KTsgfSBjYXRjaCB7IC8qIGlnbm9yZSAqLyB9DQp9DQoNCmNvbnN0IHBhc3MgPSByZXN1bHRzLmZpbHRlcigocikgPT4gci5wYXNzKS5sZW5ndGg7DQpjb25zb2xlLmxvZyhgXG4ke3Bhc3N9LyR7cmVzdWx0cy5sZW5ndGh9IHJlc3RhcnQgY2hlY2tzIHBhc3NlZGApOw0KaWYgKHBhc3MgIT09IHJlc3VsdHMubGVuZ3RoKSB7DQogIGZvciAoY29uc3QgciBvZiByZXN1bHRzLmZpbHRlcigoeCkgPT4gIXgucGFzcykpIGNvbnNvbGUubG9nKGAgLSAke3IubmFtZX06ICR7ci5kZXRhaWx9YCk7DQogIHByb2Nlc3MuZXhpdENvZGUgPSAxOw0KfQ0K
+// Restart-path test: changing a startup setting must restart the Tauri app and
+// bring the node back on the new port, then reset back to auto.
+import { spawn, execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import net from 'node:net';
+import os from 'node:os';
+import path from 'node:path';
+
+const HERE = process.cwd();
+const EXE = path.join(HERE, 'src-tauri', 'target', 'debug', 'davx-desktop.exe');
+const TEST_DATA = fs.mkdtempSync(path.join(os.tmpdir(), 'davx-restart-data-'));
+const CDP_PORT = 9227;
+const AUTH = 'Basic ' + Buffer.from('davx:davx').toString('base64');
+const results = [];
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const ok = (name, cond, detail = '') => {
+  results.push({ name, pass: !!cond, detail });
+  if (!cond) console.log(`FAIL  ${name}  ${detail}`);
+};
+
+const freePort = () => new Promise((resolve) => {
+  const s = net.createServer();
+  s.listen(0, '127.0.0.1', () => { const p = s.address().port; s.close(() => resolve(p)); });
+});
+
+async function findTarget() {
+  try {
+    const list = await (await fetch(`http://127.0.0.1:${CDP_PORT}/json/list`)).json();
+    return list.find((t) => t.type === 'page' && /127\.0\.0\.1/.test(t.url || ''));
+  } catch { return null; }
+}
+
+async function connect() {
+  let target;
+  for (let i = 0; i < 120 && !target; i++) { target = await findTarget(); if (!target) await sleep(250); }
+  if (!target) throw new Error('no CDP page target');
+  const ws = new WebSocket(target.webSocketDebuggerUrl);
+  await new Promise((res, rej) => { ws.onopen = res; ws.onerror = rej; });
+  let seq = 0;
+  const pending = new Map();
+  ws.onmessage = (ev) => {
+    const m = JSON.parse(ev.data);
+    if (m.id && pending.has(m.id)) {
+      const { res, rej } = pending.get(m.id);
+      pending.delete(m.id);
+      m.error ? rej(new Error(m.error.message)) : res(m.result);
+    }
+  };
+  const send = (method, params = {}) => new Promise((res, rej) => {
+    const id = ++seq;
+    pending.set(id, { res, rej });
+    ws.send(JSON.stringify({ id, method, params }));
+  });
+  const evalJS = async (expression) => {
+    const r = await send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
+    if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text);
+    return r.result.value;
+  };
+  await send('Runtime.enable');
+  for (let i = 0; i < 150; i++) {
+    try {
+      if (await evalJS(`document.readyState === 'complete' && !!document.getElementById('localDavHint')`)) break;
+    } catch { /* page navigating */ }
+    await sleep(200);
+  }
+  let hint = '';
+  for (let i = 0; i < 100; i++) {
+    try {
+      hint = await evalJS(`document.getElementById('localDavHint').textContent`);
+      if (/\/dav\//.test(hint)) break;
+    } catch { /* loading */ }
+    await sleep(150);
+  }
+  return { ws, evalJS, hint, id: target.id };
+}
+
+async function waitRestart(previous) {
+  // the restarted process brings a new WebView2 target
+  for (let i = 0; i < 160; i++) {
+    await sleep(250);
+    const t = await findTarget();
+    if (!t || t.id === previous.id) continue;
+    try {
+      const c = await connect();
+      if (c.hint) return c;
+      c.ws.close();
+    } catch { /* mid-boot target */ }
+  }
+  throw new Error('app did not come back after restart');
+}
+
+function closeAll() {
+  try {
+    execFileSync('powershell', ['-NoProfile', '-Command',
+      "Get-Process davx-desktop -ErrorAction SilentlyContinue | ForEach-Object { $_.CloseMainWindow() | Out-Null }; Start-Sleep -Milliseconds 800; Get-Process davx-desktop -ErrorAction SilentlyContinue | Stop-Process -Force"]);
+  } catch { /* ignore */ }
+}
+
+let child;
+let current;
+try {
+  if (!fs.existsSync(EXE)) throw new Error(`missing exe: ${EXE}`);
+  child = spawn(EXE, [], {
+    stdio: 'ignore',
+    env: {
+      ...process.env,
+      DAVX_APP_DATA: TEST_DATA,
+      WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: `--remote-debugging-port=${CDP_PORT} --remote-allow-origins=*`,
+    },
+  });
+  current = await connect();
+  const first = current.hint.match(/:(\d+)\/dav\//);
+  ok('app starts with a local DAV port', !!first, current.hint);
+  const firstPort = first ? Number(first[1]) : 0;
+  const origin = `http://127.0.0.1:${firstPort}`;
+
+  const fixed = await freePort();
+  const patch = await fetch(`${origin}/api/settings`, {
+    method: 'PATCH',
+    headers: { Authorization: AUTH, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ server: { port: fixed } }),
+  });
+  const patchJson = await patch.json();
+  ok('port change is saved as restart-required', patch.ok && patchJson.restartRequired.includes('server.port'), JSON.stringify(patchJson.restartRequired));
+
+  const prev = { id: current.id };
+  current.ws.close();
+  const restart = await fetch(`${origin}/api/settings/restart`, { method: 'POST', headers: { Authorization: AUTH } });
+  ok('supervised node accepts restart', restart.ok, String(restart.status));
+  await restart.arrayBuffer();
+
+  current = await waitRestart(prev);
+  const second = current.hint.match(/:(\d+)\/dav\//);
+  ok('restarted app binds the configured port', second && Number(second[1]) === fixed, `${current.hint} want=${fixed}`);
+  const origin2 = `http://127.0.0.1:${second ? second[1] : 0}`;
+  const s = await (await fetch(`${origin2}/api/settings`, { headers: { Authorization: AUTH } })).json();
+  ok('settings survived the restart', Number(s.settings.server.port) === fixed && s.runtime.port === fixed, JSON.stringify(s.settings.server));
+
+  // reset to auto and restart again
+  const reset = await fetch(`${origin2}/api/settings`, {
+    method: 'PATCH', headers: { Authorization: AUTH, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ server: { port: 0 } }),
+  });
+  await reset.arrayBuffer();
+  const prev2 = { id: current.id };
+  current.ws.close();
+  const restart2 = await fetch(`${origin2}/api/settings/restart`, { method: 'POST', headers: { Authorization: AUTH } });
+  await restart2.arrayBuffer();
+  current = await waitRestart(prev2);
+  const third = current.hint.match(/:(\d+)\/dav\//);
+  ok('auto port picks a fresh port after restart', third && Number(third[1]) !== fixed, current.hint);
+} finally {
+  try { current?.ws?.close(); } catch { /* ignore */ }
+  closeAll();
+  try { child?.kill(); } catch { /* ignore */ }
+  try { fs.rmSync(TEST_DATA, { recursive: true, force: true }); } catch { /* ignore */ }
+}
+
+const pass = results.filter((r) => r.pass).length;
+console.log(`\n${pass}/${results.length} restart checks passed`);
+if (pass !== results.length) {
+  for (const r of results.filter((x) => !x.pass)) console.log(` - ${r.name}: ${r.detail}`);
+  process.exitCode = 1;
+}

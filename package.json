@@ -1,1 +1,25 @@
-ew0KICAibmFtZSI6ICJkYXZ4IiwNCiAgInZlcnNpb24iOiAiMC4zLjAiLA0KICAicHJpdmF0ZSI6IHRydWUsDQogICJ0eXBlIjogIm1vZHVsZSIsDQogICJkZXNjcmlwdGlvbiI6ICJUd28tcGFuZSBXZWJEQVYgZmlsZSBtYW5hZ2VyICYgdHJhbnNmZXIgYXBwIiwNCiAgInNjcmlwdHMiOiB7DQogICAgInN0YXJ0IjogIm5vZGUgc2VydmVyL2luZGV4LmpzIiwNCiAgICAibW9jayI6ICJub2RlIG1vY2svd2ViZGF2LXNlcnZlci5qcyIsDQogICAgImRldiI6ICJub2RlIHNlcnZlci9pbmRleC5qcyIsDQogICAgInNtb2tlIjogIm5vZGUgc2NyaXB0cy9zbW9rZS5tanMiLA0KICAgICJkYXYiOiAibm9kZSBzY3JpcHRzL2Rhdi1zbW9rZS5tanMiLA0KICAgICJ0ZXN0OnVpIjogIm5vZGUgc2NyaXB0cy91aS1lMmUubWpzIiwNCiAgICAic2V0dGluZ3MiOiAibm9kZSBzY3JpcHRzL3NldHRpbmdzLXNtb2tlLm1qcyIsDQogICAgImxvY2FsZnMiOiAibm9kZSBzY3JpcHRzL2xvY2FsLWZzLXNtb2tlLm1qcyIsDQogICAgInBlZXJmaWxlcyI6ICJub2RlIHNjcmlwdHMvcGVlci1maWxlcy1zbW9rZS5tanMiLA0KICAgICJhY2NvdW50cyI6ICJub2RlIHNjcmlwdHMvYWNjb3VudHMtc21va2UubWpzIiwNCiAgICAidXBkYXRlIjogIm5vZGUgc2NyaXB0cy91cGRhdGUtc21va2UubWpzIg0KICB9LA0KICAiZGVwZW5kZW5jaWVzIjogew0KICAgICJleHByZXNzIjogIl40LjE5LjIiLA0KICAgICJmYXN0LXhtbC1wYXJzZXIiOiAiXjQuNC4xIiwNCiAgICAidW5kaWNpIjogIl43LjE2LjAiDQogIH0NCn0=
+{
+  "name": "davx",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Two-pane WebDAV file manager & transfer app",
+  "scripts": {
+    "start": "node server/index.js",
+    "mock": "node mock/webdav-server.js",
+    "dev": "node server/index.js",
+    "smoke": "node scripts/smoke.mjs",
+    "dav": "node scripts/dav-smoke.mjs",
+    "test:ui": "node scripts/ui-e2e.mjs",
+    "settings": "node scripts/settings-smoke.mjs",
+    "localfs": "node scripts/local-fs-smoke.mjs",
+    "peerfiles": "node scripts/peer-files-smoke.mjs",
+    "accounts": "node scripts/accounts-smoke.mjs",
+    "update": "node scripts/update-smoke.mjs"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "fast-xml-parser": "^4.4.1",
+    "undici": "^7.16.0"
+  }
+}

@@ -1,1 +1,57 @@
-IyEvYmluL2Jhc2gKc2V0IC11CmNkIC9tbnQvd29yay9kYXZ4CkI9aHR0cDovLzEyNy4wLjAuMTo4Nzg3CmpxX2dldCgpIHsgcHl0aG9uMyAtYyAiaW1wb3J0IGpzb24sc3lzO2Q9anNvbi5sb2FkKHN5cy5zdGRpbik7cHJpbnQoZC5nZXQoJyQxJywnJykpIjsgfQoKUz0kKGN1cmwgLXMgLVggUE9TVCAkQi9hcGkvY29ubmVjdCAtSCAnQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9qc29uJyBcCiAgLWQgJ3siYmFzZVVybCI6Imh0dHA6Ly8xMjcuMC4wLjE6OTk5OS8iLCJ1c2VybmFtZSI6ImRlbW8iLCJwYXNzd29yZCI6ImRlbW8ifScgfCBqcV9nZXQgc2Vzc2lvbikKZWNobyAiU0VTU0lPTj0kUyIKCmVjaG8gIi0tLSAxLiBsaXN0IC9kb2NzIChudW1lcmljIGRpciBuYW1lIG11c3Qgc3RheSBhIHN0cmluZykiCmN1cmwgLXMgIiRCL2FwaS9saXN0P3BhdGg9L2RvY3MiIC1IICJ4LWRhdi1zZXNzaW9uOiAkUyIKCmVjaG8KZWNobyAiLS0tIDIuIG1rZGlyIgpjdXJsIC1zIC1YIFBPU1QgJEIvYXBpL21rZGlyIC1IICJ4LWRhdi1zZXNzaW9uOiAkUyIgLUggJ0NvbnRlbnQtVHlwZTogYXBwbGljYXRpb24vanNvbicgXAogIC1kICd7InBhdGgiOiIvIiwibmFtZSI6IuaWsOW7uuebruW9lSJ9JwoKZWNobwplY2hvICItLS0gMy4gdXBsb2FkIFVURi04IG5hbWUiCnByaW50ZiAndXBsb2FkZWQgY29udGVudCAxMjM0NVxuJyA+IC90bXAvdXAudHh0CmN1cmwgLXMgLVggUFVUICIkQi9hcGkvdXBsb2FkP2Rpcj0vZG9jcyZuYW1lPSVFNiVCNSU4QiVFOCVBRiU5NS50eHQiIFwKICAtSCAieC1kYXYtc2Vzc2lvbjogJFMiIC0tZGF0YS1iaW5hcnkgQC90bXAvdXAudHh0CgplY2hvCmVjaG8gIi0tLSA0LiBzZXJ2ZXItc2lkZSBjb3B5IChieXRlcyBuZXZlciB0b3VjaCB0aGUgYnJvd3NlcikiCmN1cmwgLXMgLVggUE9TVCAkQi9hcGkvY29weSAtSCAnQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9qc29uJyBcCiAgLWQgIntcImZyb21TZXNzaW9uXCI6XCIkU1wiLFwiZnJvbVBhdGhcIjpcIi9kb2NzL+a1i+ivlS50eHRcIixcInRvU2Vzc2lvblwiOlwiJFNcIixcInRvUGF0aFwiOlwiL2RvY3MvY29waWVkLnR4dFwifSIKCmVjaG8KZWNobyAiLS0tIDUuIGRvd25sb2FkIHJvdW5kLXRyaXAiCmN1cmwgLXMgIiRCL2FwaS9kb3dubG9hZD9wYXRoPS9kb2NzL2NvcGllZC50eHQiIC1IICJ4LWRhdi1zZXNzaW9uOiAkUyIKCmVjaG8gIi0tLSA2LiBNT1ZFIgpjdXJsIC1zIC1YIFBPU1QgJEIvYXBpL21vdmUgLUggIngtZGF2LXNlc3Npb246ICRTIiAtSCAnQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9qc29uJyBcCiAgLWQgJ3siZnJvbSI6Ii9kb2NzL2NvcGllZC50eHQiLCJ0byI6Ii9tb3ZlZC50eHQifScKCmVjaG8KZWNobyAiLS0tIDcuIHJvb3QgbGlzdGluZyIKY3VybCAtcyAiJEIvYXBpL2xpc3Q/cGF0aD0vIiAtSCAieC1kYXYtc2Vzc2lvbjogJFMiIHwgcHl0aG9uMyAtbSBqc29uLnRvb2wKCmVjaG8gIi0tLSA4LiBiYWQgY3JlZGVudGlhbHMgbXVzdCA0MDEsIG5vdCA1MDAiCmN1cmwgLXMgLW8gL2Rldi9udWxsIC13ICJjb25uZWN0LXN0YXR1cz0le2h0dHBfY29kZX1cbiIgLVggUE9TVCAkQi9hcGkvY29ubmVjdCBcCiAgLUggJ0NvbnRlbnQtVHlwZTogYXBwbGljYXRpb24vanNvbicgLWQgJ3siYmFzZVVybCI6Imh0dHA6Ly8xMjcuMC4wLjE6OTk5OS8iLCJ1c2VybmFtZSI6ImRlbW8iLCJwYXNzd29yZCI6Indyb25nIn0nCgplY2hvICItLS0gOS4gbWlzc2luZyBkaXIgbXVzdCA0MDQiCmN1cmwgLXMgLW8gL2Rldi9udWxsIC13ICJtaXNzaW5nLWRpci1zdGF0dXM9JXtodHRwX2NvZGV9XG4iICIkQi9hcGkvbGlzdD9wYXRoPS9ub3BlIiAtSCAieC1kYXYtc2Vzc2lvbjogJFMiCgplY2hvICItLS0gMTAuIG5vIHNlc3Npb24gbXVzdCA0MDEiCmN1cmwgLXMgLW8gL2Rldi9udWxsIC13ICJuby1zZXNzaW9uLXN0YXR1cz0le2h0dHBfY29kZX1cbiIgIiRCL2FwaS9saXN0P3BhdGg9LyIKCmVjaG8gIi0tLSAxMS4gZGVsZXRlIgpjdXJsIC1zIC1YIFBPU1QgJEIvYXBpL2RlbGV0ZSAtSCAieC1kYXYtc2Vzc2lvbjogJFMiIC1IICdDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb24nIFwKICAtZCAneyJwYXRocyI6WyIvbW92ZWQudHh0IiwiL+aWsOW7uuebruW9lSJdfScKZWNobwplY2hvICItLS0gMTIuIGZpbmFsIHRyZWUiCmZpbmQgL21udC93b3JrL2RhdngvLm1vY2stcm9vdCAtbWF4ZGVwdGggMiB8IHNvcnQK
+#!/bin/bash
+set -u
+cd /mnt/work/davx
+B=http://127.0.0.1:8787
+jq_get() { python3 -c "import json,sys;d=json.load(sys.stdin);print(d.get('$1',''))"; }
+
+S=$(curl -s -X POST $B/api/connect -H 'Content-Type: application/json' \
+  -d '{"baseUrl":"http://127.0.0.1:9999/","username":"demo","password":"demo"}' | jq_get session)
+echo "SESSION=$S"
+
+echo "--- 1. list /docs (numeric dir name must stay a string)"
+curl -s "$B/api/list?path=/docs" -H "x-dav-session: $S"
+
+echo
+echo "--- 2. mkdir"
+curl -s -X POST $B/api/mkdir -H "x-dav-session: $S" -H 'Content-Type: application/json' \
+  -d '{"path":"/","name":"新建目录"}'
+
+echo
+echo "--- 3. upload UTF-8 name"
+printf 'uploaded content 12345\n' > /tmp/up.txt
+curl -s -X PUT "$B/api/upload?dir=/docs&name=%E6%B5%8B%E8%AF%95.txt" \
+  -H "x-dav-session: $S" --data-binary @/tmp/up.txt
+
+echo
+echo "--- 4. server-side copy (bytes never touch the browser)"
+curl -s -X POST $B/api/copy -H 'Content-Type: application/json' \
+  -d "{\"fromSession\":\"$S\",\"fromPath\":\"/docs/测试.txt\",\"toSession\":\"$S\",\"toPath\":\"/docs/copied.txt\"}"
+
+echo
+echo "--- 5. download round-trip"
+curl -s "$B/api/download?path=/docs/copied.txt" -H "x-dav-session: $S"
+
+echo "--- 6. MOVE"
+curl -s -X POST $B/api/move -H "x-dav-session: $S" -H 'Content-Type: application/json' \
+  -d '{"from":"/docs/copied.txt","to":"/moved.txt"}'
+
+echo
+echo "--- 7. root listing"
+curl -s "$B/api/list?path=/" -H "x-dav-session: $S" | python3 -m json.tool
+
+echo "--- 8. bad credentials must 401, not 500"
+curl -s -o /dev/null -w "connect-status=%{http_code}\n" -X POST $B/api/connect \
+  -H 'Content-Type: application/json' -d '{"baseUrl":"http://127.0.0.1:9999/","username":"demo","password":"wrong"}'
+
+echo "--- 9. missing dir must 404"
+curl -s -o /dev/null -w "missing-dir-status=%{http_code}\n" "$B/api/list?path=/nope" -H "x-dav-session: $S"
+
+echo "--- 10. no session must 401"
+curl -s -o /dev/null -w "no-session-status=%{http_code}\n" "$B/api/list?path=/"
+
+echo "--- 11. delete"
+curl -s -X POST $B/api/delete -H "x-dav-session: $S" -H 'Content-Type: application/json' \
+  -d '{"paths":["/moved.txt","/新建目录"]}'
+echo
+echo "--- 12. final tree"
+find /mnt/work/davx/.mock-root -maxdepth 2 | sort

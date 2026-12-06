@@ -1,1 +1,294 @@
-Ly8gR2l0SHViLWJhc2VkIHVwZGF0ZXIgc3RhdGU6IGNoZWNrcyB0aGUgbGF0ZXN0IHJlbGVhc2UsIHNpbGVudGx5IGRvd25sb2FkcyB0aGUNCi8vIHBvcnRhYmxlIHBhY2thZ2UsIGFuZCBsZWF2ZXMgaXQgZm9yIHRoZSBUYXVyaSBzaGVsbCB0byBhcHBseSBvbiBuZXh0IGxhdW5jaC4NCi8vDQovLyBUaGUgZGVmYXVsdCBwYXRoIHVzZXMgYXBpLmdpdGh1Yi5jb20gKyByZWxlYXNlIGFzc2V0IGVuZHBvaW50cyBiZWNhdXNlDQovLyBnaXRodWIuY29tL3JlbGVhc2VzLy4uLiByZWRpcmVjdHMgYXJlIGJsb2NrZWQgb24gc29tZSBuZXR3b3Jrcy4gU2V0dGluZw0KLy8gREFWWF9VUERBVEVfVVJMIHN3aXRjaGVzIHRvIGEgZGlyZWN0IG1hbmlmZXN0IFVSTCAodXNlZCBieSB0ZXN0cy9taXJyb3JzKS4NCmltcG9ydCBmcyBmcm9tICdub2RlOmZzJzsNCmltcG9ydCBmc3AgZnJvbSAnbm9kZTpmcy9wcm9taXNlcyc7DQppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnOw0KaW1wb3J0IGNyeXB0byBmcm9tICdub2RlOmNyeXB0byc7DQppbXBvcnQgeyBSZWFkYWJsZSwgVHJhbnNmb3JtIH0gZnJvbSAnbm9kZTpzdHJlYW0nOw0KaW1wb3J0IHsgcGlwZWxpbmUgfSBmcm9tICdub2RlOnN0cmVhbS9wcm9taXNlcyc7DQppbXBvcnQgeyBmZXRjaCBhcyBodHRwRmV0Y2gsIFByb3h5QWdlbnQgfSBmcm9tICd1bmRpY2knOw0KDQpjb25zdCBSRVBPID0gcHJvY2Vzcy5lbnYuREFWWF9VUERBVEVfUkVQTyB8fCAndGhpbmtidWdzL0RhdlgnOw0KY29uc3QgQ1VTVE9NX1VSTCA9IChwcm9jZXNzLmVudi5EQVZYX1VQREFURV9VUkwgfHwgJycpLnRyaW0oKTsNCmNvbnN0IEFQSV9CQVNFID0gKHByb2Nlc3MuZW52LkRBVlhfVVBEQVRFX0FQSSB8fCAnaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbScpLnJlcGxhY2UoL1wvKyQvLCAnJyk7DQpjb25zdCBMQVRFU1RfVVJMID0gQ1VTVE9NX1VSTCB8fCBgaHR0cHM6Ly9naXRodWIuY29tLyR7UkVQT30vcmVsZWFzZXMvbGF0ZXN0L2Rvd25sb2FkL2xhdGVzdC5qc29uYDsNCmNvbnN0IFVTRVJfQUdFTlQgPSAnZGF2eC11cGRhdGVyJzsNCmNvbnN0IENIRUNLX1RJTUVPVVQgPSAyMDAwMDsNCmNvbnN0IERPV05MT0FEX1RJTUVPVVQgPSAyICogNjAgKiA2MCAqIDEwMDA7DQpjb25zdCBVUERBVEVfUFJPWFkgPSAocHJvY2Vzcy5lbnYuREFWWF9VUERBVEVfUFJPWFkgfHwgJycpLnRyaW0oKTsNCmNvbnN0IHByb3h5QWdlbnQgPSBVUERBVEVfUFJPWFkgPyBuZXcgUHJveHlBZ2VudChVUERBVEVfUFJPWFkpIDogdW5kZWZpbmVkOw0KDQpmdW5jdGlvbiB2ZXJzaW9uUGFydHModikgew0KICByZXR1cm4gU3RyaW5nKHYgfHwgJycpLnJlcGxhY2UoL152L2ksICcnKS5zcGxpdCgvWy4rLV0vKS5tYXAoKHgpID0+IHBhcnNlSW50KHgsIDEwKSB8fCAwKTsNCn0NCg0KZXhwb3J0IGZ1bmN0aW9uIGNvbXBhcmVWZXJzaW9ucyhhLCBiKSB7DQogIGNvbnN0IHBhID0gdmVyc2lvblBhcnRzKGEpOw0KICBjb25zdCBwYiA9IHZlcnNpb25QYXJ0cyhiKTsNCiAgZm9yIChsZXQgaSA9IDA7IGkgPCBNYXRoLm1heChwYS5sZW5ndGgsIHBiLmxlbmd0aCk7IGkrKykgew0KICAgIGNvbnN0IHggPSBwYVtpXSB8fCAwOw0KICAgIGNvbnN0IHkgPSBwYltpXSB8fCAwOw0KICAgIGlmICh4ICE9PSB5KSByZXR1cm4geCA+IHkgPyAxIDogLTE7DQogIH0NCiAgcmV0dXJuIDA7DQp9DQoNCmZ1bmN0aW9uIGh0dHBFcnJvcihzdGF0dXMpIHsNCiAgcmV0dXJuIG5ldyBFcnJvcihgSFRUUCAke3N0YXR1c31gKTsNCn0NCg0KYXN5bmMgZnVuY3Rpb24gcmVxdWVzdCh1cmwsIHsgYWNjZXB0ID0gJ2FwcGxpY2F0aW9uL2pzb24nLCB0aW1lb3V0ID0gQ0hFQ0tfVElNRU9VVCB9ID0ge30pIHsNCiAgbGV0IGN1cnJlbnQgPSB1cmw7DQogIGZvciAobGV0IGhvcCA9IDA7IGhvcCA8PSAzOyBob3ArKykgew0KICAgIGNvbnN0IHJlcyA9IGF3YWl0IGh0dHBGZXRjaChjdXJyZW50LCB7DQogICAgICBoZWFkZXJzOiB7ICdVc2VyLUFnZW50JzogVVNFUl9BR0VOVCwgQWNjZXB0OiBhY2NlcHQgfSwNCiAgICAgIHJlZGlyZWN0OiAnbWFudWFsJywNCiAgICAgIHNpZ25hbDogQWJvcnRTaWduYWwudGltZW91dCh0aW1lb3V0KSwNCiAgICAgIGRpc3BhdGNoZXI6IHByb3h5QWdlbnQsDQogICAgfSk7DQogICAgaWYgKFszMDEsIDMwMiwgMzAzLCAzMDcsIDMwOF0uaW5jbHVkZXMocmVzLnN0YXR1cykpIHsNCiAgICAgIGNvbnN0IGxvY2F0aW9uID0gcmVzLmhlYWRlcnMuZ2V0KCdsb2NhdGlvbicpOw0KICAgICAgaWYgKCFsb2NhdGlvbikgcmV0dXJuIHJlczsNCiAgICAgIHRyeSB7IGF3YWl0IHJlcy5ib2R5Py5jYW5jZWwoKTsgfSBjYXRjaCB7IC8qIGlnbm9yZSAqLyB9DQogICAgICBjdXJyZW50ID0gbmV3IFVSTChsb2NhdGlvbiwgY3VycmVudCkuaHJlZjsNCiAgICAgIGNvbnRpbnVlOw0KICAgIH0NCiAgICByZXR1cm4gcmVzOw0KICB9DQogIHRocm93IG5ldyBFcnJvcign5pu05paw5Zyw5Z2A6YeN5a6a5ZCR6L+H5aSaJyk7DQp9DQoNCmZ1bmN0aW9uIGFzc2V0QXBpKGFzc2V0KSB7DQogIHJldHVybiBhc3NldD8udXJsIHx8IGAke0FQSV9CQVNFfS9yZXBvcy8ke1JFUE99L3JlbGVhc2VzL2Fzc2V0cy8ke2Fzc2V0Py5pZH1gOw0KfQ0KDQpmdW5jdGlvbiB6aXBOYW1lRnJvbSh1cmwpIHsNCiAgdHJ5IHsNCiAgICByZXR1cm4gcGF0aC5wb3NpeC5iYXNlbmFtZShuZXcgVVJMKHVybCwgJ2h0dHBzOi8vZGF2eC5pbnZhbGlkJykucGF0aG5hbWUpOw0KICB9IGNhdGNoIHsNCiAgICByZXR1cm4gJyc7DQogIH0NCn0NCg0KZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZVVwZGF0ZXIoeyBkYXRhRGlyLCBjdXJyZW50VmVyc2lvbiwgZGVza3RvcCwgYXV0b0NoZWNrID0gdHJ1ZSB9KSB7DQogIGNvbnN0IFNUQVRVU19QQVRIID0gcGF0aC5qb2luKGRhdGFEaXIsICd1cGRhdGUtc3RhdHVzLmpzb24nKTsNCiAgY29uc3QgUEVORElOR19aSVAgPSBwYXRoLmpvaW4oZGF0YURpciwgJ3BlbmRpbmctdXBkYXRlLnppcCcpOw0KICBjb25zdCBQRU5ESU5HX0pTT04gPSBwYXRoLmpvaW4oZGF0YURpciwgJ3BlbmRpbmctdXBkYXRlLmpzb24nKTsNCiAgbGV0IGJ1c3kgPSBmYWxzZTsNCiAgbGV0IGF1dG9UaW1lciA9IG51bGw7DQogIGxldCBzdGF0dXMgPSB7DQogICAgY3VycmVudDogY3VycmVudFZlcnNpb24sDQogICAgbGF0ZXN0OiBudWxsLA0KICAgIGF2YWlsYWJsZTogZmFsc2UsDQogICAgc3RhdGU6IGRlc2t0b3AgPyAnaWRsZScgOiAnZGVza3RvcC1vbmx5JywNCiAgICBjaGVja2VkQXQ6IG51bGwsDQogICAgZG93bmxvYWRlZEF0OiBudWxsLA0KICAgIG5vdGVzOiAnJywNCiAgICBlcnJvcjogJycsDQogICAgZGVza3RvcCwNCiAgICBwZW5kaW5nOiBudWxsLA0KICB9Ow0KDQogIGZ1bmN0aW9uIHJlYWRQZW5kaW5nKCkgew0KICAgIHRyeSB7DQogICAgICBpZiAoIWZzLmV4aXN0c1N5bmMoUEVORElOR19KU09OKSB8fCAhZnMuZXhpc3RzU3luYyhQRU5ESU5HX1pJUCkpIHJldHVybiBudWxsOw0KICAgICAgY29uc3QgaW5mbyA9IEpTT04ucGFyc2UoZnMucmVhZEZpbGVTeW5jKFBFTkRJTkdfSlNPTiwgJ3V0ZjgnKSk7DQogICAgICBpZiAoIWluZm8udmVyc2lvbiB8fCBjb21wYXJlVmVyc2lvbnMoaW5mby52ZXJzaW9uLCBjdXJyZW50VmVyc2lvbikgPD0gMCkgew0KICAgICAgICBmcy5ybVN5bmMoUEVORElOR19aSVAsIHsgZm9yY2U6IHRydWUgfSk7DQogICAgICAgIGZzLnJtU3luYyhQRU5ESU5HX0pTT04sIHsgZm9yY2U6IHRydWUgfSk7DQogICAgICAgIHJldHVybiBudWxsOw0KICAgICAgfQ0KICAgICAgcmV0dXJuIGluZm87DQogICAgfSBjYXRjaCB7DQogICAgICByZXR1cm4gbnVsbDsNCiAgICB9DQogIH0NCg0KICBmdW5jdGlvbiB3cml0ZVN0YXR1cygpIHsNCiAgICBjb25zdCB0bXAgPSBgJHtTVEFUVVNfUEFUSH0uJHtwcm9jZXNzLnBpZH0udG1wYDsNCiAgICBmcy53cml0ZUZpbGVTeW5jKHRtcCwgSlNPTi5zdHJpbmdpZnkoc3RhdHVzLCBudWxsLCAyKSk7DQogICAgZnMucmVuYW1lU3luYyh0bXAsIFNUQVRVU19QQVRIKTsNCiAgfQ0KDQogIGZ1bmN0aW9uIGxvYWRTdGF0dXMoKSB7DQogICAgdHJ5IHsNCiAgICAgIGNvbnN0IG9sZCA9IEpTT04ucGFyc2UoZnMucmVhZEZpbGVTeW5jKFNUQVRVU19QQVRILCAndXRmOCcpKTsNCiAgICAgIHN0YXR1cy5jdXJyZW50ID0gY3VycmVudFZlcnNpb247DQogICAgICBzdGF0dXMubGF0ZXN0ID0gb2xkLmxhdGVzdCA/PyBudWxsOw0KICAgICAgc3RhdHVzLm5vdGVzID0gb2xkLm5vdGVzIHx8ICcnOw0KICAgICAgc3RhdHVzLmNoZWNrZWRBdCA9IG9sZC5jaGVja2VkQXQgfHwgbnVsbDsNCiAgICAgIHN0YXR1cy5kb3dubG9hZGVkQXQgPSBvbGQuZG93bmxvYWRlZEF0IHx8IG51bGw7DQogICAgICBzdGF0dXMuZGVza3RvcCA9IGRlc2t0b3A7DQogICAgICBzdGF0dXMuYXZhaWxhYmxlID0gISEob2xkLmxhdGVzdCAmJiBjb21wYXJlVmVyc2lvbnMob2xkLmxhdGVzdCwgY3VycmVudFZlcnNpb24pID4gMCk7DQogICAgfSBjYXRjaCB7IC8qIGZpcnN0IHJ1biAqLyB9DQogICAgY29uc3QgcGVuZGluZyA9IHJlYWRQZW5kaW5nKCk7DQogICAgc3RhdHVzLnBlbmRpbmcgPSBwZW5kaW5nID8geyB2ZXJzaW9uOiBwZW5kaW5nLnZlcnNpb24sIHNoYTI1NjogcGVuZGluZy5zaGEyNTYsIHppcDogcGF0aC5iYXNlbmFtZShQRU5ESU5HX1pJUCkgfSA6IG51bGw7DQogICAgaWYgKHBlbmRpbmcpIHsNCiAgICAgIHN0YXR1cy5zdGF0ZSA9ICdkb3dubG9hZGVkJzsNCiAgICAgIHN0YXR1cy5sYXRlc3QgPSBwZW5kaW5nLnZlcnNpb247DQogICAgICBzdGF0dXMuYXZhaWxhYmxlID0gdHJ1ZTsNCiAgICAgIHN0YXR1cy5ub3RlcyA9IHBlbmRpbmcubm90ZXMgfHwgc3RhdHVzLm5vdGVzOw0KICAgIH0gZWxzZSBpZiAoc3RhdHVzLnN0YXRlID09PSAnZG93bmxvYWRlZCcpIHsNCiAgICAgIHN0YXR1cy5zdGF0ZSA9ICdpZGxlJzsNCiAgICB9IGVsc2UgaWYgKCFkZXNrdG9wKSB7DQogICAgICBzdGF0dXMuc3RhdGUgPSAnZGVza3RvcC1vbmx5JzsNCiAgICB9DQogICAgaWYgKCFkZXNrdG9wKSBzdGF0dXMuc3RhdGUgPSBzdGF0dXMuc3RhdGUgPT09ICdjdXJyZW50JyA/ICdjdXJyZW50JyA6ICdkZXNrdG9wLW9ubHknOw0KICB9DQoNCiAgLy8gUmVhZHMgdmVyc2lvbi9ub3Rlcy9oYXNoIGFuZCBlaXRoZXIgYSBkaXJlY3QgYXNzZXQgVVJMIG9yIGFuIEFQSSBhc3NldCBkZXNjcmlwdG9yLg0KICBhc3luYyBmdW5jdGlvbiByZXNvbHZlUmVsZWFzZSgpIHsNCiAgICBpZiAoQ1VTVE9NX1VSTCkgew0KICAgICAgY29uc3QgcmVzID0gYXdhaXQgcmVxdWVzdChDVVNUT01fVVJMKTsNCiAgICAgIGlmIChyZXMuc3RhdHVzID09PSA0MDQpIHJldHVybiB7IG5vUmVsZWFzZTogdHJ1ZSB9Ow0KICAgICAgaWYgKCFyZXMub2spIHRocm93IGh0dHBFcnJvcihyZXMuc3RhdHVzKTsNCiAgICAgIGNvbnN0IG1hbmlmZXN0ID0gYXdhaXQgcmVzLmpzb24oKTsNCiAgICAgIHJldHVybiB7DQogICAgICAgIGxhdGVzdDogU3RyaW5nKG1hbmlmZXN0LnZlcnNpb24gfHwgbWFuaWZlc3QudGFnX25hbWUgfHwgJycpLnJlcGxhY2UoL152L2ksICcnKSwNCiAgICAgICAgbm90ZXM6IFN0cmluZyhtYW5pZmVzdC5ub3RlcyB8fCBtYW5pZmVzdC5ib2R5IHx8ICcnKS5zbGljZSgwLCA0MDAwKSwNCiAgICAgICAgc2hhMjU2OiBTdHJpbmcobWFuaWZlc3Quc2hhMjU2IHx8ICcnKS50b0xvd2VyQ2FzZSgpLA0KICAgICAgICBkaXJlY3RVcmw6IG1hbmlmZXN0LnVybCB8fCBtYW5pZmVzdC5hc3NldCB8fCAnJywNCiAgICAgICAgYXNzZXQ6IG51bGwsDQogICAgICAgIHJlbGVhc2VOb3RlczogJycsDQogICAgICB9Ow0KICAgIH0NCg0KICAgIGNvbnN0IHJlbFJlcyA9IGF3YWl0IHJlcXVlc3QoYCR7QVBJX0JBU0V9L3JlcG9zLyR7UkVQT30vcmVsZWFzZXMvbGF0ZXN0YCwgeyBhY2NlcHQ6ICdhcHBsaWNhdGlvbi92bmQuZ2l0aHViK2pzb24nIH0pOw0KICAgIGlmIChyZWxSZXMuc3RhdHVzID09PSA0MDQpIHJldHVybiB7IG5vUmVsZWFzZTogdHJ1ZSB9Ow0KICAgIGlmICghcmVsUmVzLm9rKSB0aHJvdyBodHRwRXJyb3IocmVsUmVzLnN0YXR1cyk7DQogICAgY29uc3QgcmVsZWFzZSA9IGF3YWl0IHJlbFJlcy5qc29uKCk7DQogICAgY29uc3QgYXNzZXRzID0gQXJyYXkuaXNBcnJheShyZWxlYXNlLmFzc2V0cykgPyByZWxlYXNlLmFzc2V0cyA6IFtdOw0KICAgIGNvbnN0IG1hbmlmZXN0QXNzZXQgPSBhc3NldHMuZmluZCgoYSkgPT4gU3RyaW5nKGEubmFtZSB8fCAnJykudG9Mb3dlckNhc2UoKSA9PT0gJ2xhdGVzdC5qc29uJykNCiAgICAgIHx8IGFzc2V0cy5maW5kKChhKSA9PiAvXC5qc29uJC9pLnRlc3QoU3RyaW5nKGEubmFtZSB8fCAnJykpKTsNCiAgICBpZiAoIW1hbmlmZXN0QXNzZXQpIHRocm93IG5ldyBFcnJvcign5Y+R5biD5L+h5oGv57y65bCRIGxhdGVzdC5qc29uJyk7DQoNCiAgICBjb25zdCBtYW5pZmVzdFJlcyA9IGF3YWl0IHJlcXVlc3QoYXNzZXRBcGkobWFuaWZlc3RBc3NldCksIHsgYWNjZXB0OiAnYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtJyB9KTsNCiAgICBpZiAoIW1hbmlmZXN0UmVzLm9rKSB0aHJvdyBuZXcgRXJyb3IoYOivu+WPluabtOaWsOa4heWNleWksei0pe+8mkhUVFAgJHttYW5pZmVzdFJlcy5zdGF0dXN9YCk7DQogICAgY29uc3QgbWFuaWZlc3QgPSBhd2FpdCBtYW5pZmVzdFJlcy5qc29uKCk7DQogICAgY29uc3QgbGF0ZXN0ID0gU3RyaW5nKG1hbmlmZXN0LnZlcnNpb24gfHwgcmVsZWFzZS50YWdfbmFtZSB8fCAnJykucmVwbGFjZSgvXnYvaSwgJycpOw0KICAgIGNvbnN0IHNoYTI1NiA9IFN0cmluZyhtYW5pZmVzdC5zaGEyNTYgfHwgJycpLnRvTG93ZXJDYXNlKCk7DQogICAgY29uc3Qgd2FudCA9IHppcE5hbWVGcm9tKG1hbmlmZXN0LnVybCB8fCAnJyk7DQogICAgY29uc3QgemlwQXNzZXQgPSAod2FudCAmJiBhc3NldHMuZmluZCgoYSkgPT4gYS5uYW1lID09PSB3YW50KSkNCiAgICAgIHx8IGFzc2V0cy5maW5kKChhKSA9PiAvXC56aXAkL2kudGVzdChTdHJpbmcoYS5uYW1lIHx8ICcnKSkpOw0KICAgIGlmICghemlwQXNzZXQpIHRocm93IG5ldyBFcnJvcign5Y+R5biD5L+h5oGv57y65bCR5pu05paw5YyFJyk7DQogICAgcmV0dXJuIHsNCiAgICAgIGxhdGVzdCwNCiAgICAgIG5vdGVzOiBTdHJpbmcobWFuaWZlc3Qubm90ZXMgfHwgcmVsZWFzZS5ib2R5IHx8ICcnKS5zbGljZSgwLCA0MDAwKSwNCiAgICAgIHNoYTI1NiwNCiAgICAgIGRpcmVjdFVybDogJycsDQogICAgICBhc3NldDogemlwQXNzZXQsDQogICAgfTsNCiAgfQ0KDQogIGFzeW5jIGZ1bmN0aW9uIGNoZWNrKCkgew0KICAgIGlmIChidXN5KSByZXR1cm4gc3RhdHVzOw0KICAgIGJ1c3kgPSB0cnVlOw0KICAgIHN0YXR1cyA9IHsgLi4uc3RhdHVzLCBzdGF0ZTogJ2NoZWNraW5nJywgZXJyb3I6ICcnIH07DQogICAgd3JpdGVTdGF0dXMoKTsNCiAgICB0cnkgew0KICAgICAgY29uc3QgcmVsID0gYXdhaXQgcmVzb2x2ZVJlbGVhc2UoKTsNCiAgICAgIGlmIChyZWwubm9SZWxlYXNlKSB7DQogICAgICAgIHN0YXR1cyA9IHsgLi4uc3RhdHVzLCBzdGF0ZTogJ25vLXJlbGVhc2UnLCBsYXRlc3Q6IG51bGwsIGF2YWlsYWJsZTogZmFsc2UsIGNoZWNrZWRBdDogbmV3IERhdGUoKS50b0lTT1N0cmluZygpIH07DQogICAgICAgIHdyaXRlU3RhdHVzKCk7DQogICAgICAgIHJldHVybiBzdGF0dXM7DQogICAgICB9DQogICAgICBjb25zdCB7IGxhdGVzdCwgbm90ZXMsIHNoYTI1NiB9ID0gcmVsOw0KICAgICAgaWYgKCFsYXRlc3QpIHRocm93IG5ldyBFcnJvcign5Y+R5biD5L+h5oGv57y65bCR54mI5pys5Y+3Jyk7DQogICAgICBzdGF0dXMubGF0ZXN0ID0gbGF0ZXN0Ow0KICAgICAgc3RhdHVzLm5vdGVzID0gbm90ZXM7DQogICAgICBzdGF0dXMuY2hlY2tlZEF0ID0gbmV3IERhdGUoKS50b0lTT1N0cmluZygpOw0KICAgICAgc3RhdHVzLmF2YWlsYWJsZSA9IGNvbXBhcmVWZXJzaW9ucyhsYXRlc3QsIGN1cnJlbnRWZXJzaW9uKSA+IDA7DQoNCiAgICAgIGlmICghc3RhdHVzLmF2YWlsYWJsZSkgew0KICAgICAgICBjb25zdCBwZW5kaW5nID0gcmVhZFBlbmRpbmcoKTsNCiAgICAgICAgaWYgKHBlbmRpbmcgJiYgY29tcGFyZVZlcnNpb25zKHBlbmRpbmcudmVyc2lvbiwgY3VycmVudFZlcnNpb24pIDw9IDApIHsNCiAgICAgICAgICBhd2FpdCBmc3Aucm0oUEVORElOR19aSVAsIHsgZm9yY2U6IHRydWUgfSk7DQogICAgICAgICAgYXdhaXQgZnNwLnJtKFBFTkRJTkdfSlNPTiwgeyBmb3JjZTogdHJ1ZSB9KTsNCiAgICAgICAgfQ0KICAgICAgICBzdGF0dXMucGVuZGluZyA9IHJlYWRQZW5kaW5nKCkgPyB7IHZlcnNpb246IGxhdGVzdCwgc2hhMjU2IH0gOiBudWxsOw0KICAgICAgICBzdGF0dXMuc3RhdGUgPSAnY3VycmVudCc7DQogICAgICAgIHdyaXRlU3RhdHVzKCk7DQogICAgICAgIHJldHVybiBzdGF0dXM7DQogICAgICB9DQoNCiAgICAgIGNvbnN0IGV4aXN0aW5nID0gcmVhZFBlbmRpbmcoKTsNCiAgICAgIGlmIChleGlzdGluZyAmJiBleGlzdGluZy52ZXJzaW9uID09PSBsYXRlc3QgJiYgKCFzaGEyNTYgfHwgZXhpc3Rpbmcuc2hhMjU2ID09PSBzaGEyNTYpKSB7DQogICAgICAgIHN0YXR1cy5zdGF0ZSA9ICdkb3dubG9hZGVkJzsNCiAgICAgICAgc3RhdHVzLnBlbmRpbmcgPSB7IHZlcnNpb246IGV4aXN0aW5nLnZlcnNpb24sIHNoYTI1NjogZXhpc3Rpbmcuc2hhMjU2LCB6aXA6IHBhdGguYmFzZW5hbWUoUEVORElOR19aSVApIH07DQogICAgICAgIHN0YXR1cy5kb3dubG9hZGVkQXQgPSBleGlzdGluZy5kb3dubG9hZGVkQXQgfHwgc3RhdHVzLmRvd25sb2FkZWRBdDsNCiAgICAgICAgd3JpdGVTdGF0dXMoKTsNCiAgICAgICAgcmV0dXJuIHN0YXR1czsNCiAgICAgIH0NCg0KICAgICAgaWYgKCFkZXNrdG9wKSB7DQogICAgICAgIHN0YXR1cy5zdGF0ZSA9ICdhdmFpbGFibGUnOw0KICAgICAgICB3cml0ZVN0YXR1cygpOw0KICAgICAgICByZXR1cm4gc3RhdHVzOw0KICAgICAgfQ0KICAgICAgaWYgKCFzaGEyNTYpIHRocm93IG5ldyBFcnJvcign5Y+R5biD5L+h5oGv57y65bCRIFNIQS0yNTYnKTsNCg0KICAgICAgc3RhdHVzLnN0YXRlID0gJ2Rvd25sb2FkaW5nJzsNCiAgICAgIHN0YXR1cy5wZW5kaW5nID0geyB2ZXJzaW9uOiBsYXRlc3QsIHNoYTI1NiB9Ow0KICAgICAgd3JpdGVTdGF0dXMoKTsNCg0KICAgICAgbGV0IGRsOw0KICAgICAgaWYgKHJlbC5hc3NldCkgew0KICAgICAgICBkbCA9IGF3YWl0IHJlcXVlc3QoYXNzZXRBcGkocmVsLmFzc2V0KSwgeyBhY2NlcHQ6ICdhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0nLCB0aW1lb3V0OiBET1dOTE9BRF9USU1FT1VUIH0pOw0KICAgICAgfSBlbHNlIHsNCiAgICAgICAgaWYgKCFyZWwuZGlyZWN0VXJsKSB0aHJvdyBuZXcgRXJyb3IoJ+WPkeW4g+S/oeaBr+e8uuWwkeS4i+i9veWcsOWdgCcpOw0KICAgICAgICBjb25zdCB1cmwgPSBuZXcgVVJMKHJlbC5kaXJlY3RVcmwsIExBVEVTVF9VUkwpOw0KICAgICAgICBpZiAoIVsnaHR0cDonLCAnaHR0cHM6J10uaW5jbHVkZXModXJsLnByb3RvY29sKSkgdGhyb3cgbmV3IEVycm9yKCfkuIvovb3lnLDlnYDljY/orq7kuI3mlK/mjIEnKTsNCiAgICAgICAgZGwgPSBhd2FpdCByZXF1ZXN0KHVybC5ocmVmLCB7IGFjY2VwdDogJ2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbScsIHRpbWVvdXQ6IERPV05MT0FEX1RJTUVPVVQgfSk7DQogICAgICB9DQogICAgICBpZiAoIWRsLm9rIHx8ICFkbC5ib2R5KSB0aHJvdyBuZXcgRXJyb3IoYOS4i+i9veWksei0pe+8mkhUVFAgJHtkbC5zdGF0dXN9YCk7DQoNCiAgICAgIGNvbnN0IHRtcCA9IGAke1BFTkRJTkdfWklQfS50bXBgOw0KICAgICAgY29uc3QgaGFzaCA9IGNyeXB0by5jcmVhdGVIYXNoKCdzaGEyNTYnKTsNCiAgICAgIGNvbnN0IGhhc2hlciA9IG5ldyBUcmFuc2Zvcm0oew0KICAgICAgICB0cmFuc2Zvcm0oY2h1bmssIF9lbmMsIGNiKSB7IGhhc2gudXBkYXRlKGNodW5rKTsgY2IobnVsbCwgY2h1bmspOyB9LA0KICAgICAgfSk7DQogICAgICBhd2FpdCBwaXBlbGluZShSZWFkYWJsZS5mcm9tV2ViKGRsLmJvZHkpLCBoYXNoZXIsIGZzLmNyZWF0ZVdyaXRlU3RyZWFtKHRtcCkpOw0KICAgICAgY29uc3QgZ290ID0gaGFzaC5kaWdlc3QoJ2hleCcpOw0KICAgICAgaWYgKGdvdCAhPT0gc2hhMjU2KSB7DQogICAgICAgIGF3YWl0IGZzcC5ybSh0bXAsIHsgZm9yY2U6IHRydWUgfSk7DQogICAgICAgIHRocm93IG5ldyBFcnJvcign5pu05paw5YyF5qCh6aqM5aSx6LSl77yIU0hBLTI1NiDkuI3kuIDoh7TvvIknKTsNCiAgICAgIH0NCiAgICAgIGF3YWl0IGZzcC5yZW5hbWUodG1wLCBQRU5ESU5HX1pJUCk7DQogICAgICBjb25zdCBkb3dubG9hZGVkQXQgPSBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCk7DQogICAgICBhd2FpdCBmc3Aud3JpdGVGaWxlKFBFTkRJTkdfSlNPTiwgSlNPTi5zdHJpbmdpZnkoew0KICAgICAgICB2ZXJzaW9uOiBsYXRlc3QsIG5vdGVzLCBzaGEyNTYsIHppcDogcGF0aC5iYXNlbmFtZShQRU5ESU5HX1pJUCksIGRvd25sb2FkZWRBdCwNCiAgICAgIH0sIG51bGwsIDIpKTsNCiAgICAgIHN0YXR1cy5zdGF0ZSA9ICdkb3dubG9hZGVkJzsNCiAgICAgIHN0YXR1cy5kb3dubG9hZGVkQXQgPSBkb3dubG9hZGVkQXQ7DQogICAgICBzdGF0dXMucGVuZGluZyA9IHsgdmVyc2lvbjogbGF0ZXN0LCBzaGEyNTYsIHppcDogcGF0aC5iYXNlbmFtZShQRU5ESU5HX1pJUCkgfTsNCiAgICAgIHdyaXRlU3RhdHVzKCk7DQogICAgfSBjYXRjaCAoZSkgew0KICAgICAgc3RhdHVzLnN0YXRlID0gJ2Vycm9yJzsNCiAgICAgIHN0YXR1cy5lcnJvciA9IGUubWVzc2FnZSB8fCBTdHJpbmcoZSk7DQogICAgICB3cml0ZVN0YXR1cygpOw0KICAgIH0gZmluYWxseSB7DQogICAgICBidXN5ID0gZmFsc2U7DQogICAgfQ0KICAgIHJldHVybiBzdGF0dXM7DQogIH0NCg0KICBsb2FkU3RhdHVzKCk7DQoNCiAgaWYgKGRlc2t0b3AgJiYgYXV0b0NoZWNrKSB7DQogICAgYXV0b1RpbWVyID0gc2V0VGltZW91dCgoKSA9PiB7IGNoZWNrKCkuY2F0Y2goKCkgPT4ge30pOyB9LCA2MDAwKTsNCiAgICBhdXRvVGltZXIudW5yZWY/LigpOw0KICAgIGNvbnN0IGludGVydmFsID0gc2V0SW50ZXJ2YWwoKCkgPT4geyBjaGVjaygpLmNhdGNoKCgpID0+IHt9KTsgfSwgNiAqIDM2MDAgKiAxMDAwKTsNCiAgICBpbnRlcnZhbC51bnJlZj8uKCk7DQogIH0NCg0KICByZXR1cm4gew0KICAgIGNoZWNrLA0KICAgIHN0YXR1czogKCkgPT4gKHsgLi4uc3RhdHVzIH0pLA0KICAgIHBlbmRpbmdQYXRoczogKCkgPT4gKHsgemlwOiBQRU5ESU5HX1pJUCwganNvbjogUEVORElOR19KU09OIH0pLA0KICAgIGxhdGVzdFVybDogTEFURVNUX1VSTCwNCiAgfTsNCn0NCg==
+// GitHub-based updater state: checks the latest release, silently downloads the
+// portable package, and leaves it for the Tauri shell to apply on next launch.
+//
+// The default path uses api.github.com + release asset endpoints because
+// github.com/releases/... redirects are blocked on some networks. Setting
+// DAVX_UPDATE_URL switches to a direct manifest URL (used by tests/mirrors).
+import fs from 'node:fs';
+import fsp from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { Readable, Transform } from 'node:stream';
+import { pipeline } from 'node:stream/promises';
+import { fetch as httpFetch, ProxyAgent } from 'undici';
+
+const REPO = process.env.DAVX_UPDATE_REPO || 'thinkbugs/DavX';
+const CUSTOM_URL = (process.env.DAVX_UPDATE_URL || '').trim();
+const API_BASE = (process.env.DAVX_UPDATE_API || 'https://api.github.com').replace(/\/+$/, '');
+const LATEST_URL = CUSTOM_URL || `https://github.com/${REPO}/releases/latest/download/latest.json`;
+const USER_AGENT = 'davx-updater';
+const CHECK_TIMEOUT = 20000;
+const DOWNLOAD_TIMEOUT = 2 * 60 * 60 * 1000;
+const UPDATE_PROXY = (process.env.DAVX_UPDATE_PROXY || '').trim();
+const proxyAgent = UPDATE_PROXY ? new ProxyAgent(UPDATE_PROXY) : undefined;
+
+function versionParts(v) {
+  return String(v || '').replace(/^v/i, '').split(/[.+-]/).map((x) => parseInt(x, 10) || 0);
+}
+
+export function compareVersions(a, b) {
+  const pa = versionParts(a);
+  const pb = versionParts(b);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+    const x = pa[i] || 0;
+    const y = pb[i] || 0;
+    if (x !== y) return x > y ? 1 : -1;
+  }
+  return 0;
+}
+
+function httpError(status) {
+  return new Error(`HTTP ${status}`);
+}
+
+async function request(url, { accept = 'application/json', timeout = CHECK_TIMEOUT } = {}) {
+  let current = url;
+  for (let hop = 0; hop <= 3; hop++) {
+    const res = await httpFetch(current, {
+      headers: { 'User-Agent': USER_AGENT, Accept: accept },
+      redirect: 'manual',
+      signal: AbortSignal.timeout(timeout),
+      dispatcher: proxyAgent,
+    });
+    if ([301, 302, 303, 307, 308].includes(res.status)) {
+      const location = res.headers.get('location');
+      if (!location) return res;
+      try { await res.body?.cancel(); } catch { /* ignore */ }
+      current = new URL(location, current).href;
+      continue;
+    }
+    return res;
+  }
+  throw new Error('更新地址重定向过多');
+}
+
+function assetApi(asset) {
+  return asset?.url || `${API_BASE}/repos/${REPO}/releases/assets/${asset?.id}`;
+}
+
+function zipNameFrom(url) {
+  try {
+    return path.posix.basename(new URL(url, 'https://davx.invalid').pathname);
+  } catch {
+    return '';
+  }
+}
+
+export function createUpdater({ dataDir, currentVersion, desktop, autoCheck = true }) {
+  const STATUS_PATH = path.join(dataDir, 'update-status.json');
+  const PENDING_ZIP = path.join(dataDir, 'pending-update.zip');
+  const PENDING_JSON = path.join(dataDir, 'pending-update.json');
+  let busy = false;
+  let autoTimer = null;
+  let status = {
+    current: currentVersion,
+    latest: null,
+    available: false,
+    state: desktop ? 'idle' : 'desktop-only',
+    checkedAt: null,
+    downloadedAt: null,
+    notes: '',
+    error: '',
+    desktop,
+    pending: null,
+  };
+
+  function readPending() {
+    try {
+      if (!fs.existsSync(PENDING_JSON) || !fs.existsSync(PENDING_ZIP)) return null;
+      const info = JSON.parse(fs.readFileSync(PENDING_JSON, 'utf8'));
+      if (!info.version || compareVersions(info.version, currentVersion) <= 0) {
+        fs.rmSync(PENDING_ZIP, { force: true });
+        fs.rmSync(PENDING_JSON, { force: true });
+        return null;
+      }
+      return info;
+    } catch {
+      return null;
+    }
+  }
+
+  function writeStatus() {
+    const tmp = `${STATUS_PATH}.${process.pid}.tmp`;
+    fs.writeFileSync(tmp, JSON.stringify(status, null, 2));
+    fs.renameSync(tmp, STATUS_PATH);
+  }
+
+  function loadStatus() {
+    try {
+      const old = JSON.parse(fs.readFileSync(STATUS_PATH, 'utf8'));
+      status.current = currentVersion;
+      status.latest = old.latest ?? null;
+      status.notes = old.notes || '';
+      status.checkedAt = old.checkedAt || null;
+      status.downloadedAt = old.downloadedAt || null;
+      status.desktop = desktop;
+      status.available = !!(old.latest && compareVersions(old.latest, currentVersion) > 0);
+    } catch { /* first run */ }
+    const pending = readPending();
+    status.pending = pending ? { version: pending.version, sha256: pending.sha256, zip: path.basename(PENDING_ZIP) } : null;
+    if (pending) {
+      status.state = 'downloaded';
+      status.latest = pending.version;
+      status.available = true;
+      status.notes = pending.notes || status.notes;
+    } else if (status.state === 'downloaded') {
+      status.state = 'idle';
+    } else if (!desktop) {
+      status.state = 'desktop-only';
+    }
+    if (!desktop) status.state = status.state === 'current' ? 'current' : 'desktop-only';
+  }
+
+  // Reads version/notes/hash and either a direct asset URL or an API asset descriptor.
+  async function resolveRelease() {
+    if (CUSTOM_URL) {
+      const res = await request(CUSTOM_URL);
+      if (res.status === 404) return { noRelease: true };
+      if (!res.ok) throw httpError(res.status);
+      const manifest = await res.json();
+      return {
+        latest: String(manifest.version || manifest.tag_name || '').replace(/^v/i, ''),
+        notes: String(manifest.notes || manifest.body || '').slice(0, 4000),
+        sha256: String(manifest.sha256 || '').toLowerCase(),
+        directUrl: manifest.url || manifest.asset || '',
+        asset: null,
+        releaseNotes: '',
+      };
+    }
+
+    const relRes = await request(`${API_BASE}/repos/${REPO}/releases/latest`, { accept: 'application/vnd.github+json' });
+    if (relRes.status === 404) return { noRelease: true };
+    if (!relRes.ok) throw httpError(relRes.status);
+    const release = await relRes.json();
+    const assets = Array.isArray(release.assets) ? release.assets : [];
+    const manifestAsset = assets.find((a) => String(a.name || '').toLowerCase() === 'latest.json')
+      || assets.find((a) => /\.json$/i.test(String(a.name || '')));
+    if (!manifestAsset) throw new Error('发布信息缺少 latest.json');
+
+    const manifestRes = await request(assetApi(manifestAsset), { accept: 'application/octet-stream' });
+    if (!manifestRes.ok) throw new Error(`读取更新清单失败：HTTP ${manifestRes.status}`);
+    const manifest = await manifestRes.json();
+    const latest = String(manifest.version || release.tag_name || '').replace(/^v/i, '');
+    const sha256 = String(manifest.sha256 || '').toLowerCase();
+    const want = zipNameFrom(manifest.url || '');
+    const zipAsset = (want && assets.find((a) => a.name === want))
+      || assets.find((a) => /\.zip$/i.test(String(a.name || '')));
+    if (!zipAsset) throw new Error('发布信息缺少更新包');
+    return {
+      latest,
+      notes: String(manifest.notes || release.body || '').slice(0, 4000),
+      sha256,
+      directUrl: '',
+      asset: zipAsset,
+    };
+  }
+
+  async function check() {
+    if (busy) return status;
+    busy = true;
+    status = { ...status, state: 'checking', error: '' };
+    writeStatus();
+    try {
+      const rel = await resolveRelease();
+      if (rel.noRelease) {
+        status = { ...status, state: 'no-release', latest: null, available: false, checkedAt: new Date().toISOString() };
+        writeStatus();
+        return status;
+      }
+      const { latest, notes, sha256 } = rel;
+      if (!latest) throw new Error('发布信息缺少版本号');
+      status.latest = latest;
+      status.notes = notes;
+      status.checkedAt = new Date().toISOString();
+      status.available = compareVersions(latest, currentVersion) > 0;
+
+      if (!status.available) {
+        const pending = readPending();
+        if (pending && compareVersions(pending.version, currentVersion) <= 0) {
+          await fsp.rm(PENDING_ZIP, { force: true });
+          await fsp.rm(PENDING_JSON, { force: true });
+        }
+        status.pending = readPending() ? { version: latest, sha256 } : null;
+        status.state = 'current';
+        writeStatus();
+        return status;
+      }
+
+      const existing = readPending();
+      if (existing && existing.version === latest && (!sha256 || existing.sha256 === sha256)) {
+        status.state = 'downloaded';
+        status.pending = { version: existing.version, sha256: existing.sha256, zip: path.basename(PENDING_ZIP) };
+        status.downloadedAt = existing.downloadedAt || status.downloadedAt;
+        writeStatus();
+        return status;
+      }
+
+      if (!desktop) {
+        status.state = 'available';
+        writeStatus();
+        return status;
+      }
+      if (!sha256) throw new Error('发布信息缺少 SHA-256');
+
+      status.state = 'downloading';
+      status.pending = { version: latest, sha256 };
+      writeStatus();
+
+      let dl;
+      if (rel.asset) {
+        dl = await request(assetApi(rel.asset), { accept: 'application/octet-stream', timeout: DOWNLOAD_TIMEOUT });
+      } else {
+        if (!rel.directUrl) throw new Error('发布信息缺少下载地址');
+        const url = new URL(rel.directUrl, LATEST_URL);
+        if (!['http:', 'https:'].includes(url.protocol)) throw new Error('下载地址协议不支持');
+        dl = await request(url.href, { accept: 'application/octet-stream', timeout: DOWNLOAD_TIMEOUT });
+      }
+      if (!dl.ok || !dl.body) throw new Error(`下载失败：HTTP ${dl.status}`);
+
+      const tmp = `${PENDING_ZIP}.tmp`;
+      const hash = crypto.createHash('sha256');
+      const hasher = new Transform({
+        transform(chunk, _enc, cb) { hash.update(chunk); cb(null, chunk); },
+      });
+      await pipeline(Readable.fromWeb(dl.body), hasher, fs.createWriteStream(tmp));
+      const got = hash.digest('hex');
+      if (got !== sha256) {
+        await fsp.rm(tmp, { force: true });
+        throw new Error('更新包校验失败（SHA-256 不一致）');
+      }
+      await fsp.rename(tmp, PENDING_ZIP);
+      const downloadedAt = new Date().toISOString();
+      await fsp.writeFile(PENDING_JSON, JSON.stringify({
+        version: latest, notes, sha256, zip: path.basename(PENDING_ZIP), downloadedAt,
+      }, null, 2));
+      status.state = 'downloaded';
+      status.downloadedAt = downloadedAt;
+      status.pending = { version: latest, sha256, zip: path.basename(PENDING_ZIP) };
+      writeStatus();
+    } catch (e) {
+      status.state = 'error';
+      status.error = e.message || String(e);
+      writeStatus();
+    } finally {
+      busy = false;
+    }
+    return status;
+  }
+
+  loadStatus();
+
+  if (desktop && autoCheck) {
+    autoTimer = setTimeout(() => { check().catch(() => {}); }, 6000);
+    autoTimer.unref?.();
+    const interval = setInterval(() => { check().catch(() => {}); }, 6 * 3600 * 1000);
+    interval.unref?.();
+  }
+
+  return {
+    check,
+    status: () => ({ ...status }),
+    pendingPaths: () => ({ zip: PENDING_ZIP, json: PENDING_JSON }),
+    latestUrl: LATEST_URL,
+  };
+}

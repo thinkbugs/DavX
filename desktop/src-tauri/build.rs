@@ -1,1 +1,12 @@
-Zm4gbWFpbigpIHsKICAgIGxldCBhdHRyaWJ1dGVzID0gdGF1cmlfYnVpbGQ6OkF0dHJpYnV0ZXM6Om5ldygpLmFwcF9tYW5pZmVzdCgKICAgICAgICB0YXVyaV9idWlsZDo6QXBwTWFuaWZlc3Q6Om5ldygpLmNvbW1hbmRzKCZbCiAgICAgICAgICAgICJ0cmF5X3NldF9zdGF0dXMiLAogICAgICAgICAgICAiZGVza3RvcF9zdGF0ZSIsCiAgICAgICAgICAgICJkZXNrdG9wX25vdGlmeSIsCiAgICAgICAgICAgICJzaG93X21haW4iLAogICAgICAgICAgICAicXVpdF9hcHAiLAogICAgICAgIF0pLAogICAgKTsKICAgIHRhdXJpX2J1aWxkOjp0cnlfYnVpbGQoYXR0cmlidXRlcykuZXhwZWN0KCJmYWlsZWQgdG8gcnVuIHRhdXJpLWJ1aWxkIik7Cn0K
+fn main() {
+    let attributes = tauri_build::Attributes::new().app_manifest(
+        tauri_build::AppManifest::new().commands(&[
+            "tray_set_status",
+            "desktop_state",
+            "desktop_notify",
+            "show_main",
+            "quit_app",
+        ]),
+    );
+    tauri_build::try_build(attributes).expect("failed to run tauri-build");
+}

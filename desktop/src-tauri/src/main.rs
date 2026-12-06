@@ -1,1 +1,615 @@
-IyFbd2luZG93c19zdWJzeXN0ZW0gPSAid2luZG93cyJdDQoNCnVzZSBiYXNlNjQ6OkVuZ2luZSBhcyBfOw0KdXNlIHNlcmRlOjpEZXNlcmlhbGl6ZTsNCnVzZSBzaGEyOjp7RGlnZXN0LCBTaGEyNTZ9Ow0KdXNlIHN0ZDo6ZnM6OntzZWxmLCBGaWxlLCBPcGVuT3B0aW9uc307DQp1c2Ugc3RkOjppbzo6V3JpdGU7DQp1c2Ugc3RkOjpuZXQ6OntUY3BMaXN0ZW5lciwgVGNwU3RyZWFtfTsNCnVzZSBzdGQ6Om9zOjp3aW5kb3dzOjpwcm9jZXNzOjpDb21tYW5kRXh0Ow0KdXNlIHN0ZDo6cGF0aDo6e1BhdGgsIFBhdGhCdWZ9Ow0KdXNlIHN0ZDo6cHJvY2Vzczo6e0NoaWxkLCBDb21tYW5kLCBTdGRpb307DQp1c2Ugc3RkOjpzeW5jOjphdG9taWM6OntBdG9taWNCb29sLCBPcmRlcmluZ307DQp1c2Ugc3RkOjpzeW5jOjp7QXJjLCBNdXRleH07DQp1c2Ugc3RkOjp0aHJlYWQ7DQp1c2Ugc3RkOjp0aW1lOjpEdXJhdGlvbjsNCnVzZSB0YXVyaTo6bWVudTo6e01lbnUsIE1lbnVJdGVtLCBQcmVkZWZpbmVkTWVudUl0ZW19Ow0KdXNlIHRhdXJpOjp0cmF5Ojp7TW91c2VCdXR0b24sIE1vdXNlQnV0dG9uU3RhdGUsIFRyYXlJY29uQnVpbGRlciwgVHJheUljb25FdmVudH07DQp1c2UgdGF1cmk6OntBcHBIYW5kbGUsIE1hbmFnZXIsIFdlYnZpZXdVcmwsIFdlYnZpZXdXaW5kb3dCdWlsZGVyfTsNCnVzZSB0YXVyaV9wbHVnaW5fbm90aWZpY2F0aW9uOjpOb3RpZmljYXRpb25FeHQ7DQoNCmNvbnN0IENSRUFURV9OT19XSU5ET1c6IHUzMiA9IDB4MDgwMF8wMDAwOw0KDQojW2Rlcml2ZShEZXNlcmlhbGl6ZSwgRGVmYXVsdCldDQpzdHJ1Y3QgQ29uZmlnRmlsZSB7DQogICAgI1tzZXJkZShkZWZhdWx0KV0NCiAgICBzZXJ2ZXI6IFNlcnZlckNmZywNCiAgICAjW3NlcmRlKGRlZmF1bHQpXQ0KICAgIGRlc2t0b3A6IERlc2t0b3BDZmcsDQp9DQoNCiNbZGVyaXZlKERlc2VyaWFsaXplKV0NCiNbc2VyZGUoZGVmYXVsdCldDQpzdHJ1Y3QgU2VydmVyQ2ZnIHsNCiAgICBob3N0OiBTdHJpbmcsDQogICAgcG9ydDogdTE2LA0KfQ0KDQppbXBsIERlZmF1bHQgZm9yIFNlcnZlckNmZyB7DQogICAgZm4gZGVmYXVsdCgpIC0+IFNlbGYgew0KICAgICAgICBTZWxmIHsgaG9zdDogIjEyNy4wLjAuMSIuaW50bygpLCBwb3J0OiAwIH0NCiAgICB9DQp9DQoNCiNbZGVyaXZlKERlc2VyaWFsaXplLCBEZWZhdWx0KV0NCiNbc2VyZGUoZGVmYXVsdCwgcmVuYW1lX2FsbCA9ICJjYW1lbENhc2UiKV0NCnN0cnVjdCBEZXNrdG9wQ2ZnIHsNCiAgICBzdGFydF9taW5pbWl6ZWQ6IGJvb2wsDQogICAgYXV0b3N0YXJ0OiBib29sLA0KfQ0KDQpzdHJ1Y3QgTm9kZVNlcnZlciB7DQogICAgY2hpbGQ6IEFyYzxNdXRleDxPcHRpb248Q2hpbGQ+Pj4sDQogICAgZXhpdGluZzogQXJjPEF0b21pY0Jvb2w+LA0KfQ0KDQpzdHJ1Y3QgRGVza3RvcFN0YXRlIHsNCiAgICBzdGF0dXNfaXRlbTogTXV0ZXg8T3B0aW9uPE1lbnVJdGVtPHRhdXJpOjpXcnk+Pj4sDQogICAgbGFzdF9zdGF0dXM6IE11dGV4PFN0cmluZz4sDQogICAgcXVpdHRpbmc6IEF0b21pY0Jvb2wsDQogICAgY2xvc2VfaGludF9zaG93bjogQXRvbWljQm9vbCwNCn0NCg0KZm4gcGlja19iaW5kKGhvc3Q6ICZzdHIsIHdhbnQ6IHUxNikgLT4gKFN0cmluZywgdTE2KSB7DQogICAgaWYgbGV0IFNvbWUocCkgPSBwcm9iZV9wb3J0KGhvc3QsIHdhbnQpIHsNCiAgICAgICAgcmV0dXJuIChob3N0LnRvX3N0cmluZygpLCBwKTsNCiAgICB9DQogICAgaWYgd2FudCAhPSAwIHsNCiAgICAgICAgaWYgbGV0IFNvbWUocCkgPSBwcm9iZV9wb3J0KGhvc3QsIDApIHsNCiAgICAgICAgICAgIHJldHVybiAoaG9zdC50b19zdHJpbmcoKSwgcCk7DQogICAgICAgIH0NCiAgICB9DQogICAgKCIxMjcuMC4wLjEiLnRvX3N0cmluZygpLCBwcm9iZV9wb3J0KCIxMjcuMC4wLjEiLCAwKS51bndyYXBfb3IoMCkpDQp9DQoNCmZuIHVybF9ob3N0KGJpbmRfaG9zdDogJnN0cikgLT4gJnN0ciB7DQogICAgbWF0Y2ggYmluZF9ob3N0IHsNCiAgICAgICAgIjAuMC4wLjAiIHwgIjo6IiB8ICJsb2NhbGhvc3QiID0+ICIxMjcuMC4wLjEiLA0KICAgICAgICBvdGhlciA9PiBvdGhlciwNCiAgICB9DQp9DQoNCmZuIGxvZyhwYXRoOiAmUGF0aCwgbXNnOiAmc3RyKSB7DQogICAgaWYgbGV0IE9rKG11dCBmKSA9IE9wZW5PcHRpb25zOjpuZXcoKS5jcmVhdGUodHJ1ZSkuYXBwZW5kKHRydWUpLm9wZW4ocGF0aCkgew0KICAgICAgICBsZXQgXyA9IHdyaXRlbG4hKGYsICJ7bXNnfSIpOw0KICAgIH0NCn0NCg0KZm4gcHJvYmVfcG9ydChob3N0OiAmc3RyLCB3YW50OiB1MTYpIC0+IE9wdGlvbjx1MTY+IHsNCiAgICBsZXQgbCA9IFRjcExpc3RlbmVyOjpiaW5kKChob3N0LCB3YW50KSkub2soKT87DQogICAgbGV0IHAgPSBsLmxvY2FsX2FkZHIoKS5vaygpPy5wb3J0KCk7DQogICAgZHJvcChsKTsNCiAgICBTb21lKHApDQp9DQoNCmZuIHN5c3RlbV9wcm94eSgpIC0+IE9wdGlvbjxTdHJpbmc+IHsNCiAgICB1c2Ugd2lucmVnOjplbnVtczo6e0hLRVlfQ1VSUkVOVF9VU0VSLCBLRVlfUkVBRH07DQogICAgdXNlIHdpbnJlZzo6UmVnS2V5Ow0KICAgIGxldCBrZXkgPSBSZWdLZXk6OnByZWRlZihIS0VZX0NVUlJFTlRfVVNFUikNCiAgICAgICAgLm9wZW5fc3Via2V5X3dpdGhfZmxhZ3MociJTb2Z0d2FyZVxNaWNyb3NvZnRcV2luZG93c1xDdXJyZW50VmVyc2lvblxJbnRlcm5ldCBTZXR0aW5ncyIsIEtFWV9SRUFEKQ0KICAgICAgICAub2soKT87DQogICAgbGV0IGVuYWJsZWQ6IHUzMiA9IGtleS5nZXRfdmFsdWUoIlByb3h5RW5hYmxlIikudW53cmFwX29yKDApOw0KICAgIGlmIGVuYWJsZWQgPT0gMCB7DQogICAgICAgIHJldHVybiBOb25lOw0KICAgIH0NCiAgICBsZXQgc2VydmVyOiBTdHJpbmcgPSBrZXkuZ2V0X3ZhbHVlKCJQcm94eVNlcnZlciIpLm9rKCk/Ow0KICAgIGxldCBob3N0ID0gc2VydmVyLnNwbGl0KCc7JykuZmluZF9tYXAofHBhcnR8IHsNCiAgICAgICAgbGV0IHZhbHVlID0gcGFydC5zcGxpdCgnPScpLmxhc3QoKS51bndyYXBfb3IocGFydCkudHJpbSgpOw0KICAgICAgICBpZiB2YWx1ZS5pc19lbXB0eSgpIHsgTm9uZSB9IGVsc2UgeyBTb21lKHZhbHVlLnRvX3N0cmluZygpKSB9DQogICAgfSk/Ow0KICAgIFNvbWUoaWYgaG9zdC5jb250YWlucygiOi8vIikgeyBob3N0IH0gZWxzZSB7IGZvcm1hdCEoImh0dHA6Ly97aG9zdH0iKSB9KQ0KfQ0KDQpmbiBraWxsX3NlcnZlcihzdGF0ZTogJk5vZGVTZXJ2ZXIpIHsNCiAgICBzdGF0ZS5leGl0aW5nLnN0b3JlKHRydWUsIE9yZGVyaW5nOjpTZXFDc3QpOw0KICAgIGlmIGxldCBPayhtdXQgZ3VhcmQpID0gc3RhdGUuY2hpbGQubG9jaygpIHsNCiAgICAgICAgaWYgbGV0IFNvbWUobXV0IGNoaWxkKSA9IGd1YXJkLnRha2UoKSB7DQogICAgICAgICAgICBsZXQgXyA9IGNoaWxkLmtpbGwoKTsNCiAgICAgICAgICAgIGxldCBfID0gY2hpbGQud2FpdCgpOw0KICAgICAgICB9DQogICAgfQ0KfQ0KDQpmbiBzaG93X3dpbmRvdyhhcHA6ICZBcHBIYW5kbGUpIHsNCiAgICBpZiBsZXQgU29tZSh3aW5kb3cpID0gYXBwLmdldF93ZWJ2aWV3X3dpbmRvdygibWFpbiIpIHsNCiAgICAgICAgbGV0IF8gPSB3aW5kb3cudW5taW5pbWl6ZSgpOw0KICAgICAgICBsZXQgXyA9IHdpbmRvdy5zaG93KCk7DQogICAgICAgIGxldCBfID0gd2luZG93LnNldF9mb2N1cygpOw0KICAgIH0NCn0NCg0KZm4gcXVpdF9ub3coYXBwOiAmQXBwSGFuZGxlKSB7DQogICAgaWYgbGV0IFNvbWUoc3RhdGUpID0gYXBwLnRyeV9zdGF0ZTo6PERlc2t0b3BTdGF0ZT4oKSB7DQogICAgICAgIHN0YXRlLnF1aXR0aW5nLnN0b3JlKHRydWUsIE9yZGVyaW5nOjpTZXFDc3QpOw0KICAgIH0NCiAgICBpZiBsZXQgU29tZShzdGF0ZSkgPSBhcHAudHJ5X3N0YXRlOjo8Tm9kZVNlcnZlcj4oKSB7DQogICAgICAgIGtpbGxfc2VydmVyKCZzdGF0ZSk7DQogICAgfQ0KICAgIGFwcC5leGl0KDApOw0KfQ0KDQojW3RhdXJpOjpjb21tYW5kXQ0KZm4gdHJheV9zZXRfc3RhdHVzKGFwcDogQXBwSGFuZGxlLCB0ZXh0OiBTdHJpbmcpIHsNCiAgICBsZXQgc3RhdGUgPSBhcHAuc3RhdGU6OjxEZXNrdG9wU3RhdGU+KCk7DQogICAgaWYgbGV0IE9rKG11dCBsYXN0KSA9IHN0YXRlLmxhc3Rfc3RhdHVzLmxvY2soKSB7DQogICAgICAgICpsYXN0ID0gdGV4dC5jbG9uZSgpOw0KICAgIH0NCiAgICBpZiBsZXQgT2soaXRlbSkgPSBzdGF0ZS5zdGF0dXNfaXRlbS5sb2NrKCkgew0KICAgICAgICBpZiBsZXQgU29tZShpdGVtKSA9IGl0ZW0uYXNfcmVmKCkgew0KICAgICAgICAgICAgbGV0IGxhYmVsID0gaWYgdGV4dC50cmltKCkuaXNfZW1wdHkoKSB7ICLkvKDovpPvvJrnqbrpl7IiLnRvX3N0cmluZygpIH0gZWxzZSB7IGZvcm1hdCEoIuS8oOi+k++8mnt0ZXh0fSIpIH07DQogICAgICAgICAgICBsZXQgXyA9IGl0ZW0uc2V0X3RleHQobGFiZWwpOw0KICAgICAgICB9DQogICAgfQ0KICAgIGlmIGxldCBTb21lKHRyYXkpID0gYXBwLnRyYXlfYnlfaWQoIm1haW4iKSB7DQogICAgICAgIGxldCB0aXAgPSBpZiB0ZXh0LnRyaW0oKS5pc19lbXB0eSgpIHsgIkRhdlggwrcg5ZCO5Y+w6L+Q6KGM5LitIi50b19zdHJpbmcoKSB9IGVsc2UgeyBmb3JtYXQhKCJEYXZYIMK3IHt0ZXh0fSIpIH07DQogICAgICAgIGxldCBfID0gdHJheS5zZXRfdG9vbHRpcChTb21lKHRpcCkpOw0KICAgIH0NCn0NCg0KI1t0YXVyaTo6Y29tbWFuZF0NCmZuIGRlc2t0b3Bfc3RhdGUoYXBwOiBBcHBIYW5kbGUpIC0+IHNlcmRlX2pzb246OlZhbHVlIHsNCiAgICBsZXQgc3RhdGUgPSBhcHAuc3RhdGU6OjxEZXNrdG9wU3RhdGU+KCk7DQogICAgbGV0IHRleHQgPSBzdGF0ZS5sYXN0X3N0YXR1cy5sb2NrKCkubWFwKHxzfCBzLmNsb25lKCkpLnVud3JhcF9vcl9kZWZhdWx0KCk7DQogICAgbGV0IHZpc2libGUgPSBhcHANCiAgICAgICAgLmdldF93ZWJ2aWV3X3dpbmRvdygibWFpbiIpDQogICAgICAgIC5hbmRfdGhlbih8d3wgdy5pc192aXNpYmxlKCkub2soKSkNCiAgICAgICAgLnVud3JhcF9vcihmYWxzZSk7DQogICAgc2VyZGVfanNvbjo6anNvbiEoew0KICAgICAgICAidmVyc2lvbiI6IGVudiEoIkNBUkdPX1BLR19WRVJTSU9OIiksDQogICAgICAgICJ0cmF5IjogYXBwLnRyYXlfYnlfaWQoIm1haW4iKS5pc19zb21lKCksDQogICAgICAgICJiYWNrZ3JvdW5kIjogIXN0YXRlLnF1aXR0aW5nLmxvYWQoT3JkZXJpbmc6OlNlcUNzdCksDQogICAgICAgICJ2aXNpYmxlIjogdmlzaWJsZSwNCiAgICAgICAgInN0YXR1cyI6IHRleHQsDQogICAgfSkNCn0NCg0KI1t0YXVyaTo6Y29tbWFuZF0NCmZuIGRlc2t0b3Bfbm90aWZ5KGFwcDogQXBwSGFuZGxlLCB0aXRsZTogU3RyaW5nLCBib2R5OiBTdHJpbmcpIHsNCiAgICBsZXQgXyA9IGFwcC5ub3RpZmljYXRpb24oKS5idWlsZGVyKCkudGl0bGUodGl0bGUpLmJvZHkoYm9keSkuc2hvdygpOw0KfQ0KDQojW3RhdXJpOjpjb21tYW5kXQ0KZm4gc2hvd19tYWluKGFwcDogQXBwSGFuZGxlKSB7DQogICAgc2hvd193aW5kb3coJmFwcCk7DQp9DQoNCiNbdGF1cmk6OmNvbW1hbmRdDQpmbiBxdWl0X2FwcChhcHA6IEFwcEhhbmRsZSkgew0KICAgIHF1aXRfbm93KCZhcHApOw0KfQ0KDQpmbiByZWxhdW5jaF9hbmRfZXhpdChsb2dfcGF0aDogJlBhdGgpIHsNCiAgICBsZXQgZXhlID0gbWF0Y2ggc3RkOjplbnY6OmN1cnJlbnRfZXhlKCkgew0KICAgICAgICBPayhwKSA9PiBwLA0KICAgICAgICBFcnIoZSkgPT4gew0KICAgICAgICAgICAgbG9nKGxvZ19wYXRoLCAmZm9ybWF0ISgiY3VycmVudF9leGUgZmFpbGVkOiB7ZX0iKSk7DQogICAgICAgICAgICBzdGQ6OnByb2Nlc3M6OmV4aXQoMSk7DQogICAgICAgIH0NCiAgICB9Ow0KICAgIGxldCBtdXQgY21kID0gQ29tbWFuZDo6bmV3KCZleGUpOw0KICAgIGNtZC5hcmcoIi0tYXdhaXQtcmVzdGFydCIpDQogICAgICAgIC5zdGRpbihTdGRpbzo6bnVsbCgpKQ0KICAgICAgICAuc3Rkb3V0KFN0ZGlvOjpudWxsKCkpDQogICAgICAgIC5zdGRlcnIoU3RkaW86Om51bGwoKSk7DQogICAgI1tjZmcod2luZG93cyldDQogICAgY21kLmNyZWF0aW9uX2ZsYWdzKENSRUFURV9OT19XSU5ET1cpOw0KICAgIG1hdGNoIGNtZC5zcGF3bigpIHsNCiAgICAgICAgT2soY2hpbGQpID0+IGxvZyhsb2dfcGF0aCwgJmZvcm1hdCEoInJlbGF1bmNoZWQgcGlkPXt9IiwgY2hpbGQuaWQoKSkpLA0KICAgICAgICBFcnIoZSkgPT4gbG9nKGxvZ19wYXRoLCAmZm9ybWF0ISgicmVsYXVuY2ggZmFpbGVkOiB7ZX0iKSksDQogICAgfQ0KICAgIHN0ZDo6cHJvY2Vzczo6ZXhpdCgwKTsNCn0NCg0KZm4gd2F0Y2hfc2VydmVyKHN0YXRlOiAmTm9kZVNlcnZlciwgbG9nX3BhdGg6IFBhdGhCdWYpIHsNCiAgICBsZXQgY2hpbGQgPSBzdGF0ZS5jaGlsZC5jbG9uZSgpOw0KICAgIGxldCBleGl0aW5nID0gc3RhdGUuZXhpdGluZy5jbG9uZSgpOw0KICAgIHRocmVhZDo6c3Bhd24obW92ZSB8fCBsb29wIHsNCiAgICAgICAgdGhyZWFkOjpzbGVlcChEdXJhdGlvbjo6ZnJvbV9taWxsaXMoMzAwKSk7DQogICAgICAgIGlmIGV4aXRpbmcubG9hZChPcmRlcmluZzo6U2VxQ3N0KSB7DQogICAgICAgICAgICBicmVhazsNCiAgICAgICAgfQ0KICAgICAgICBsZXQgbXV0IGd1YXJkID0gbWF0Y2ggY2hpbGQubG9jaygpIHsNCiAgICAgICAgICAgIE9rKGcpID0+IGcsDQogICAgICAgICAgICBFcnIoXykgPT4gYnJlYWssDQogICAgICAgIH07DQogICAgICAgIGxldCBTb21lKHByb2MpID0gZ3VhcmQuYXNfbXV0KCkgZWxzZSB7IGJyZWFrOyB9Ow0KICAgICAgICBtYXRjaCBwcm9jLnRyeV93YWl0KCkgew0KICAgICAgICAgICAgT2soU29tZShzdGF0dXMpKSA9PiB7DQogICAgICAgICAgICAgICAgKmd1YXJkID0gTm9uZTsNCiAgICAgICAgICAgICAgICBsZXQgY29kZSA9IHN0YXR1cy5jb2RlKCk7DQogICAgICAgICAgICAgICAgbG9nKCZsb2dfcGF0aCwgJmZvcm1hdCEoInNlcnZlciBleGl0ZWQ6IHs6P30iLCBzdGF0dXMpKTsNCiAgICAgICAgICAgICAgICBpZiBjb2RlID09IFNvbWUoNDIpIHsNCiAgICAgICAgICAgICAgICAgICAgbG9nKCZsb2dfcGF0aCwgInJlc3RhcnQgcmVxdWVzdGVkIGJ5IHNldHRpbmdzIik7DQogICAgICAgICAgICAgICAgICAgIHJlbGF1bmNoX2FuZF9leGl0KCZsb2dfcGF0aCk7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGJyZWFrOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgT2soTm9uZSkgPT4ge30NCiAgICAgICAgICAgIEVycihlKSA9PiB7DQogICAgICAgICAgICAgICAgbG9nKCZsb2dfcGF0aCwgJmZvcm1hdCEoIndhaXQgZmFpbGVkOiB7ZX0iKSk7DQogICAgICAgICAgICAgICAgYnJlYWs7DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9KTsNCn0NCg0KZm4gYXBwX2RhdGFfZGlyKCkgLT4gT3B0aW9uPFBhdGhCdWY+IHsNCiAgICBpZiBsZXQgT2sodikgPSBzdGQ6OmVudjo6dmFyKCJEQVZYX0FQUF9EQVRBIikgew0KICAgICAgICBpZiAhdi50cmltKCkuaXNfZW1wdHkoKSB7DQogICAgICAgICAgICByZXR1cm4gU29tZShQYXRoQnVmOjpmcm9tKHYpKTsNCiAgICAgICAgfQ0KICAgIH0NCiAgICBzdGQ6OmVudjo6dmFyKCJMT0NBTEFQUERBVEEiKQ0KICAgICAgICAub2soKQ0KICAgICAgICAubWFwKHx2fCBQYXRoQnVmOjpmcm9tKHYpLmpvaW4oImNvbS5kYXZ4LmRlc2t0b3AiKSkNCn0NCg0KZm4gcHNfcXVvdGUoczogJnN0cikgLT4gU3RyaW5nIHsNCiAgICBzLnJlcGxhY2UoJ1wnJywgIicnIikNCn0NCg0KZm4gYXBwbHlfcGVuZGluZ191cGRhdGUoKSAtPiBib29sIHsNCiAgICBsZXQgU29tZShkaXIpID0gYXBwX2RhdGFfZGlyKCkgZWxzZSB7IHJldHVybiBmYWxzZTsgfTsNCiAgICBsZXQgcGVuZGluZ19qc29uID0gZGlyLmpvaW4oInBlbmRpbmctdXBkYXRlLmpzb24iKTsNCiAgICBsZXQgcGVuZGluZ196aXAgPSBkaXIuam9pbigicGVuZGluZy11cGRhdGUuemlwIik7DQogICAgbGV0IGxvZ19wYXRoID0gZGlyLmpvaW4oInVwZGF0ZS5sb2ciKTsNCiAgICBsZXQgXyA9IGZzOjpjcmVhdGVfZGlyX2FsbCgmZGlyKTsNCiAgICBsZXQgd3JpdGVfbG9nID0gfG1zZzogJnN0cnwgbG9nKCZsb2dfcGF0aCwgbXNnKTsNCg0KICAgIGxldCB0ZXh0ID0gbWF0Y2ggZnM6OnJlYWRfdG9fc3RyaW5nKCZwZW5kaW5nX2pzb24pIHsNCiAgICAgICAgT2sodikgPT4gdiwNCiAgICAgICAgRXJyKF8pID0+IHJldHVybiBmYWxzZSwNCiAgICB9Ow0KICAgIGxldCBpbmZvOiBzZXJkZV9qc29uOjpWYWx1ZSA9IG1hdGNoIHNlcmRlX2pzb246OmZyb21fc3RyKCZ0ZXh0KSB7DQogICAgICAgIE9rKHYpID0+IHYsDQogICAgICAgIEVycihfKSA9PiB7DQogICAgICAgICAgICB3cml0ZV9sb2coInBlbmRpbmcgdXBkYXRlIGpzb24gaW52YWxpZCIpOw0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlOw0KICAgICAgICB9DQogICAgfTsNCiAgICBsZXQgZXhwZWN0ZWQgPSBpbmZvLmdldCgic2hhMjU2IikuYW5kX3RoZW4ofHZ8IHYuYXNfc3RyKCkpLnVud3JhcF9vcigiIikudG9fYXNjaWlfbG93ZXJjYXNlKCk7DQogICAgbGV0IHZlcnNpb24gPSBpbmZvLmdldCgidmVyc2lvbiIpLmFuZF90aGVuKHx2fCB2LmFzX3N0cigpKS51bndyYXBfb3IoIiIpOw0KICAgIGlmICFwZW5kaW5nX3ppcC5leGlzdHMoKSB8fCBleHBlY3RlZC5pc19lbXB0eSgpIHsNCiAgICAgICAgd3JpdGVfbG9nKCJwZW5kaW5nIHVwZGF0ZSBtaXNzaW5nIHppcC9oYXNoIik7DQogICAgICAgIHJldHVybiBmYWxzZTsNCiAgICB9DQogICAgbGV0IG11dCBoYXNoZXIgPSBTaGEyNTY6Om5ldygpOw0KICAgIG1hdGNoIEZpbGU6Om9wZW4oJnBlbmRpbmdfemlwKSB7DQogICAgICAgIE9rKG11dCBmKSA9PiB7DQogICAgICAgICAgICBsZXQgbXV0IGJ1ZiA9IFswdTg7IDY0ICogMTAyNF07DQogICAgICAgICAgICBsb29wIHsNCiAgICAgICAgICAgICAgICBtYXRjaCBzdGQ6OmlvOjpSZWFkOjpyZWFkKCZtdXQgZiwgJm11dCBidWYpIHsNCiAgICAgICAgICAgICAgICAgICAgT2soMCkgPT4gYnJlYWssDQogICAgICAgICAgICAgICAgICAgIE9rKG4pID0+IGhhc2hlci51cGRhdGUoJmJ1ZlsuLm5dKSwNCiAgICAgICAgICAgICAgICAgICAgRXJyKGUpID0+IHsNCiAgICAgICAgICAgICAgICAgICAgICAgIHdyaXRlX2xvZygmZm9ybWF0ISgicmVhZCBwZW5kaW5nIHppcCBmYWlsZWQ6IHtlfSIpKTsNCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBFcnIoZSkgPT4gew0KICAgICAgICAgICAgd3JpdGVfbG9nKCZmb3JtYXQhKCJvcGVuIHBlbmRpbmcgemlwIGZhaWxlZDoge2V9IikpOw0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlOw0KICAgICAgICB9DQogICAgfQ0KICAgIGxldCBnb3QgPSBmb3JtYXQhKCJ7Onh9IiwgaGFzaGVyLmZpbmFsaXplKCkpOw0KICAgIGlmIGdvdCAhPSBleHBlY3RlZCB7DQogICAgICAgIHdyaXRlX2xvZygmZm9ybWF0ISgicGVuZGluZyB1cGRhdGUgc2hhIG1pc21hdGNoIHtnb3R9ICE9IHtleHBlY3RlZH0iKSk7DQogICAgICAgIHJldHVybiBmYWxzZTsNCiAgICB9DQogICAgbGV0IE9rKGV4ZSkgPSBzdGQ6OmVudjo6Y3VycmVudF9leGUoKSBlbHNlIHsgcmV0dXJuIGZhbHNlOyB9Ow0KICAgIGxldCBTb21lKGFwcF9kaXIpID0gZXhlLnBhcmVudCgpLm1hcCh8cHwgcGxhaW5fcGF0aChwLnRvX3BhdGhfYnVmKCkpKSBlbHNlIHsgcmV0dXJuIGZhbHNlOyB9Ow0KICAgIGxldCBTb21lKGV4ZV9uYW1lKSA9IGV4ZS5maWxlX25hbWUoKS5hbmRfdGhlbih8dnwgdi50b19zdHIoKSkgZWxzZSB7IHJldHVybiBmYWxzZTsgfTsNCiAgICBsZXQgcHJvYmUgPSBhcHBfZGlyLmpvaW4oIi5kYXZ4LXVwZGF0ZS1wcm9iZSIpOw0KICAgIGlmIGZzOjp3cml0ZSgmcHJvYmUsIGIieCIpLmlzX2VycigpIHsNCiAgICAgICAgd3JpdGVfbG9nKCJhcHAgZGlyIGlzIG5vdCB3cml0YWJsZTsgc2tpcHBpbmcgdXBkYXRlIik7DQogICAgICAgIHJldHVybiBmYWxzZTsNCiAgICB9DQogICAgbGV0IF8gPSBmczo6cmVtb3ZlX2ZpbGUoJnByb2JlKTsNCg0KICAgIGxldCBrZWVwX2FyZ3M6IFZlYzxTdHJpbmc+ID0gc3RkOjplbnY6OmFyZ3MoKQ0KICAgICAgICAuc2tpcCgxKQ0KICAgICAgICAuZmlsdGVyKHxhfCBhID09ICItLWF1dG9zdGFydCIgfHwgYSA9PSAiLS1iYWNrZ3JvdW5kIikNCiAgICAgICAgLmNvbGxlY3QoKTsNCiAgICBsZXQgc3RhcnQgPSBpZiBrZWVwX2FyZ3MuaXNfZW1wdHkoKSB7DQogICAgICAgIGZvcm1hdCEoIlN0YXJ0LVByb2Nlc3MgLUZpbGVQYXRoIChKb2luLVBhdGggJ3thcHB9JyAne2V4ZX0nKSIsIGFwcCA9IHBzX3F1b3RlKCZhcHBfZGlyLnRvX3N0cmluZ19sb3NzeSgpKSwgZXhlID0gcHNfcXVvdGUoZXhlX25hbWUpKQ0KICAgIH0gZWxzZSB7DQogICAgICAgIGxldCBhcmdzID0ga2VlcF9hcmdzLml0ZXIoKS5tYXAofGF8IGZvcm1hdCEoIid7fSciLCBwc19xdW90ZShhKSkpLmNvbGxlY3Q6OjxWZWM8Xz4+KCkuam9pbigiLCIpOw0KICAgICAgICBmb3JtYXQhKA0KICAgICAgICAgICAgIlN0YXJ0LVByb2Nlc3MgLUZpbGVQYXRoIChKb2luLVBhdGggJ3thcHB9JyAne2V4ZX0nKSAtQXJndW1lbnRMaXN0IEAoe2FyZ3N9KSIsDQogICAgICAgICAgICBhcHAgPSBwc19xdW90ZSgmYXBwX2Rpci50b19zdHJpbmdfbG9zc3koKSksDQogICAgICAgICAgICBleGUgPSBwc19xdW90ZShleGVfbmFtZSksDQogICAgICAgICAgICBhcmdzID0gYXJncywNCiAgICAgICAgKQ0KICAgIH07DQogICAgbGV0IHNjcmlwdCA9IGZvcm1hdCEoDQogICAgICAgICIkRXJyb3JBY3Rpb25QcmVmZXJlbmNlPSdTdG9wJzsgJHA9e3BpZH07IHdoaWxlIChHZXQtUHJvY2VzcyAtSWQgJHAgLUVycm9yQWN0aW9uIFNpbGVudGx5Q29udGludWUpIHt7IFN0YXJ0LVNsZWVwIC1NaWxsaXNlY29uZHMgMjUwIH19OyAkc3RhZ2U9Sm9pbi1QYXRoICRlbnY6VEVNUCAoJ2RhdngtdXBkYXRlLScrW2d1aWRdOjpOZXdHdWlkKCkuVG9TdHJpbmcoJ04nKSk7IEV4cGFuZC1BcmNoaXZlIC1MaXRlcmFsUGF0aCAne3ppcH0nIC1EZXN0aW5hdGlvblBhdGggJHN0YWdlIC1Gb3JjZTsgQ29weS1JdGVtIC1QYXRoIChKb2luLVBhdGggJHN0YWdlICcqJykgLURlc3RpbmF0aW9uICd7YXBwfScgLVJlY3Vyc2UgLUZvcmNlOyBSZW1vdmUtSXRlbSAtTGl0ZXJhbFBhdGggJ3t6aXB9JyAtRm9yY2UgLUVycm9yQWN0aW9uIFNpbGVudGx5Q29udGludWU7IFJlbW92ZS1JdGVtIC1MaXRlcmFsUGF0aCAne2pzb259JyAtRm9yY2UgLUVycm9yQWN0aW9uIFNpbGVudGx5Q29udGludWU7IHtzdGFydH0iLA0KICAgICAgICBwaWQgPSBzdGQ6OnByb2Nlc3M6OmlkKCksDQogICAgICAgIHppcCA9IHBzX3F1b3RlKCZwZW5kaW5nX3ppcC50b19zdHJpbmdfbG9zc3koKSksDQogICAgICAgIGpzb24gPSBwc19xdW90ZSgmcGVuZGluZ19qc29uLnRvX3N0cmluZ19sb3NzeSgpKSwNCiAgICAgICAgYXBwID0gcHNfcXVvdGUoJmFwcF9kaXIudG9fc3RyaW5nX2xvc3N5KCkpLA0KICAgICAgICBzdGFydCA9IHN0YXJ0LA0KICAgICk7DQogICAgbGV0IHV0ZjE2OiBWZWM8dTg+ID0gc2NyaXB0LmVuY29kZV91dGYxNigpLmZsYXRfbWFwKHx1fCB1LnRvX2xlX2J5dGVzKCkpLmNvbGxlY3QoKTsNCiAgICBsZXQgZW5jb2RlZCA9IGJhc2U2NDo6ZW5naW5lOjpnZW5lcmFsX3B1cnBvc2U6OlNUQU5EQVJELmVuY29kZSh1dGYxNik7DQogICAgbGV0IHNwYXduZWQgPSBDb21tYW5kOjpuZXcoInBvd2Vyc2hlbGwiKQ0KICAgICAgICAuYXJncyhbIi1Ob1Byb2ZpbGUiLCAiLU5vbkludGVyYWN0aXZlIiwgIi1XaW5kb3dTdHlsZSIsICJIaWRkZW4iLCAiLUV4ZWN1dGlvblBvbGljeSIsICJCeXBhc3MiLCAiLUVuY29kZWRDb21tYW5kIiwgJmVuY29kZWRdKQ0KICAgICAgICAuc3RkaW4oU3RkaW86Om51bGwoKSkNCiAgICAgICAgLnN0ZG91dChTdGRpbzo6bnVsbCgpKQ0KICAgICAgICAuc3RkZXJyKFN0ZGlvOjpudWxsKCkpDQogICAgICAgIC5jcmVhdGlvbl9mbGFncyhDUkVBVEVfTk9fV0lORE9XKQ0KICAgICAgICAuc3Bhd24oKQ0KICAgICAgICAuaXNfb2soKTsNCiAgICBpZiBzcGF3bmVkIHsNCiAgICAgICAgd3JpdGVfbG9nKCZmb3JtYXQhKCJhcHBseWluZyBwZW5kaW5nIHVwZGF0ZSB2e3ZlcnNpb259IikpOw0KICAgIH0gZWxzZSB7DQogICAgICAgIHdyaXRlX2xvZygiZmFpbGVkIHRvIHNwYXduIHVwZGF0ZSBoZWxwZXIiKTsNCiAgICB9DQogICAgc3Bhd25lZA0KfQ0KDQpmbiBwbGFpbl9wYXRoKHA6IFBhdGhCdWYpIC0+IFBhdGhCdWYgew0KICAgIGxldCB0ZXh0ID0gcC50b19zdHJpbmdfbG9zc3koKS50b19zdHJpbmcoKTsNCiAgICBpZiBsZXQgU29tZShyZXN0KSA9IHRleHQuc3RyaXBfcHJlZml4KCJcXFxcP1xcVU5DXFwiKSB7DQogICAgICAgIHJldHVybiBQYXRoQnVmOjpmcm9tKGZvcm1hdCEoIlxcXFx7cmVzdH0iKSk7DQogICAgfQ0KICAgIGlmIGxldCBTb21lKHJlc3QpID0gdGV4dC5zdHJpcF9wcmVmaXgoIlxcXFw/XFwiKSB7DQogICAgICAgIHJldHVybiBQYXRoQnVmOjpmcm9tKHJlc3QpOw0KICAgIH0NCiAgICBwDQp9DQoNCmZuIG1haW4oKSB7DQogICAgaWYgYXBwbHlfcGVuZGluZ191cGRhdGUoKSB7DQogICAgICAgIHN0ZDo6cHJvY2Vzczo6ZXhpdCgwKTsNCiAgICB9DQoNCiAgICAvLyBHaXZlIHRoZSBwcmV2aW91cyBpbnN0YW5jZSB0aW1lIHRvIHJlbGVhc2UgdGhlIFdlYlZpZXcyIHByb2ZpbGUgYW5kIHBvcnQNCiAgICAvLyB3aGVuIHRoaXMgcHJvY2VzcyB3YXMgc3Bhd25lZCBieSB0aGUgc2V0dGluZ3MgcmVzdGFydCBwYXRoLg0KICAgIGlmIHN0ZDo6ZW52OjphcmdzKCkuYW55KHxhfCBhID09ICItLWF3YWl0LXJlc3RhcnQiKSB7DQogICAgICAgIHRocmVhZDo6c2xlZXAoRHVyYXRpb246OmZyb21fbWlsbGlzKDE1MDApKTsNCiAgICB9DQoNCiAgICBsZXQgYnVpbGRlciA9IHRhdXJpOjpCdWlsZGVyOjpkZWZhdWx0KCkNCiAgICAgICAgLnBsdWdpbih0YXVyaV9wbHVnaW5fbm90aWZpY2F0aW9uOjppbml0KCkpDQogICAgICAgIC5pbnZva2VfaGFuZGxlcih0YXVyaTo6Z2VuZXJhdGVfaGFuZGxlciFbDQogICAgICAgICAgICB0cmF5X3NldF9zdGF0dXMsDQogICAgICAgICAgICBkZXNrdG9wX3N0YXRlLA0KICAgICAgICAgICAgZGVza3RvcF9ub3RpZnksDQogICAgICAgICAgICBzaG93X21haW4sDQogICAgICAgICAgICBxdWl0X2FwcA0KICAgICAgICBdKQ0KICAgICAgICAuc2V0dXAofGFwcHwgew0KICAgICAgICBsZXQgZGF0YV9kaXIgPSBtYXRjaCBzdGQ6OmVudjo6dmFyKCJEQVZYX0FQUF9EQVRBIikgew0KICAgICAgICAgICAgT2sodikgaWYgIXYudHJpbSgpLmlzX2VtcHR5KCkgPT4gUGF0aEJ1Zjo6ZnJvbSh2KSwNCiAgICAgICAgICAgIF8gPT4gYXBwLnBhdGgoKS5hcHBfbG9jYWxfZGF0YV9kaXIoKT8sDQogICAgICAgIH07DQogICAgICAgIGZzOjpjcmVhdGVfZGlyX2FsbCgmZGF0YV9kaXIpPzsNCiAgICAgICAgbGV0IGxvZ19wYXRoID0gZGF0YV9kaXIuam9pbigiZGVza3RvcC5sb2ciKTsNCiAgICAgICAgbGV0IF8gPSBmczo6d3JpdGUoJmxvZ19wYXRoLCAiIik7DQogICAgICAgIGxvZygmbG9nX3BhdGgsICJkYXZ4IGRlc2t0b3Agc3RhcnRpbmciKTsNCg0KICAgICAgICBsZXQgcmVzb3VyY2VfZGlyID0gcGxhaW5fcGF0aChhcHAucGF0aCgpLnJlc291cmNlX2RpcigpLnVud3JhcF9vcl9kZWZhdWx0KCkpOw0KICAgICAgICBsZXQgZXhlX2RpciA9IHN0ZDo6ZW52OjpjdXJyZW50X2V4ZSgpDQogICAgICAgICAgICAub2soKQ0KICAgICAgICAgICAgLmFuZF90aGVuKHxwfCBwLnBhcmVudCgpLm1hcChQYXRoOjp0b19wYXRoX2J1ZikpDQogICAgICAgICAgICAubWFwKHBsYWluX3BhdGgpDQogICAgICAgICAgICAudW53cmFwX29yX2RlZmF1bHQoKTsNCiAgICAgICAgbGV0IG1hbmlmZXN0X2RpciA9IFBhdGhCdWY6OmZyb20oZW52ISgiQ0FSR09fTUFOSUZFU1RfRElSIikpOw0KICAgICAgICBsZXQgcmVwb19yb290ID0gbWFuaWZlc3RfZGlyDQogICAgICAgICAgICAucGFyZW50KCkNCiAgICAgICAgICAgIC5hbmRfdGhlbih8cHwgcC5wYXJlbnQoKSkNCiAgICAgICAgICAgIC5tYXAoUGF0aDo6dG9fcGF0aF9idWYpDQogICAgICAgICAgICAudW53cmFwX29yX2Vsc2UofHwgbWFuaWZlc3RfZGlyLmNsb25lKCkpOw0KDQogICAgICAgIGxldCBidW5kbGVkX3NlcnZlciA9IHJlc291cmNlX2Rpci5qb2luKCJzZXJ2ZXIiKS5qb2luKCJpbmRleC5qcyIpOw0KICAgICAgICBsZXQgZXhlX3NlcnZlciA9IGV4ZV9kaXIuam9pbigic2VydmVyIikuam9pbigiaW5kZXguanMiKTsNCiAgICAgICAgbGV0IHNlcnZlcl9qcyA9IGlmIGJ1bmRsZWRfc2VydmVyLmV4aXN0cygpIHsNCiAgICAgICAgICAgIGJ1bmRsZWRfc2VydmVyDQogICAgICAgIH0gZWxzZSBpZiBleGVfc2VydmVyLmV4aXN0cygpIHsNCiAgICAgICAgICAgIGV4ZV9zZXJ2ZXINCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIHJlcG9fcm9vdC5qb2luKCJzZXJ2ZXIiKS5qb2luKCJpbmRleC5qcyIpDQogICAgICAgIH07DQogICAgICAgIGxldCBzZXJ2ZXJfcm9vdCA9IHNlcnZlcl9qcw0KICAgICAgICAgICAgLnBhcmVudCgpDQogICAgICAgICAgICAuYW5kX3RoZW4ofHB8IHAucGFyZW50KCkpDQogICAgICAgICAgICAubWFwKFBhdGg6OnRvX3BhdGhfYnVmKQ0KICAgICAgICAgICAgLnVud3JhcF9vcl9lbHNlKHx8IHJlcG9fcm9vdC5jbG9uZSgpKTsNCg0KICAgICAgICBsZXQgbm9kZV9iaW4gPSBpZiBsZXQgT2sodikgPSBzdGQ6OmVudjo6dmFyKCJEQVZYX05PREVfQklOIikgew0KICAgICAgICAgICAgUGF0aEJ1Zjo6ZnJvbSh2KQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgbGV0IGJ1bmRsZWQgPSByZXNvdXJjZV9kaXIuam9pbigibm9kZS5leGUiKTsNCiAgICAgICAgICAgIGxldCBzaWRlY2FyID0gZXhlX2Rpci5qb2luKCJub2RlLmV4ZSIpOw0KICAgICAgICAgICAgaWYgYnVuZGxlZC5leGlzdHMoKSB7IGJ1bmRsZWQgfSBlbHNlIGlmIHNpZGVjYXIuZXhpc3RzKCkgeyBzaWRlY2FyIH0gZWxzZSB7IFBhdGhCdWY6OmZyb20oIm5vZGUiKSB9DQogICAgICAgIH07DQoNCiAgICAgICAgbGV0IGNvbmZpZ19wYXRoID0gZGF0YV9kaXIuam9pbigiY29uZmlnLmpzb24iKTsNCiAgICAgICAgbGV0IGNmZzogQ29uZmlnRmlsZSA9IGZzOjpyZWFkX3RvX3N0cmluZygmY29uZmlnX3BhdGgpDQogICAgICAgICAgICAub2soKQ0KICAgICAgICAgICAgLmFuZF90aGVuKHxzfCBzZXJkZV9qc29uOjpmcm9tX3N0cigmcykub2soKSkNCiAgICAgICAgICAgIC51bndyYXBfb3JfZGVmYXVsdCgpOw0KICAgICAgICBsZXQgKGJpbmRfaG9zdCwgcG9ydCkgPSBwaWNrX2JpbmQoJmNmZy5zZXJ2ZXIuaG9zdCwgY2ZnLnNlcnZlci5wb3J0KTsNCiAgICAgICAgbGV0IHRva2VuID0gdXVpZDo6VXVpZDo6bmV3X3Y0KCkudG9fc3RyaW5nKCk7DQoNCiAgICAgICAgbG9nKCZsb2dfcGF0aCwgJmZvcm1hdCEoInNlcnZlcl9qcz17fSIsIHNlcnZlcl9qcy5kaXNwbGF5KCkpKTsNCiAgICAgICAgbG9nKCZsb2dfcGF0aCwgJmZvcm1hdCEoInNlcnZlcl9yb290PXt9Iiwgc2VydmVyX3Jvb3QuZGlzcGxheSgpKSk7DQogICAgICAgIGxvZygmbG9nX3BhdGgsICZmb3JtYXQhKCJub2RlPXt9Iiwgbm9kZV9iaW4uZGlzcGxheSgpKSk7DQogICAgICAgIGxvZygmbG9nX3BhdGgsICZmb3JtYXQhKCJjb25maWc9e30iLCBjb25maWdfcGF0aC5kaXNwbGF5KCkpKTsNCiAgICAgICAgbG9nKCZsb2dfcGF0aCwgJmZvcm1hdCEoImJpbmQ9e2JpbmRfaG9zdH06e3BvcnR9IikpOw0KDQogICAgICAgIGxldCBvdXQgPSBGaWxlOjpjcmVhdGUoZGF0YV9kaXIuam9pbigic2VydmVyLm91dC5sb2ciKSk/Ow0KICAgICAgICBsZXQgZXJyID0gRmlsZTo6Y3JlYXRlKGRhdGFfZGlyLmpvaW4oInNlcnZlci5lcnIubG9nIikpPzsNCiAgICAgICAgbGV0IHByb3h5ID0gc3lzdGVtX3Byb3h5KCk7DQogICAgICAgIGlmIGxldCBTb21lKHApID0gJnByb3h5IHsNCiAgICAgICAgICAgIGxvZygmbG9nX3BhdGgsICZmb3JtYXQhKCJzeXN0ZW0gcHJveHkgZm9yIHVwZGF0ZXM6IHtwfSIpKTsNCiAgICAgICAgfQ0KICAgICAgICBsZXQgbXV0IG5vZGVfY21kID0gQ29tbWFuZDo6bmV3KCZub2RlX2Jpbik7DQogICAgICAgIG5vZGVfY21kDQogICAgICAgICAgICAuYXJnKCZzZXJ2ZXJfanMpDQogICAgICAgICAgICAuY3VycmVudF9kaXIoJnNlcnZlcl9yb290KQ0KICAgICAgICAgICAgLmVudigiUE9SVCIsIHBvcnQudG9fc3RyaW5nKCkpDQogICAgICAgICAgICAuZW52KCJEQVZYX0hPU1QiLCAmYmluZF9ob3N0KQ0KICAgICAgICAgICAgLmVudigiREFWWF9DT05GSUciLCAmY29uZmlnX3BhdGgpDQogICAgICAgICAgICAuZW52KCJEQVZYX1VJX1RPS0VOIiwgJnRva2VuKQ0KICAgICAgICAgICAgLmVudigiREFWWF9ERVNLVE9QIiwgIjEiKQ0KICAgICAgICAgICAgLmVudigiREFWWF9TVVBFUlZJU0VEIiwgIjEiKQ0KICAgICAgICAgICAgLmVudigiREFWWF9ERVNLVE9QX0VYRSIsIHBsYWluX3BhdGgoc3RkOjplbnY6OmN1cnJlbnRfZXhlKCkudW53cmFwX29yX2RlZmF1bHQoKSkpDQogICAgICAgICAgICAuc3RkaW4oU3RkaW86Om51bGwoKSkNCiAgICAgICAgICAgIC5zdGRvdXQoU3RkaW86OmZyb20ob3V0KSkNCiAgICAgICAgICAgIC5zdGRlcnIoU3RkaW86OmZyb20oZXJyKSkNCiAgICAgICAgICAgIC5jcmVhdGlvbl9mbGFncyhDUkVBVEVfTk9fV0lORE9XKTsNCiAgICAgICAgaWYgbGV0IFNvbWUocCkgPSAmcHJveHkgew0KICAgICAgICAgICAgbm9kZV9jbWQuZW52KCJEQVZYX1VQREFURV9QUk9YWSIsIHApOw0KICAgICAgICB9DQogICAgICAgIGxldCBjaGlsZCA9IG5vZGVfY21kLnNwYXduKCkubWFwX2Vycih8ZXwgew0KICAgICAgICAgICAgbG9nKCZsb2dfcGF0aCwgJmZvcm1hdCEoInNwYXduIGZhaWxlZDoge2V9IikpOw0KICAgICAgICAgICAgZQ0KICAgICAgICB9KT87DQoNCiAgICAgICAgbGV0IHN0YXRlID0gTm9kZVNlcnZlciB7DQogICAgICAgICAgICBjaGlsZDogQXJjOjpuZXcoTXV0ZXg6Om5ldyhTb21lKGNoaWxkKSkpLA0KICAgICAgICAgICAgZXhpdGluZzogQXJjOjpuZXcoQXRvbWljQm9vbDo6bmV3KGZhbHNlKSksDQogICAgICAgIH07DQogICAgICAgIHdhdGNoX3NlcnZlcigmc3RhdGUsIGxvZ19wYXRoLmNsb25lKCkpOw0KICAgICAgICBhcHAubWFuYWdlKHN0YXRlKTsNCg0KICAgICAgICBsZXQgbG9vcF9ob3N0ID0gdXJsX2hvc3QoJmJpbmRfaG9zdCkudG9fc3RyaW5nKCk7DQogICAgICAgIGxldCBtdXQgcmVhZHkgPSBmYWxzZTsNCiAgICAgICAgZm9yIF8gaW4gMC4uMTUwIHsNCiAgICAgICAgICAgIGlmIFRjcFN0cmVhbTo6Y29ubmVjdCgobG9vcF9ob3N0LmFzX3N0cigpLCBwb3J0KSkuaXNfb2soKSB7DQogICAgICAgICAgICAgICAgcmVhZHkgPSB0cnVlOw0KICAgICAgICAgICAgICAgIGJyZWFrOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdGhyZWFkOjpzbGVlcChEdXJhdGlvbjo6ZnJvbV9taWxsaXMoMTAwKSk7DQogICAgICAgIH0NCiAgICAgICAgbG9nKCZsb2dfcGF0aCwgJmZvcm1hdCEoInJlYWR5PXtyZWFkeX0iKSk7DQogICAgICAgIGlmICFyZWFkeSB7DQogICAgICAgICAgICByZXR1cm4gRXJyKEJveDo6bmV3KHN0ZDo6aW86OkVycm9yOjpuZXcoDQogICAgICAgICAgICAgICAgc3RkOjppbzo6RXJyb3JLaW5kOjpUaW1lZE91dCwNCiAgICAgICAgICAgICAgICAiZGF2eCBzZXJ2ZXIgZGlkIG5vdCBzdGFydCAoc2VlIGRlc2t0b3AubG9nKSIsDQogICAgICAgICAgICApKSk7DQogICAgICAgIH0NCg0KICAgICAgICBsZXQgdXJsID0gdGF1cmk6OlVybDo6cGFyc2UoJmZvcm1hdCEoDQogICAgICAgICAgICAiaHR0cDovL3tsb29wX2hvc3R9Ontwb3J0fS8/X2RhdnhfdG9rZW49e3Rva2VufSINCiAgICAgICAgKSk/Ow0KICAgICAgICBsb2coJmxvZ19wYXRoLCAmZm9ybWF0ISgib3BlbmluZyBodHRwOi8ve2xvb3BfaG9zdH06e3BvcnR9LyIpKTsNCiAgICAgICAgbGV0IG11dCB3aW5fdyA9IDExMjAuMF9mNjQ7DQogICAgICAgIGxldCBtdXQgd2luX2ggPSA3MjAuMF9mNjQ7DQogICAgICAgIGlmIGxldCBPayhTb21lKG1vbml0b3IpKSA9IGFwcC5wcmltYXJ5X21vbml0b3IoKSB7DQogICAgICAgICAgICBsZXQgc2NhbGUgPSBtb25pdG9yLnNjYWxlX2ZhY3RvcigpOw0KICAgICAgICAgICAgbGV0IHdvcmsgPSBtb25pdG9yLndvcmtfYXJlYSgpOw0KICAgICAgICAgICAgbGV0IGF2YWlsX3cgPSB3b3JrLnNpemUud2lkdGggYXMgZjY0IC8gc2NhbGUgLSA0MC4wOw0KICAgICAgICAgICAgbGV0IGF2YWlsX2ggPSB3b3JrLnNpemUuaGVpZ2h0IGFzIGY2NCAvIHNjYWxlIC0gNzIuMDsNCiAgICAgICAgICAgIHdpbl93ID0gd2luX3cubWluKGF2YWlsX3cpLm1heCgxMDAwLjApOw0KICAgICAgICAgICAgd2luX2ggPSB3aW5faC5taW4oYXZhaWxfaCkubWF4KDY4MC4wKTsNCiAgICAgICAgfQ0KICAgICAgICBsb2coJmxvZ19wYXRoLCAmZm9ybWF0ISgid2luZG93IHNpemU9e3dpbl93fXh7d2luX2h9IikpOw0KICAgICAgICBsZXQgd2luZG93ID0gV2Vidmlld1dpbmRvd0J1aWxkZXI6Om5ldyhhcHAsICJtYWluIiwgV2Vidmlld1VybDo6RXh0ZXJuYWwodXJsKSkNCiAgICAgICAgICAgIC50aXRsZSgiRGF2WCDCtyDmlofku7bkvKDovpMiKQ0KICAgICAgICAgICAgLmlubmVyX3NpemUod2luX3csIHdpbl9oKQ0KICAgICAgICAgICAgLm1pbl9pbm5lcl9zaXplKDEwMDAuMCwgNjgwLjApDQogICAgICAgICAgICAuY2VudGVyKCkNCiAgICAgICAgICAgIC5idWlsZCgpPzsNCg0KICAgICAgICBsZXQgc3RhdHVzX2l0ZW0gPSBNZW51SXRlbTo6d2l0aF9pZChhcHAsICJzdGF0dXMiLCAi5Lyg6L6T77ya56m66ZeyIiwgZmFsc2UsIE5vbmU6Ojwmc3RyPik/Ow0KICAgICAgICBsZXQgc2hvd19pdGVtID0gTWVudUl0ZW06OndpdGhfaWQoYXBwLCAic2hvdyIsICLmmL7npLogRGF2WCIsIHRydWUsIE5vbmU6Ojwmc3RyPik/Ow0KICAgICAgICBsZXQgcXVpdF9pdGVtID0gTWVudUl0ZW06OndpdGhfaWQoYXBwLCAicXVpdCIsICLpgIDlh7ogRGF2WCIsIHRydWUsIE5vbmU6Ojwmc3RyPik/Ow0KICAgICAgICBsZXQgc2VwID0gUHJlZGVmaW5lZE1lbnVJdGVtOjpzZXBhcmF0b3IoYXBwKT87DQogICAgICAgIGxldCBtZW51ID0gTWVudTo6d2l0aF9pdGVtcyhhcHAsICZbJnNob3dfaXRlbSwgJnN0YXR1c19pdGVtLCAmc2VwLCAmcXVpdF9pdGVtXSk/Ow0KICAgICAgICBsZXQgbXV0IHRyYXlfYnVpbGRlciA9IFRyYXlJY29uQnVpbGRlcjo6d2l0aF9pZCgibWFpbiIpDQogICAgICAgICAgICAubWVudSgmbWVudSkNCiAgICAgICAgICAgIC50b29sdGlwKCJEYXZYIMK3IOWQjuWPsOi/kOihjOS4rSIpDQogICAgICAgICAgICAuc2hvd19tZW51X29uX2xlZnRfY2xpY2soZmFsc2UpDQogICAgICAgICAgICAub25fbWVudV9ldmVudCh8YXBwLCBldmVudHwgbWF0Y2ggZXZlbnQuaWQuYXNfcmVmKCkgew0KICAgICAgICAgICAgICAgICJzaG93IiA9PiBzaG93X3dpbmRvdyhhcHApLA0KICAgICAgICAgICAgICAgICJxdWl0IiA9PiBxdWl0X25vdyhhcHApLA0KICAgICAgICAgICAgICAgIF8gPT4ge30NCiAgICAgICAgICAgIH0pDQogICAgICAgICAgICAub25fdHJheV9pY29uX2V2ZW50KHx0cmF5LCBldmVudHwgew0KICAgICAgICAgICAgICAgIGlmIGxldCBUcmF5SWNvbkV2ZW50OjpDbGljayB7DQogICAgICAgICAgICAgICAgICAgIGJ1dHRvbjogTW91c2VCdXR0b246OkxlZnQsDQogICAgICAgICAgICAgICAgICAgIGJ1dHRvbl9zdGF0ZTogTW91c2VCdXR0b25TdGF0ZTo6VXAsDQogICAgICAgICAgICAgICAgICAgIC4uDQogICAgICAgICAgICAgICAgfSA9IGV2ZW50DQogICAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICAgICBzaG93X3dpbmRvdyh0cmF5LmFwcF9oYW5kbGUoKSk7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSk7DQogICAgICAgIGlmIGxldCBTb21lKGljb24pID0gYXBwLmRlZmF1bHRfd2luZG93X2ljb24oKSB7DQogICAgICAgICAgICB0cmF5X2J1aWxkZXIgPSB0cmF5X2J1aWxkZXIuaWNvbihpY29uLmNsb25lKCkpOw0KICAgICAgICB9DQogICAgICAgIHRyYXlfYnVpbGRlci5idWlsZChhcHApPzsNCiAgICAgICAgYXBwLm1hbmFnZShEZXNrdG9wU3RhdGUgew0KICAgICAgICAgICAgc3RhdHVzX2l0ZW06IE11dGV4OjpuZXcoU29tZShzdGF0dXNfaXRlbSkpLA0KICAgICAgICAgICAgbGFzdF9zdGF0dXM6IE11dGV4OjpuZXcoU3RyaW5nOjpuZXcoKSksDQogICAgICAgICAgICBxdWl0dGluZzogQXRvbWljQm9vbDo6bmV3KGZhbHNlKSwNCiAgICAgICAgICAgIGNsb3NlX2hpbnRfc2hvd246IEF0b21pY0Jvb2w6Om5ldyhmYWxzZSksDQogICAgICAgIH0pOw0KDQogICAgICAgIGxldCBiYWNrZ3JvdW5kID0gc3RkOjplbnY6OmFyZ3MoKS5hbnkofGF8IGEgPT0gIi0tYmFja2dyb3VuZCIpOw0KICAgICAgICBsZXQgYXV0b3N0YXJ0ID0gc3RkOjplbnY6OmFyZ3MoKS5hbnkofGF8IGEgPT0gIi0tYXV0b3N0YXJ0Iik7DQogICAgICAgIGlmIGJhY2tncm91bmQgfHwgKGF1dG9zdGFydCAmJiBjZmcuZGVza3RvcC5zdGFydF9taW5pbWl6ZWQpIHsNCiAgICAgICAgICAgIGxldCBfID0gd2luZG93LmhpZGUoKTsNCiAgICAgICAgICAgIGxvZygmbG9nX3BhdGgsICJzdGFydGVkIGhpZGRlbiBpbiB0cmF5Iik7DQogICAgICAgIH0NCiAgICAgICAgbG9nKCZsb2dfcGF0aCwgIndpbmRvdyArIHRyYXkgY3JlYXRlZCIpOw0KICAgICAgICBPaygoKSkNCiAgICB9KTsNCg0KICAgIGxldCBidWlsZGVyID0gYnVpbGRlci5vbl93aW5kb3dfZXZlbnQofHdpbmRvdywgZXZlbnR8IHsNCiAgICAgICAgaWYgbGV0IHRhdXJpOjpXaW5kb3dFdmVudDo6Q2xvc2VSZXF1ZXN0ZWQgeyBhcGksIC4uIH0gPSBldmVudCB7DQogICAgICAgICAgICBsZXQgaGFuZGxlID0gd2luZG93LmFwcF9oYW5kbGUoKTsNCiAgICAgICAgICAgIGxldCBxdWl0dGluZyA9IGhhbmRsZQ0KICAgICAgICAgICAgICAgIC50cnlfc3RhdGU6OjxEZXNrdG9wU3RhdGU+KCkNCiAgICAgICAgICAgICAgICAubWFwKHxzfCBzLnF1aXR0aW5nLmxvYWQoT3JkZXJpbmc6OlNlcUNzdCkpDQogICAgICAgICAgICAgICAgLnVud3JhcF9vcihmYWxzZSk7DQogICAgICAgICAgICBpZiBxdWl0dGluZyB7DQogICAgICAgICAgICAgICAgaWYgbGV0IFNvbWUoc3RhdGUpID0gaGFuZGxlLnRyeV9zdGF0ZTo6PE5vZGVTZXJ2ZXI+KCkgew0KICAgICAgICAgICAgICAgICAgICBraWxsX3NlcnZlcigmc3RhdGUpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICByZXR1cm47DQogICAgICAgICAgICB9DQogICAgICAgICAgICBhcGkucHJldmVudF9jbG9zZSgpOw0KICAgICAgICAgICAgbGV0IF8gPSB3aW5kb3cuaGlkZSgpOw0KICAgICAgICAgICAgaWYgbGV0IFNvbWUoc3RhdGUpID0gaGFuZGxlLnRyeV9zdGF0ZTo6PERlc2t0b3BTdGF0ZT4oKSB7DQogICAgICAgICAgICAgICAgaWYgIXN0YXRlLmNsb3NlX2hpbnRfc2hvd24uc3dhcCh0cnVlLCBPcmRlcmluZzo6U2VxQ3N0KSB7DQogICAgICAgICAgICAgICAgICAgIGxldCBfID0gaGFuZGxlDQogICAgICAgICAgICAgICAgICAgICAgICAubm90aWZpY2F0aW9uKCkNCiAgICAgICAgICAgICAgICAgICAgICAgIC5idWlsZGVyKCkNCiAgICAgICAgICAgICAgICAgICAgICAgIC50aXRsZSgiRGF2WCDku43lnKjlkI7lj7Dov5DooYwiKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmJvZHkoIuS8oOi+k+S4jui/nOeoi+iuv+mXrue7p+e7re+8m+WPjOWHu+aJmOebmOWbvuagh+WPr+mHjeaWsOaJk+W8gO+8jOmAgOWHuuivt+eUqOaJmOebmOiPnOWNleOAgiIpDQogICAgICAgICAgICAgICAgICAgICAgICAuc2hvdygpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0pOw0KDQogICAgbWF0Y2ggYnVpbGRlci5idWlsZCh0YXVyaTo6Z2VuZXJhdGVfY29udGV4dCEoKSkgew0KICAgICAgICBPayhhcHApID0+IGFwcC5ydW4ofGhhbmRsZSwgZXZlbnR8IHsNCiAgICAgICAgICAgIGlmIGxldCB0YXVyaTo6UnVuRXZlbnQ6OkV4aXQgPSBldmVudCB7DQogICAgICAgICAgICAgICAgaWYgbGV0IFNvbWUoc3RhdGUpID0gaGFuZGxlLnRyeV9zdGF0ZTo6PE5vZGVTZXJ2ZXI+KCkgew0KICAgICAgICAgICAgICAgICAgICBraWxsX3NlcnZlcigmc3RhdGUpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfSksDQogICAgICAgIEVycihlKSA9PiB7DQogICAgICAgICAgICBsZXQgcGF0aCA9IHN0ZDo6ZW52Ojp0ZW1wX2RpcigpLmpvaW4oImRhdngtZGVza3RvcC1lcnJvci5sb2ciKTsNCiAgICAgICAgICAgIGxldCBfID0gZnM6OndyaXRlKCZwYXRoLCBmb3JtYXQhKCJ7ZTo/fSIpKTsNCiAgICAgICAgICAgIHN0ZDo6cHJvY2Vzczo6ZXhpdCgxKTsNCiAgICAgICAgfQ0KICAgIH0NCn0NCg==
+#![windows_subsystem = "windows"]
+
+use base64::Engine as _;
+use serde::Deserialize;
+use sha2::{Digest, Sha256};
+use std::fs::{self, File, OpenOptions};
+use std::io::Write;
+use std::net::{TcpListener, TcpStream};
+use std::os::windows::process::CommandExt;
+use std::path::{Path, PathBuf};
+use std::process::{Child, Command, Stdio};
+use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::{Arc, Mutex};
+use std::thread;
+use std::time::Duration;
+use tauri::menu::{Menu, MenuItem, PredefinedMenuItem};
+use tauri::tray::{MouseButton, MouseButtonState, TrayIconBuilder, TrayIconEvent};
+use tauri::{AppHandle, Manager, WebviewUrl, WebviewWindowBuilder};
+use tauri_plugin_notification::NotificationExt;
+
+const CREATE_NO_WINDOW: u32 = 0x0800_0000;
+
+#[derive(Deserialize, Default)]
+struct ConfigFile {
+    #[serde(default)]
+    server: ServerCfg,
+    #[serde(default)]
+    desktop: DesktopCfg,
+}
+
+#[derive(Deserialize)]
+#[serde(default)]
+struct ServerCfg {
+    host: String,
+    port: u16,
+}
+
+impl Default for ServerCfg {
+    fn default() -> Self {
+        Self { host: "127.0.0.1".into(), port: 0 }
+    }
+}
+
+#[derive(Deserialize, Default)]
+#[serde(default, rename_all = "camelCase")]
+struct DesktopCfg {
+    start_minimized: bool,
+    autostart: bool,
+}
+
+struct NodeServer {
+    child: Arc<Mutex<Option<Child>>>,
+    exiting: Arc<AtomicBool>,
+}
+
+struct DesktopState {
+    status_item: Mutex<Option<MenuItem<tauri::Wry>>>,
+    last_status: Mutex<String>,
+    quitting: AtomicBool,
+    close_hint_shown: AtomicBool,
+}
+
+fn pick_bind(host: &str, want: u16) -> (String, u16) {
+    if let Some(p) = probe_port(host, want) {
+        return (host.to_string(), p);
+    }
+    if want != 0 {
+        if let Some(p) = probe_port(host, 0) {
+            return (host.to_string(), p);
+        }
+    }
+    ("127.0.0.1".to_string(), probe_port("127.0.0.1", 0).unwrap_or(0))
+}
+
+fn url_host(bind_host: &str) -> &str {
+    match bind_host {
+        "0.0.0.0" | "::" | "localhost" => "127.0.0.1",
+        other => other,
+    }
+}
+
+fn log(path: &Path, msg: &str) {
+    if let Ok(mut f) = OpenOptions::new().create(true).append(true).open(path) {
+        let _ = writeln!(f, "{msg}");
+    }
+}
+
+fn probe_port(host: &str, want: u16) -> Option<u16> {
+    let l = TcpListener::bind((host, want)).ok()?;
+    let p = l.local_addr().ok()?.port();
+    drop(l);
+    Some(p)
+}
+
+fn system_proxy() -> Option<String> {
+    use winreg::enums::{HKEY_CURRENT_USER, KEY_READ};
+    use winreg::RegKey;
+    let key = RegKey::predef(HKEY_CURRENT_USER)
+        .open_subkey_with_flags(r"Software\Microsoft\Windows\CurrentVersion\Internet Settings", KEY_READ)
+        .ok()?;
+    let enabled: u32 = key.get_value("ProxyEnable").unwrap_or(0);
+    if enabled == 0 {
+        return None;
+    }
+    let server: String = key.get_value("ProxyServer").ok()?;
+    let host = server.split(';').find_map(|part| {
+        let value = part.split('=').last().unwrap_or(part).trim();
+        if value.is_empty() { None } else { Some(value.to_string()) }
+    })?;
+    Some(if host.contains("://") { host } else { format!("http://{host}") })
+}
+
+fn kill_server(state: &NodeServer) {
+    state.exiting.store(true, Ordering::SeqCst);
+    if let Ok(mut guard) = state.child.lock() {
+        if let Some(mut child) = guard.take() {
+            let _ = child.kill();
+            let _ = child.wait();
+        }
+    }
+}
+
+fn show_window(app: &AppHandle) {
+    if let Some(window) = app.get_webview_window("main") {
+        let _ = window.unminimize();
+        let _ = window.show();
+        let _ = window.set_focus();
+    }
+}
+
+fn quit_now(app: &AppHandle) {
+    if let Some(state) = app.try_state::<DesktopState>() {
+        state.quitting.store(true, Ordering::SeqCst);
+    }
+    if let Some(state) = app.try_state::<NodeServer>() {
+        kill_server(&state);
+    }
+    app.exit(0);
+}
+
+#[tauri::command]
+fn tray_set_status(app: AppHandle, text: String) {
+    let state = app.state::<DesktopState>();
+    if let Ok(mut last) = state.last_status.lock() {
+        *last = text.clone();
+    }
+    if let Ok(item) = state.status_item.lock() {
+        if let Some(item) = item.as_ref() {
+            let label = if text.trim().is_empty() { "传输：空闲".to_string() } else { format!("传输：{text}") };
+            let _ = item.set_text(label);
+        }
+    }
+    if let Some(tray) = app.tray_by_id("main") {
+        let tip = if text.trim().is_empty() { "DavX · 后台运行中".to_string() } else { format!("DavX · {text}") };
+        let _ = tray.set_tooltip(Some(tip));
+    }
+}
+
+#[tauri::command]
+fn desktop_state(app: AppHandle) -> serde_json::Value {
+    let state = app.state::<DesktopState>();
+    let text = state.last_status.lock().map(|s| s.clone()).unwrap_or_default();
+    let visible = app
+        .get_webview_window("main")
+        .and_then(|w| w.is_visible().ok())
+        .unwrap_or(false);
+    serde_json::json!({
+        "version": env!("CARGO_PKG_VERSION"),
+        "tray": app.tray_by_id("main").is_some(),
+        "background": !state.quitting.load(Ordering::SeqCst),
+        "visible": visible,
+        "status": text,
+    })
+}
+
+#[tauri::command]
+fn desktop_notify(app: AppHandle, title: String, body: String) {
+    let _ = app.notification().builder().title(title).body(body).show();
+}
+
+#[tauri::command]
+fn show_main(app: AppHandle) {
+    show_window(&app);
+}
+
+#[tauri::command]
+fn quit_app(app: AppHandle) {
+    quit_now(&app);
+}
+
+fn relaunch_and_exit(log_path: &Path) {
+    let exe = match std::env::current_exe() {
+        Ok(p) => p,
+        Err(e) => {
+            log(log_path, &format!("current_exe failed: {e}"));
+            std::process::exit(1);
+        }
+    };
+    let mut cmd = Command::new(&exe);
+    cmd.arg("--await-restart")
+        .stdin(Stdio::null())
+        .stdout(Stdio::null())
+        .stderr(Stdio::null());
+    #[cfg(windows)]
+    cmd.creation_flags(CREATE_NO_WINDOW);
+    match cmd.spawn() {
+        Ok(child) => log(log_path, &format!("relaunched pid={}", child.id())),
+        Err(e) => log(log_path, &format!("relaunch failed: {e}")),
+    }
+    std::process::exit(0);
+}
+
+fn watch_server(state: &NodeServer, log_path: PathBuf) {
+    let child = state.child.clone();
+    let exiting = state.exiting.clone();
+    thread::spawn(move || loop {
+        thread::sleep(Duration::from_millis(300));
+        if exiting.load(Ordering::SeqCst) {
+            break;
+        }
+        let mut guard = match child.lock() {
+            Ok(g) => g,
+            Err(_) => break,
+        };
+        let Some(proc) = guard.as_mut() else { break; };
+        match proc.try_wait() {
+            Ok(Some(status)) => {
+                *guard = None;
+                let code = status.code();
+                log(&log_path, &format!("server exited: {:?}", status));
+                if code == Some(42) {
+                    log(&log_path, "restart requested by settings");
+                    relaunch_and_exit(&log_path);
+                }
+                break;
+            }
+            Ok(None) => {}
+            Err(e) => {
+                log(&log_path, &format!("wait failed: {e}"));
+                break;
+            }
+        }
+    });
+}
+
+fn app_data_dir() -> Option<PathBuf> {
+    if let Ok(v) = std::env::var("DAVX_APP_DATA") {
+        if !v.trim().is_empty() {
+            return Some(PathBuf::from(v));
+        }
+    }
+    std::env::var("LOCALAPPDATA")
+        .ok()
+        .map(|v| PathBuf::from(v).join("com.davx.desktop"))
+}
+
+fn ps_quote(s: &str) -> String {
+    s.replace('\'', "''")
+}
+
+fn apply_pending_update() -> bool {
+    let Some(dir) = app_data_dir() else { return false; };
+    let pending_json = dir.join("pending-update.json");
+    let pending_zip = dir.join("pending-update.zip");
+    let log_path = dir.join("update.log");
+    let _ = fs::create_dir_all(&dir);
+    let write_log = |msg: &str| log(&log_path, msg);
+
+    let text = match fs::read_to_string(&pending_json) {
+        Ok(v) => v,
+        Err(_) => return false,
+    };
+    let info: serde_json::Value = match serde_json::from_str(&text) {
+        Ok(v) => v,
+        Err(_) => {
+            write_log("pending update json invalid");
+            return false;
+        }
+    };
+    let expected = info.get("sha256").and_then(|v| v.as_str()).unwrap_or("").to_ascii_lowercase();
+    let version = info.get("version").and_then(|v| v.as_str()).unwrap_or("");
+    if !pending_zip.exists() || expected.is_empty() {
+        write_log("pending update missing zip/hash");
+        return false;
+    }
+    let mut hasher = Sha256::new();
+    match File::open(&pending_zip) {
+        Ok(mut f) => {
+            let mut buf = [0u8; 64 * 1024];
+            loop {
+                match std::io::Read::read(&mut f, &mut buf) {
+                    Ok(0) => break,
+                    Ok(n) => hasher.update(&buf[..n]),
+                    Err(e) => {
+                        write_log(&format!("read pending zip failed: {e}"));
+                        return false;
+                    }
+                }
+            }
+        }
+        Err(e) => {
+            write_log(&format!("open pending zip failed: {e}"));
+            return false;
+        }
+    }
+    let got = format!("{:x}", hasher.finalize());
+    if got != expected {
+        write_log(&format!("pending update sha mismatch {got} != {expected}"));
+        return false;
+    }
+    let Ok(exe) = std::env::current_exe() else { return false; };
+    let Some(app_dir) = exe.parent().map(|p| plain_path(p.to_path_buf())) else { return false; };
+    let Some(exe_name) = exe.file_name().and_then(|v| v.to_str()) else { return false; };
+    let probe = app_dir.join(".davx-update-probe");
+    if fs::write(&probe, b"x").is_err() {
+        write_log("app dir is not writable; skipping update");
+        return false;
+    }
+    let _ = fs::remove_file(&probe);
+
+    let keep_args: Vec<String> = std::env::args()
+        .skip(1)
+        .filter(|a| a == "--autostart" || a == "--background")
+        .collect();
+    let start = if keep_args.is_empty() {
+        format!("Start-Process -FilePath (Join-Path '{app}' '{exe}')", app = ps_quote(&app_dir.to_string_lossy()), exe = ps_quote(exe_name))
+    } else {
+        let args = keep_args.iter().map(|a| format!("'{}'", ps_quote(a))).collect::<Vec<_>>().join(",");
+        format!(
+            "Start-Process -FilePath (Join-Path '{app}' '{exe}') -ArgumentList @({args})",
+            app = ps_quote(&app_dir.to_string_lossy()),
+            exe = ps_quote(exe_name),
+            args = args,
+        )
+    };
+    let script = format!(
+        "$ErrorActionPreference='Stop'; $p={pid}; while (Get-Process -Id $p -ErrorAction SilentlyContinue) {{ Start-Sleep -Milliseconds 250 }}; $stage=Join-Path $env:TEMP ('davx-update-'+[guid]::NewGuid().ToString('N')); Expand-Archive -LiteralPath '{zip}' -DestinationPath $stage -Force; Copy-Item -Path (Join-Path $stage '*') -Destination '{app}' -Recurse -Force; Remove-Item -LiteralPath '{zip}' -Force -ErrorAction SilentlyContinue; Remove-Item -LiteralPath '{json}' -Force -ErrorAction SilentlyContinue; {start}",
+        pid = std::process::id(),
+        zip = ps_quote(&pending_zip.to_string_lossy()),
+        json = ps_quote(&pending_json.to_string_lossy()),
+        app = ps_quote(&app_dir.to_string_lossy()),
+        start = start,
+    );
+    let utf16: Vec<u8> = script.encode_utf16().flat_map(|u| u.to_le_bytes()).collect();
+    let encoded = base64::engine::general_purpose::STANDARD.encode(utf16);
+    let spawned = Command::new("powershell")
+        .args(["-NoProfile", "-NonInteractive", "-WindowStyle", "Hidden", "-ExecutionPolicy", "Bypass", "-EncodedCommand", &encoded])
+        .stdin(Stdio::null())
+        .stdout(Stdio::null())
+        .stderr(Stdio::null())
+        .creation_flags(CREATE_NO_WINDOW)
+        .spawn()
+        .is_ok();
+    if spawned {
+        write_log(&format!("applying pending update v{version}"));
+    } else {
+        write_log("failed to spawn update helper");
+    }
+    spawned
+}
+
+fn plain_path(p: PathBuf) -> PathBuf {
+    let text = p.to_string_lossy().to_string();
+    if let Some(rest) = text.strip_prefix("\\\\?\\UNC\\") {
+        return PathBuf::from(format!("\\\\{rest}"));
+    }
+    if let Some(rest) = text.strip_prefix("\\\\?\\") {
+        return PathBuf::from(rest);
+    }
+    p
+}
+
+fn main() {
+    if apply_pending_update() {
+        std::process::exit(0);
+    }
+
+    // Give the previous instance time to release the WebView2 profile and port
+    // when this process was spawned by the settings restart path.
+    if std::env::args().any(|a| a == "--await-restart") {
+        thread::sleep(Duration::from_millis(1500));
+    }
+
+    let builder = tauri::Builder::default()
+        .plugin(tauri_plugin_notification::init())
+        .invoke_handler(tauri::generate_handler![
+            tray_set_status,
+            desktop_state,
+            desktop_notify,
+            show_main,
+            quit_app
+        ])
+        .setup(|app| {
+        let data_dir = match std::env::var("DAVX_APP_DATA") {
+            Ok(v) if !v.trim().is_empty() => PathBuf::from(v),
+            _ => app.path().app_local_data_dir()?,
+        };
+        fs::create_dir_all(&data_dir)?;
+        let log_path = data_dir.join("desktop.log");
+        let _ = fs::write(&log_path, "");
+        log(&log_path, "davx desktop starting");
+
+        let resource_dir = plain_path(app.path().resource_dir().unwrap_or_default());
+        let exe_dir = std::env::current_exe()
+            .ok()
+            .and_then(|p| p.parent().map(Path::to_path_buf))
+            .map(plain_path)
+            .unwrap_or_default();
+        let manifest_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+        let repo_root = manifest_dir
+            .parent()
+            .and_then(|p| p.parent())
+            .map(Path::to_path_buf)
+            .unwrap_or_else(|| manifest_dir.clone());
+
+        let bundled_server = resource_dir.join("server").join("index.js");
+        let exe_server = exe_dir.join("server").join("index.js");
+        let server_js = if bundled_server.exists() {
+            bundled_server
+        } else if exe_server.exists() {
+            exe_server
+        } else {
+            repo_root.join("server").join("index.js")
+        };
+        let server_root = server_js
+            .parent()
+            .and_then(|p| p.parent())
+            .map(Path::to_path_buf)
+            .unwrap_or_else(|| repo_root.clone());
+
+        let node_bin = if let Ok(v) = std::env::var("DAVX_NODE_BIN") {
+            PathBuf::from(v)
+        } else {
+            let bundled = resource_dir.join("node.exe");
+            let sidecar = exe_dir.join("node.exe");
+            if bundled.exists() { bundled } else if sidecar.exists() { sidecar } else { PathBuf::from("node") }
+        };
+
+        let config_path = data_dir.join("config.json");
+        let cfg: ConfigFile = fs::read_to_string(&config_path)
+            .ok()
+            .and_then(|s| serde_json::from_str(&s).ok())
+            .unwrap_or_default();
+        let (bind_host, port) = pick_bind(&cfg.server.host, cfg.server.port);
+        let token = uuid::Uuid::new_v4().to_string();
+
+        log(&log_path, &format!("server_js={}", server_js.display()));
+        log(&log_path, &format!("server_root={}", server_root.display()));
+        log(&log_path, &format!("node={}", node_bin.display()));
+        log(&log_path, &format!("config={}", config_path.display()));
+        log(&log_path, &format!("bind={bind_host}:{port}"));
+
+        let out = File::create(data_dir.join("server.out.log"))?;
+        let err = File::create(data_dir.join("server.err.log"))?;
+        let proxy = system_proxy();
+        if let Some(p) = &proxy {
+            log(&log_path, &format!("system proxy for updates: {p}"));
+        }
+        let mut node_cmd = Command::new(&node_bin);
+        node_cmd
+            .arg(&server_js)
+            .current_dir(&server_root)
+            .env("PORT", port.to_string())
+            .env("DAVX_HOST", &bind_host)
+            .env("DAVX_CONFIG", &config_path)
+            .env("DAVX_UI_TOKEN", &token)
+            .env("DAVX_DESKTOP", "1")
+            .env("DAVX_SUPERVISED", "1")
+            .env("DAVX_DESKTOP_EXE", plain_path(std::env::current_exe().unwrap_or_default()))
+            .stdin(Stdio::null())
+            .stdout(Stdio::from(out))
+            .stderr(Stdio::from(err))
+            .creation_flags(CREATE_NO_WINDOW);
+        if let Some(p) = &proxy {
+            node_cmd.env("DAVX_UPDATE_PROXY", p);
+        }
+        let child = node_cmd.spawn().map_err(|e| {
+            log(&log_path, &format!("spawn failed: {e}"));
+            e
+        })?;
+
+        let state = NodeServer {
+            child: Arc::new(Mutex::new(Some(child))),
+            exiting: Arc::new(AtomicBool::new(false)),
+        };
+        watch_server(&state, log_path.clone());
+        app.manage(state);
+
+        let loop_host = url_host(&bind_host).to_string();
+        let mut ready = false;
+        for _ in 0..150 {
+            if TcpStream::connect((loop_host.as_str(), port)).is_ok() {
+                ready = true;
+                break;
+            }
+            thread::sleep(Duration::from_millis(100));
+        }
+        log(&log_path, &format!("ready={ready}"));
+        if !ready {
+            return Err(Box::new(std::io::Error::new(
+                std::io::ErrorKind::TimedOut,
+                "davx server did not start (see desktop.log)",
+            )));
+        }
+
+        let url = tauri::Url::parse(&format!(
+            "http://{loop_host}:{port}/?_davx_token={token}"
+        ))?;
+        log(&log_path, &format!("opening http://{loop_host}:{port}/"));
+        let mut win_w = 1120.0_f64;
+        let mut win_h = 720.0_f64;
+        if let Ok(Some(monitor)) = app.primary_monitor() {
+            let scale = monitor.scale_factor();
+            let work = monitor.work_area();
+            let avail_w = work.size.width as f64 / scale - 40.0;
+            let avail_h = work.size.height as f64 / scale - 72.0;
+            win_w = win_w.min(avail_w).max(1000.0);
+            win_h = win_h.min(avail_h).max(680.0);
+        }
+        log(&log_path, &format!("window size={win_w}x{win_h}"));
+        let window = WebviewWindowBuilder::new(app, "main", WebviewUrl::External(url))
+            .title("DavX · 文件传输")
+            .inner_size(win_w, win_h)
+            .min_inner_size(1000.0, 680.0)
+            .center()
+            .build()?;
+
+        let status_item = MenuItem::with_id(app, "status", "传输：空闲", false, None::<&str>)?;
+        let show_item = MenuItem::with_id(app, "show", "显示 DavX", true, None::<&str>)?;
+        let quit_item = MenuItem::with_id(app, "quit", "退出 DavX", true, None::<&str>)?;
+        let sep = PredefinedMenuItem::separator(app)?;
+        let menu = Menu::with_items(app, &[&show_item, &status_item, &sep, &quit_item])?;
+        let mut tray_builder = TrayIconBuilder::with_id("main")
+            .menu(&menu)
+            .tooltip("DavX · 后台运行中")
+            .show_menu_on_left_click(false)
+            .on_menu_event(|app, event| match event.id.as_ref() {
+                "show" => show_window(app),
+                "quit" => quit_now(app),
+                _ => {}
+            })
+            .on_tray_icon_event(|tray, event| {
+                if let TrayIconEvent::Click {
+                    button: MouseButton::Left,
+                    button_state: MouseButtonState::Up,
+                    ..
+                } = event
+                {
+                    show_window(tray.app_handle());
+                }
+            });
+        if let Some(icon) = app.default_window_icon() {
+            tray_builder = tray_builder.icon(icon.clone());
+        }
+        tray_builder.build(app)?;
+        app.manage(DesktopState {
+            status_item: Mutex::new(Some(status_item)),
+            last_status: Mutex::new(String::new()),
+            quitting: AtomicBool::new(false),
+            close_hint_shown: AtomicBool::new(false),
+        });
+
+        let background = std::env::args().any(|a| a == "--background");
+        let autostart = std::env::args().any(|a| a == "--autostart");
+        if background || (autostart && cfg.desktop.start_minimized) {
+            let _ = window.hide();
+            log(&log_path, "started hidden in tray");
+        }
+        log(&log_path, "window + tray created");
+        Ok(())
+    });
+
+    let builder = builder.on_window_event(|window, event| {
+        if let tauri::WindowEvent::CloseRequested { api, .. } = event {
+            let handle = window.app_handle();
+            let quitting = handle
+                .try_state::<DesktopState>()
+                .map(|s| s.quitting.load(Ordering::SeqCst))
+                .unwrap_or(false);
+            if quitting {
+                if let Some(state) = handle.try_state::<NodeServer>() {
+                    kill_server(&state);
+                }
+                return;
+            }
+            api.prevent_close();
+            let _ = window.hide();
+            if let Some(state) = handle.try_state::<DesktopState>() {
+                if !state.close_hint_shown.swap(true, Ordering::SeqCst) {
+                    let _ = handle
+                        .notification()
+                        .builder()
+                        .title("DavX 仍在后台运行")
+                        .body("传输与远程访问继续；双击托盘图标可重新打开，退出请用托盘菜单。")
+                        .show();
+                }
+            }
+        }
+    });
+
+    match builder.build(tauri::generate_context!()) {
+        Ok(app) => app.run(|handle, event| {
+            if let tauri::RunEvent::Exit = event {
+                if let Some(state) = handle.try_state::<NodeServer>() {
+                    kill_server(&state);
+                }
+            }
+        }),
+        Err(e) => {
+            let path = std::env::temp_dir().join("davx-desktop-error.log");
+            let _ = fs::write(&path, format!("{e:?}"));
+            std::process::exit(1);
+        }
+    }
+}

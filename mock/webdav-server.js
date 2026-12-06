@@ -1,1 +1,137 @@
-Ly8gVGlueSBXZWJEQVYgc2VydmVyIHVzZWQgb25seSB0byBkZXZlbG9wL3Rlc3QgdGhlIGFwcCBsb2NhbGx5LgovLyBOb3QgaGFyZGVuZWQg4oCUIGRvIG5vdCBleHBvc2UgaXQuCmltcG9ydCBodHRwIGZyb20gJ25vZGU6aHR0cCc7CmltcG9ydCBmcyBmcm9tICdub2RlOmZzJzsKaW1wb3J0IGZzcCBmcm9tICdub2RlOmZzL3Byb21pc2VzJzsKaW1wb3J0IHBhdGggZnJvbSAnbm9kZTpwYXRoJzsKCmNvbnN0IFJPT1QgPSBwcm9jZXNzLmVudi5NT0NLX1JPT1QgfHwgcGF0aC5yZXNvbHZlKCcubW9jay1yb290Jyk7CmNvbnN0IFBPUlQgPSBOdW1iZXIocHJvY2Vzcy5lbnYuTU9DS19QT1JUIHx8IDk5OTkpOwpjb25zdCBVU0VSID0gcHJvY2Vzcy5lbnYuTU9DS19VU0VSIHx8ICdkZW1vJzsKY29uc3QgUEFTUyA9IHByb2Nlc3MuZW52Lk1PQ0tfUEFTUyB8fCAnZGVtbyc7Cgphd2FpdCBmc3AubWtkaXIocGF0aC5qb2luKFJPT1QsICdkb2NzJyksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwphd2FpdCBmc3AubWtkaXIocGF0aC5qb2luKFJPT1QsICdkb2NzJywgJzIwMjYnKSwgeyByZWN1cnNpdmU6IHRydWUgfSk7CmZvciAoY29uc3QgW3AsIGJvZHldIG9mIFsKICBbJ2RvY3MvcmVhZG1lLnR4dCcsICdoZWxsbyB3ZWJkYXZcbiddLAogIFsnZG9jcy8yMDI2L3ExLXJlcG9ydC5tZCcsICcjIFExXG5cbnJldmVudWUgdXAuXG4nXSwKICBbJ25vdGVzLnR4dCcsICdzY3JhdGNoIG5vdGVzXG4nXSwKXSkgewogIGNvbnN0IGFicyA9IHBhdGguam9pbihST09ULCBwKTsKICBhd2FpdCBmc3AubWtkaXIocGF0aC5kaXJuYW1lKGFicyksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogIGlmICghZnMuZXhpc3RzU3luYyhhYnMpKSBhd2FpdCBmc3Aud3JpdGVGaWxlKGFicywgYm9keSk7Cn0KCmZ1bmN0aW9uIHNhZmUocCkgewogIGNvbnN0IHJlbCA9IGRlY29kZVVSSUNvbXBvbmVudChwKS5yZXBsYWNlKC9cLyskLywgJycpOwogIGNvbnN0IGFicyA9IHBhdGgucmVzb2x2ZShST09ULCAnLicgKyByZWwpOwogIGlmICghYWJzLnN0YXJ0c1dpdGgoUk9PVCkpIHJldHVybiBudWxsOwogIHJldHVybiBhYnM7Cn0KCmZ1bmN0aW9uIGVzYyhzKSB7CiAgcmV0dXJuIFN0cmluZyhzKS5yZXBsYWNlKC8mL2csICcmYW1wOycpLnJlcGxhY2UoLzwvZywgJyZsdDsnKS5yZXBsYWNlKC8+L2csICcmZ3Q7Jyk7Cn0KCmZ1bmN0aW9uIGVudHJ5WG1sKGhyZWYsIHN0LCBuYW1lKSB7CiAgY29uc3QgaXNEaXIgPSBzdC5pc0RpcmVjdG9yeSgpOwogIHJldHVybiBgICA8ZDpyZXNwb25zZT4KICAgIDxkOmhyZWY+JHtlc2MoaHJlZil9PC9kOmhyZWY+CiAgICA8ZDpwcm9wc3RhdD48ZDpwcm9wPgogICAgICA8ZDpkaXNwbGF5bmFtZT4ke2VzYyhuYW1lKX08L2Q6ZGlzcGxheW5hbWU+CiAgICAgICR7aXNEaXIgPyAnPGQ6cmVzb3VyY2V0eXBlPjxkOmNvbGxlY3Rpb24vPjwvZDpyZXNvdXJjZXR5cGU+JyA6IGA8ZDpyZXNvdXJjZXR5cGUvPjxkOmdldGNvbnRlbnRsZW5ndGg+JHtzdC5zaXplfTwvZDpnZXRjb250ZW50bGVuZ3RoPjxkOmdldGNvbnRlbnR0eXBlPiR7Z3Vlc3NUeXBlKG5hbWUpfTwvZDpnZXRjb250ZW50dHlwZT5gfQogICAgICA8ZDpnZXRsYXN0bW9kaWZpZWQ+JHtzdC5tdGltZS50b1VUQ1N0cmluZygpfTwvZDpnZXRsYXN0bW9kaWZpZWQ+CiAgICA8L2Q6cHJvcD48ZDpzdGF0dXM+SFRUUC8xLjEgMjAwIE9LPC9kOnN0YXR1cz48L2Q6cHJvcHN0YXQ+CiAgPC9kOnJlc3BvbnNlPmA7Cn0KCmZ1bmN0aW9uIGd1ZXNzVHlwZShuKSB7CiAgY29uc3QgZSA9IHBhdGguZXh0bmFtZShuKS50b0xvd2VyQ2FzZSgpOwogIHJldHVybiB7ICcudHh0JzogJ3RleHQvcGxhaW4nLCAnLm1kJzogJ3RleHQvbWFya2Rvd24nLCAnLnBuZyc6ICdpbWFnZS9wbmcnLCAnLmpwZyc6ICdpbWFnZS9qcGVnJywgJy5wZGYnOiAnYXBwbGljYXRpb24vcGRmJyB9W2VdIHx8ICdhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0nOwp9Cgpjb25zdCBhdXRoT2sgPSAocmVxKSA9PiB7CiAgY29uc3QgaCA9IHJlcS5oZWFkZXJzLmF1dGhvcml6YXRpb24gfHwgJyc7CiAgaWYgKCFoLnN0YXJ0c1dpdGgoJ0Jhc2ljICcpKSByZXR1cm4gZmFsc2U7CiAgY29uc3QgW3UsIHBdID0gQnVmZmVyLmZyb20oaC5zbGljZSg2KSwgJ2Jhc2U2NCcpLnRvU3RyaW5nKCkuc3BsaXQoJzonKTsKICByZXR1cm4gdSA9PT0gVVNFUiAmJiBwID09PSBQQVNTOwp9OwoKY29uc3Qgc2VydmVyID0gaHR0cC5jcmVhdGVTZXJ2ZXIoYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgaWYgKCFhdXRoT2socmVxKSkgewogICAgcmVzLndyaXRlSGVhZCg0MDEsIHsgJ1dXVy1BdXRoZW50aWNhdGUnOiAnQmFzaWMgcmVhbG09Im1vY2siJyB9KTsKICAgIHJldHVybiByZXMuZW5kKCk7CiAgfQogIGNvbnN0IGFicyA9IHNhZmUobmV3IFVSTChyZXEudXJsLCAnaHR0cDovL3gnKS5wYXRobmFtZSk7CiAgaWYgKCFhYnMpIHsgcmVzLndyaXRlSGVhZCg0MDMpOyByZXR1cm4gcmVzLmVuZCgpOyB9CiAgY29uc3QgaHJlZiA9IG5ldyBVUkwocmVxLnVybCwgJ2h0dHA6Ly94JykucGF0aG5hbWU7CgogIHRyeSB7CiAgICBpZiAocmVxLm1ldGhvZCA9PT0gJ09QVElPTlMnKSB7CiAgICAgIHJlcy53cml0ZUhlYWQoMjAwLCB7CiAgICAgICAgREFWOiAnMSwyJywKICAgICAgICBBbGxvdzogJ09QVElPTlMsR0VULEhFQUQsUFVULERFTEVURSxQUk9QRklORCxNS0NPTCxNT1ZFLENPUFknLAogICAgICAgICdNUy1BdXRob3ItVmlhJzogJ0RBVicsCiAgICAgIH0pOwogICAgICByZXR1cm4gcmVzLmVuZCgpOwogICAgfQogICAgaWYgKHJlcS5tZXRob2QgPT09ICdQUk9QRklORCcpIHsKICAgICAgY29uc3Qgc3QgPSBhd2FpdCBmc3Auc3RhdChhYnMpOwogICAgICBjb25zdCBkZXB0aCA9IHJlcS5oZWFkZXJzLmRlcHRoID8/ICcxJzsKICAgICAgbGV0IG91dCA9IGA8P3htbCB2ZXJzaW9uPSIxLjAiIGVuY29kaW5nPSJ1dGYtOCI/PlxuPGQ6bXVsdGlzdGF0dXMgeG1sbnM6ZD0iREFWOiI+XG5gOwogICAgICBvdXQgKz0gZW50cnlYbWwoaHJlZi5lbmRzV2l0aCgnLycpID8gaHJlZiA6IGhyZWYgKyAoc3QuaXNEaXJlY3RvcnkoKSA/ICcvJyA6ICcnKSwgc3QsIHBhdGguYmFzZW5hbWUoYWJzKSB8fCAnLycpICsgJ1xuJzsKICAgICAgaWYgKHN0LmlzRGlyZWN0b3J5KCkgJiYgZGVwdGggIT09ICcwJykgewogICAgICAgIGZvciAoY29uc3QgbmFtZSBvZiBhd2FpdCBmc3AucmVhZGRpcihhYnMpKSB7CiAgICAgICAgICBjb25zdCBjc3QgPSBhd2FpdCBmc3Auc3RhdChwYXRoLmpvaW4oYWJzLCBuYW1lKSk7CiAgICAgICAgICBjb25zdCBjaGlsZEhyZWYgPSAoaHJlZi5lbmRzV2l0aCgnLycpID8gaHJlZiA6IGhyZWYgKyAnLycpICsgZW5jb2RlVVJJQ29tcG9uZW50KG5hbWUpOwogICAgICAgICAgb3V0ICs9IGVudHJ5WG1sKGNoaWxkSHJlZiwgY3N0LCBuYW1lKSArICdcbic7CiAgICAgICAgfQogICAgICB9CiAgICAgIG91dCArPSAnPC9kOm11bHRpc3RhdHVzPic7CiAgICAgIHJlcy53cml0ZUhlYWQoMjA3LCB7ICdDb250ZW50LVR5cGUnOiAnYXBwbGljYXRpb24veG1sOyBjaGFyc2V0PXV0Zi04JyB9KTsKICAgICAgcmV0dXJuIHJlcy5lbmQob3V0KTsKICAgIH0KICAgIGlmIChyZXEubWV0aG9kID09PSAnTUtDT0wnKSB7CiAgICAgIHRyeSB7IGF3YWl0IGZzcC5ta2RpcihhYnMpOyByZXMud3JpdGVIZWFkKDIwMSk7IH0gY2F0Y2ggKGUpIHsKICAgICAgICByZXMud3JpdGVIZWFkKGUuY29kZSA9PT0gJ0VFWElTVCcgPyA0MDUgOiA0MDkpOwogICAgICB9CiAgICAgIHJldHVybiByZXMuZW5kKCk7CiAgICB9CiAgICBpZiAocmVxLm1ldGhvZCA9PT0gJ0dFVCcgfHwgcmVxLm1ldGhvZCA9PT0gJ0hFQUQnKSB7CiAgICAgIGNvbnN0IHN0ID0gYXdhaXQgZnNwLnN0YXQoYWJzKTsKICAgICAgaWYgKHN0LmlzRGlyZWN0b3J5KCkpIHsgcmVzLndyaXRlSGVhZCg0MDUpOyByZXR1cm4gcmVzLmVuZCgpOyB9CiAgICAgIHJlcy53cml0ZUhlYWQoMjAwLCB7ICdDb250ZW50LVR5cGUnOiBndWVzc1R5cGUoYWJzKSwgJ0NvbnRlbnQtTGVuZ3RoJzogc3Quc2l6ZSB9KTsKICAgICAgaWYgKHJlcS5tZXRob2QgPT09ICdIRUFEJykgcmV0dXJuIHJlcy5lbmQoKTsKICAgICAgcmV0dXJuIGZzLmNyZWF0ZVJlYWRTdHJlYW0oYWJzKS5waXBlKHJlcyk7CiAgICB9CiAgICBpZiAocmVxLm1ldGhvZCA9PT0gJ1BVVCcpIHsKICAgICAgYXdhaXQgZnNwLm1rZGlyKHBhdGguZGlybmFtZShhYnMpLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KTsKICAgICAgY29uc3QgZXhpc3RlZCA9IGZzLmV4aXN0c1N5bmMoYWJzKTsKICAgICAgYXdhaXQgbmV3IFByb21pc2UoKG9rLCBiYWQpID0+IHsKICAgICAgICBjb25zdCB3cyA9IGZzLmNyZWF0ZVdyaXRlU3RyZWFtKGFicyk7CiAgICAgICAgcmVxLnBpcGUod3MpOwogICAgICAgIHdzLm9uKCdmaW5pc2gnLCBvayk7CiAgICAgICAgd3Mub24oJ2Vycm9yJywgYmFkKTsKICAgICAgfSk7CiAgICAgIHJlcy53cml0ZUhlYWQoZXhpc3RlZCA/IDIwNCA6IDIwMSk7CiAgICAgIHJldHVybiByZXMuZW5kKCk7CiAgICB9CiAgICBpZiAocmVxLm1ldGhvZCA9PT0gJ0RFTEVURScpIHsKICAgICAgYXdhaXQgZnNwLnJtKGFicywgeyByZWN1cnNpdmU6IHRydWUsIGZvcmNlOiB0cnVlIH0pOwogICAgICByZXMud3JpdGVIZWFkKDIwNCk7IHJldHVybiByZXMuZW5kKCk7CiAgICB9CiAgICBpZiAocmVxLm1ldGhvZCA9PT0gJ01PVkUnIHx8IHJlcS5tZXRob2QgPT09ICdDT1BZJykgewogICAgICBjb25zdCBkZXN0ID0gc2FmZShuZXcgVVJMKHJlcS5oZWFkZXJzLmRlc3RpbmF0aW9uLCAnaHR0cDovL3gnKS5wYXRobmFtZSk7CiAgICAgIGlmICghZGVzdCkgeyByZXMud3JpdGVIZWFkKDQwMCk7IHJldHVybiByZXMuZW5kKCk7IH0KICAgICAgYXdhaXQgZnNwLm1rZGlyKHBhdGguZGlybmFtZShkZXN0KSwgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgICAgIGlmIChyZXEubWV0aG9kID09PSAnTU9WRScpIGF3YWl0IGZzcC5yZW5hbWUoYWJzLCBkZXN0KTsKICAgICAgZWxzZSBhd2FpdCBmc3AuY3AoYWJzLCBkZXN0LCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KTsKICAgICAgcmVzLndyaXRlSGVhZCgyMDEpOyByZXR1cm4gcmVzLmVuZCgpOwogICAgfQogICAgcmVzLndyaXRlSGVhZCg0MDUpOyByZXMuZW5kKCk7CiAgfSBjYXRjaCAoZSkgewogICAgcmVzLndyaXRlSGVhZChlLmNvZGUgPT09ICdFTk9FTlQnID8gNDA0IDogNTAwKTsgcmVzLmVuZCgpOwogIH0KfSk7CgpzZXJ2ZXIubGlzdGVuKFBPUlQsICgpID0+IGNvbnNvbGUubG9nKGBtb2NrIHdlYmRhdiBvbiBodHRwOi8vMTI3LjAuMC4xOiR7UE9SVH0gICgke1VTRVJ9LyR7UEFTU30pIHJvb3Q9JHtST09UfWApKTsK
+// Tiny WebDAV server used only to develop/test the app locally.
+// Not hardened — do not expose it.
+import http from 'node:http';
+import fs from 'node:fs';
+import fsp from 'node:fs/promises';
+import path from 'node:path';
+
+const ROOT = process.env.MOCK_ROOT || path.resolve('.mock-root');
+const PORT = Number(process.env.MOCK_PORT || 9999);
+const USER = process.env.MOCK_USER || 'demo';
+const PASS = process.env.MOCK_PASS || 'demo';
+
+await fsp.mkdir(path.join(ROOT, 'docs'), { recursive: true });
+await fsp.mkdir(path.join(ROOT, 'docs', '2026'), { recursive: true });
+for (const [p, body] of [
+  ['docs/readme.txt', 'hello webdav\n'],
+  ['docs/2026/q1-report.md', '# Q1\n\nrevenue up.\n'],
+  ['notes.txt', 'scratch notes\n'],
+]) {
+  const abs = path.join(ROOT, p);
+  await fsp.mkdir(path.dirname(abs), { recursive: true });
+  if (!fs.existsSync(abs)) await fsp.writeFile(abs, body);
+}
+
+function safe(p) {
+  const rel = decodeURIComponent(p).replace(/\/+$/, '');
+  const abs = path.resolve(ROOT, '.' + rel);
+  if (!abs.startsWith(ROOT)) return null;
+  return abs;
+}
+
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function entryXml(href, st, name) {
+  const isDir = st.isDirectory();
+  return `  <d:response>
+    <d:href>${esc(href)}</d:href>
+    <d:propstat><d:prop>
+      <d:displayname>${esc(name)}</d:displayname>
+      ${isDir ? '<d:resourcetype><d:collection/></d:resourcetype>' : `<d:resourcetype/><d:getcontentlength>${st.size}</d:getcontentlength><d:getcontenttype>${guessType(name)}</d:getcontenttype>`}
+      <d:getlastmodified>${st.mtime.toUTCString()}</d:getlastmodified>
+    </d:prop><d:status>HTTP/1.1 200 OK</d:status></d:propstat>
+  </d:response>`;
+}
+
+function guessType(n) {
+  const e = path.extname(n).toLowerCase();
+  return { '.txt': 'text/plain', '.md': 'text/markdown', '.png': 'image/png', '.jpg': 'image/jpeg', '.pdf': 'application/pdf' }[e] || 'application/octet-stream';
+}
+
+const authOk = (req) => {
+  const h = req.headers.authorization || '';
+  if (!h.startsWith('Basic ')) return false;
+  const [u, p] = Buffer.from(h.slice(6), 'base64').toString().split(':');
+  return u === USER && p === PASS;
+};
+
+const server = http.createServer(async (req, res) => {
+  if (!authOk(req)) {
+    res.writeHead(401, { 'WWW-Authenticate': 'Basic realm="mock"' });
+    return res.end();
+  }
+  const abs = safe(new URL(req.url, 'http://x').pathname);
+  if (!abs) { res.writeHead(403); return res.end(); }
+  const href = new URL(req.url, 'http://x').pathname;
+
+  try {
+    if (req.method === 'OPTIONS') {
+      res.writeHead(200, {
+        DAV: '1,2',
+        Allow: 'OPTIONS,GET,HEAD,PUT,DELETE,PROPFIND,MKCOL,MOVE,COPY',
+        'MS-Author-Via': 'DAV',
+      });
+      return res.end();
+    }
+    if (req.method === 'PROPFIND') {
+      const st = await fsp.stat(abs);
+      const depth = req.headers.depth ?? '1';
+      let out = `<?xml version="1.0" encoding="utf-8"?>\n<d:multistatus xmlns:d="DAV:">\n`;
+      out += entryXml(href.endsWith('/') ? href : href + (st.isDirectory() ? '/' : ''), st, path.basename(abs) || '/') + '\n';
+      if (st.isDirectory() && depth !== '0') {
+        for (const name of await fsp.readdir(abs)) {
+          const cst = await fsp.stat(path.join(abs, name));
+          const childHref = (href.endsWith('/') ? href : href + '/') + encodeURIComponent(name);
+          out += entryXml(childHref, cst, name) + '\n';
+        }
+      }
+      out += '</d:multistatus>';
+      res.writeHead(207, { 'Content-Type': 'application/xml; charset=utf-8' });
+      return res.end(out);
+    }
+    if (req.method === 'MKCOL') {
+      try { await fsp.mkdir(abs); res.writeHead(201); } catch (e) {
+        res.writeHead(e.code === 'EEXIST' ? 405 : 409);
+      }
+      return res.end();
+    }
+    if (req.method === 'GET' || req.method === 'HEAD') {
+      const st = await fsp.stat(abs);
+      if (st.isDirectory()) { res.writeHead(405); return res.end(); }
+      res.writeHead(200, { 'Content-Type': guessType(abs), 'Content-Length': st.size });
+      if (req.method === 'HEAD') return res.end();
+      return fs.createReadStream(abs).pipe(res);
+    }
+    if (req.method === 'PUT') {
+      await fsp.mkdir(path.dirname(abs), { recursive: true });
+      const existed = fs.existsSync(abs);
+      await new Promise((ok, bad) => {
+        const ws = fs.createWriteStream(abs);
+        req.pipe(ws);
+        ws.on('finish', ok);
+        ws.on('error', bad);
+      });
+      res.writeHead(existed ? 204 : 201);
+      return res.end();
+    }
+    if (req.method === 'DELETE') {
+      await fsp.rm(abs, { recursive: true, force: true });
+      res.writeHead(204); return res.end();
+    }
+    if (req.method === 'MOVE' || req.method === 'COPY') {
+      const dest = safe(new URL(req.headers.destination, 'http://x').pathname);
+      if (!dest) { res.writeHead(400); return res.end(); }
+      await fsp.mkdir(path.dirname(dest), { recursive: true });
+      if (req.method === 'MOVE') await fsp.rename(abs, dest);
+      else await fsp.cp(abs, dest, { recursive: true });
+      res.writeHead(201); return res.end();
+    }
+    res.writeHead(405); res.end();
+  } catch (e) {
+    res.writeHead(e.code === 'ENOENT' ? 404 : 500); res.end();
+  }
+});
+
+server.listen(PORT, () => console.log(`mock webdav on http://127.0.0.1:${PORT}  (${USER}/${PASS}) root=${ROOT}`));

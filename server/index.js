@@ -1,1 +1,557 @@
-aW1wb3J0IGV4cHJlc3MgZnJvbSAnZXhwcmVzcyc7DQppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnOw0KaW1wb3J0IGNyeXB0byBmcm9tICdub2RlOmNyeXB0byc7DQppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAnbm9kZTp1cmwnOw0KaW1wb3J0IHsgRGF2Q2xpZW50LCBEYXZFcnJvciwgbm9ybVBhdGgsIGpvaW5QYXRoLCBwYXJlbnRQYXRoIH0gZnJvbSAnLi93ZWJkYXYuanMnOw0KaW1wb3J0IHsgWmlwV3JpdGVyIH0gZnJvbSAnLi96aXAuanMnOw0KaW1wb3J0IHsgY3JlYXRlRGF2Um91dGVyLCBjaGVja0Jhc2ljIH0gZnJvbSAnLi9kYXYtc2VydmVyLmpzJzsNCmltcG9ydCB7IGNyZWF0ZVNldHRpbmdzLCB2ZXJpZnlQYXNzd29yZCB9IGZyb20gJy4vY29uZmlnLmpzJzsNCmltcG9ydCB7IGNyZWF0ZUxvY2FsUm91dGVyIH0gZnJvbSAnLi9sb2NhbC1mcy5qcyc7DQppbXBvcnQgeyBjcmVhdGVGc0RhdlJvdXRlciB9IGZyb20gJy4vZnMtZGF2LmpzJzsNCmltcG9ydCB7IHNhZmVQcmV2aWV3VHlwZSB9IGZyb20gJy4vbWltZS5qcyc7DQppbXBvcnQgeyBjcmVhdGVVcGRhdGVyIH0gZnJvbSAnLi91cGRhdGUuanMnOw0KDQpjb25zdCBfX2Rpcm5hbWUgPSBwYXRoLmRpcm5hbWUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKTsNCmNvbnN0IHByb2plY3RSb290ID0gcGF0aC5qb2luKF9fZGlybmFtZSwgJy4uJyk7DQpjb25zdCBhcHAgPSBleHByZXNzKCk7DQphcHAuZGlzYWJsZSgneC1wb3dlcmVkLWJ5Jyk7DQoNCmNvbnN0IHNldHRpbmdzID0gY3JlYXRlU2V0dGluZ3MoeyBwcm9qZWN0Um9vdCB9KTsNCmNvbnN0IHVwZGF0ZXIgPSBjcmVhdGVVcGRhdGVyKHsNCiAgZGF0YURpcjogcGF0aC5kaXJuYW1lKHNldHRpbmdzLmNvbmZpZ1BhdGgpLA0KICBjdXJyZW50VmVyc2lvbjogc2V0dGluZ3MubWV0YSgpLnZlcnNpb24sDQogIGRlc2t0b3A6IHNldHRpbmdzLmRlc2t0b3AsDQp9KTsNCmNvbnN0IFJVTlRJTUUgPSBzZXR0aW5ncy5ydW50aW1lU2VydmVyKCk7DQpjb25zdCBEQVZfUk9PVCA9IFJVTlRJTUUucm9vdDsNCmNvbnN0IERBVl9VU0VSID0gUlVOVElNRS51c2VybmFtZTsNCmNvbnN0IERBVl9QQVNTID0gUlVOVElNRS5wYXNzd29yZDsNCmNvbnN0IERBVl9BVVRIID0gUlVOVElNRS5hdXRoOw0KY29uc3QgSE9TVCA9IFJVTlRJTUUuaG9zdDsNCmNvbnN0IFBPUlQgPSBSVU5USU1FLnBvcnQ7DQpsZXQgYWN0dWFsUG9ydCA9IFBPUlQ7DQpsZXQgYWN0dWFsSG9zdCA9IEhPU1Q7DQpjb25zdCBVSV9UT0tFTiA9IHByb2Nlc3MuZW52LkRBVlhfVUlfVE9LRU4gfHwgJyc7DQoNCmNvbnN0IGxvb3BiYWNrSG9zdCA9ICgpID0+IChbJzAuMC4wLjAnLCAnOjonLCAnbG9jYWxob3N0J10uaW5jbHVkZXMoSE9TVCkgPyAnMTI3LjAuMC4xJyA6IEhPU1QpOw0KLy8gQ29va2llcyBhcmUgc2NvcGVkIGJ5IGhvc3QsIG5vdCBwb3J0OiBuYW1lc3BhY2UgcGVyIGFjdHVhbCBwb3J0IHNvIHR3bw0KLy8gZGVza3RvcCBpbnN0YW5jZXMgb24gMTI3LjAuMC4xIGRvIG5vdCBvdmVyd3JpdGUgZWFjaCBvdGhlcidzIHRva2VuLg0KY29uc3QgdWlDb29raWUgPSAoKSA9PiBgZGF2eF90b2tlbl8ke2FjdHVhbFBvcnR9YDsNCg0KZnVuY3Rpb24gaGFzVWlUb2tlbihyZXEpIHsNCiAgaWYgKCFVSV9UT0tFTikgcmV0dXJuIGZhbHNlOw0KICBjb25zdCBjb29raWUgPSByZXEuaGVhZGVycy5jb29raWUgfHwgJyc7DQogIGNvbnN0IGZyb21Db29raWUgPSBjb29raWUuc3BsaXQoJzsnKS5zb21lKChjKSA9PiBjLnRyaW0oKSA9PT0gYCR7dWlDb29raWUoKX09JHtVSV9UT0tFTn1gKTsNCiAgY29uc3QgZnJvbVF1ZXJ5ID0gU3RyaW5nKHJlcS5xdWVyeT8uX2RhdnhfdG9rZW4gfHwgJycpID09PSBVSV9UT0tFTjsNCiAgcmV0dXJuIGZyb21Db29raWUgfHwgZnJvbVF1ZXJ5Ow0KfQ0KDQpjb25zdCBPV05FUiA9IHsga2luZDogJ293bmVyJywgdXNlcm5hbWU6IERBVl9VU0VSLCByZWFkT25seTogZmFsc2UgfTsNCmNvbnN0IGF1dGhDYWNoZSA9IG5ldyBNYXAoKTsNCmZ1bmN0aW9uIGNsZWFyQXV0aENhY2hlKCkgeyBhdXRoQ2FjaGUuY2xlYXIoKTsgfQ0KDQpmdW5jdGlvbiBwYXJzZUJhc2ljQ3JlZChyZXEpIHsNCiAgY29uc3QgaCA9IHJlcS5oZWFkZXJzLmF1dGhvcml6YXRpb24gfHwgJyc7DQogIGlmICghaC5zdGFydHNXaXRoKCdCYXNpYyAnKSkgcmV0dXJuIG51bGw7DQogIGNvbnN0IGRlY29kZWQgPSBCdWZmZXIuZnJvbShoLnNsaWNlKDYpLCAnYmFzZTY0JykudG9TdHJpbmcoJ3V0ZjgnKTsNCiAgY29uc3QgaSA9IGRlY29kZWQuaW5kZXhPZignOicpOw0KICBpZiAoaSA8IDEpIHJldHVybiBudWxsOw0KICByZXR1cm4geyB1c2VybmFtZTogZGVjb2RlZC5zbGljZSgwLCBpKSwgcGFzc3dvcmQ6IGRlY29kZWQuc2xpY2UoaSArIDEpIH07DQp9DQoNCmZ1bmN0aW9uIG1lbWJlckF1dGgoY3JlZCkgew0KICBjb25zdCBhY2MgPSAoc2V0dGluZ3MuZ2V0KCkuYWNjb3VudHMgfHwgW10pLmZpbmQoKGEpID0+IGEudXNlcm5hbWUgPT09IGNyZWQudXNlcm5hbWUpOw0KICBpZiAoIWFjYykgcmV0dXJuIG51bGw7DQogIGNvbnN0IGtleSA9IGNyeXB0by5jcmVhdGVIYXNoKCdzaGEyNTYnKS51cGRhdGUoYCR7Y3JlZC51c2VybmFtZX1ceDAwJHtjcmVkLnBhc3N3b3JkfWApLmRpZ2VzdCgnaGV4Jyk7DQogIGNvbnN0IGhpdCA9IGF1dGhDYWNoZS5nZXQoa2V5KTsNCiAgaWYgKGhpdCAmJiBoaXQudXNlcm5hbWUgPT09IGFjYy51c2VybmFtZSAmJiBoaXQuaGFzaCA9PT0gYWNjLmhhc2gpIHJldHVybiBoaXQ7DQogIGlmICghdmVyaWZ5UGFzc3dvcmQoY3JlZC5wYXNzd29yZCwgYWNjLmhhc2gpKSByZXR1cm4gbnVsbDsNCiAgY29uc3QgdXNlciA9IHsga2luZDogJ21lbWJlcicsIHVzZXJuYW1lOiBhY2MudXNlcm5hbWUsIHJlYWRPbmx5OiAhIWFjYy5yZWFkT25seSwgcm9vdHM6IGFjYy5yb290cyB8fCBbXSwgaGFzaDogYWNjLmhhc2ggfTsNCiAgYXV0aENhY2hlLnNldChrZXksIHVzZXIpOw0KICBpZiAoYXV0aENhY2hlLnNpemUgPiAyMDApIGF1dGhDYWNoZS5jbGVhcigpOw0KICByZXR1cm4gdXNlcjsNCn0NCg0KY29uc3QgaXNEYXZQYXRoID0gKHApID0+IC9eXC8oZGF2fGZpbGVzKShcL3wkKS8udGVzdChTdHJpbmcocCB8fCAnJykpOw0KDQovLyBPd25lcjogY29udHJvbCBVSSArIEFQSSArIERBViArIGZpbGVzLiBNZW1iZXJzOiBvbmx5IC9kYXYgYW5kIC9maWxlcy4NCi8vIEEgZGVza3RvcCBzaGVsbCBtYXkgc3VwcGx5IERBVlhfVUlfVE9LRU4gc28gaXRzIFdlYlZpZXcgYXV0aGVudGljYXRlcyBhcyBvd25lci4NCmlmIChEQVZfQVVUSCkgew0KICBhcHAudXNlKChyZXEsIHJlcywgbmV4dCkgPT4gew0KICAgIGlmIChoYXNVaVRva2VuKHJlcSkpIHsNCiAgICAgIGlmICghKHJlcS5oZWFkZXJzLmNvb2tpZSB8fCAnJykuaW5jbHVkZXMoYCR7dWlDb29raWUoKX09JHtVSV9UT0tFTn1gKSkgew0KICAgICAgICByZXMuc2V0SGVhZGVyKCdTZXQtQ29va2llJywgYCR7dWlDb29raWUoKX09JHtVSV9UT0tFTn07IEh0dHBPbmx5OyBTYW1lU2l0ZT1TdHJpY3Q7IFBhdGg9L2ApOw0KICAgICAgfQ0KICAgICAgcmVxLnVzZXIgPSBPV05FUjsNCiAgICAgIHJldHVybiBuZXh0KCk7DQogICAgfQ0KICAgIGlmIChjaGVja0Jhc2ljKHJlcSwgREFWX1VTRVIsIERBVl9QQVNTKSkgew0KICAgICAgcmVxLnVzZXIgPSBPV05FUjsNCiAgICAgIHJldHVybiBuZXh0KCk7DQogICAgfQ0KICAgIGNvbnN0IGNyZWQgPSBwYXJzZUJhc2ljQ3JlZChyZXEpOw0KICAgIGlmIChjcmVkKSB7DQogICAgICBjb25zdCBtZW1iZXIgPSBtZW1iZXJBdXRoKGNyZWQpOw0KICAgICAgaWYgKG1lbWJlcikgew0KICAgICAgICBpZiAoaXNEYXZQYXRoKHJlcS5wYXRoKSkgew0KICAgICAgICAgIHJlcS51c2VyID0gbWVtYmVyOw0KICAgICAgICAgIHJldHVybiBuZXh0KCk7DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHJlcy5zdGF0dXMoNDAzKS5qc29uKHsgZXJyb3I6ICfor6XotKbmiLfku4Xlj6/nlKjkuo4gV2ViREFWIC8g6L+c56uv5paH5Lu26YCa6YGTJyB9KTsNCiAgICAgIH0NCiAgICB9DQogICAgcmVzLnNldEhlYWRlcignV1dXLUF1dGhlbnRpY2F0ZScsICdCYXNpYyByZWFsbT0iZGF2eCIsIGNoYXJzZXQ9IlVURi04IicpOw0KICAgIHJlcy5zdGF0dXMoNDAxKS5lbmQoKTsNCiAgfSk7DQp9IGVsc2Ugew0KICBhcHAudXNlKChyZXEsIHJlcywgbmV4dCkgPT4geyByZXEudXNlciA9IE9XTkVSOyBuZXh0KCk7IH0pOw0KfQ0KDQovLyBUaGUgZW1iZWRkZWQgREFWIHNlcnZlciBpcyBtb3VudGVkIGJlZm9yZSBleHByZXNzLmpzb24oKTogYSBQVVQgb2YgYSAuanNvbg0KLy8gZmlsZSBtdXN0IHN0YXkgYSByYXcgc3RyZWFtLCBub3QgYmUgY29uc3VtZWQgYnkgdGhlIEpTT04gYm9keSBwYXJzZXIuDQphcHAudXNlKCcvZGF2JywgKHJlcSwgcmVzLCBuZXh0KSA9PiB7DQogIGlmIChyZXEudXNlcj8ua2luZCA9PT0gJ21lbWJlcicgJiYgcmVxLnVzZXIucmVhZE9ubHkgJiYgIVsnR0VUJywgJ0hFQUQnLCAnUFJPUEZJTkQnLCAnT1BUSU9OUyddLmluY2x1ZGVzKHJlcS5tZXRob2QpKSB7DQogICAgcmV0dXJuIHJlcy5zdGF0dXMoNDAzKS5lbmQoKTsNCiAgfQ0KICBuZXh0KCk7DQp9KTsNCmFwcC51c2UoJy9kYXYnLCBjcmVhdGVEYXZSb3V0ZXIoeyByb290OiBEQVZfUk9PVCwgdXNlcm5hbWU6IERBVl9VU0VSLCBwYXNzd29yZDogREFWX1BBU1MsIGF1dGg6IGZhbHNlIH0pKTsNCg0KLy8gT3B0LWluIHdob2xlLW1hY2hpbmUgREFWIHZpZXcgZm9yIHBlZXJzIChzZXR0aW5nOiBzZWN1cml0eS5hbGxvd1JlbW90ZUZpbGVzKS4NCmFwcC51c2UoJy9maWxlcycsIChyZXEsIHJlcywgbmV4dCkgPT4gew0KICByZXMuc2V0SGVhZGVyKCdYLURhdngtRmlsZXMnLCAnMScpOw0KICBpZiAoIXNldHRpbmdzLmdldCgpLnNlY3VyaXR5LmFsbG93UmVtb3RlRmlsZXMpIHsNCiAgICByZXR1cm4gcmVzLnN0YXR1cyg0MDMpLmpzb24oeyBlcnJvcjogJ+i/nOerr+acrOacuuaWh+S7tuacquW8gOWQrycgfSk7DQogIH0NCiAgbmV4dCgpOw0KfSk7DQphcHAudXNlKCcvZmlsZXMnLCBjcmVhdGVGc0RhdlJvdXRlcigpKTsNCg0KLy8gQ3JlZGVudGlhbHMgbGl2ZSBvbmx5IGluIHNlcnZlciBtZW1vcnksIGtleWVkIGJ5IGFuIG9wYXF1ZSBzZXNzaW9uIGlkLg0KLy8gVGhlIGJyb3dzZXIgbmV2ZXIgc2VlcyB0aGUgV2ViREFWIHBhc3N3b3JkIGFuZCBuZXZlciB0YWxrcyB0byB0aGUgREFWIGhvc3QNCi8vIGRpcmVjdGx5LCBzbyBubyBDT1JTIC8gcHJlZmxpZ2h0IC8gY3VzdG9tLW1ldGhvZCBwcm9ibGVtcy4NCmNvbnN0IHNlc3Npb25zID0gbmV3IE1hcCgpOw0KbGV0IHNpZCA9IDA7DQoNCmNvbnN0IGlzTG9vcGJhY2tJcCA9IChpcCkgPT4gWycxMjcuMC4wLjEnLCAnOjoxJywgJzo6ZmZmZjoxMjcuMC4wLjEnXS5pbmNsdWRlcyhTdHJpbmcoaXAgfHwgJycpKTsNCg0KLy8gTG9jYWwgZmlsZXN5c3RlbSBicm93c2luZyBmb3IgdGhlIGRlc2t0b3Agc2hlbGwgKG9yIGEgbG9vcGJhY2sgb3BlcmF0b3IpLg0KYXBwLnVzZSgnL2FwaS9sb2NhbCcsIGNyZWF0ZUxvY2FsUm91dGVyKHsNCiAgZW5hYmxlZDogKHJlcSkgPT4gc2V0dGluZ3MuZGVza3RvcCB8fCBpc0xvb3BiYWNrSXAocmVxLmlwKSwNCiAgc2Vzc2lvbnMsDQogIGNvbmZsaWN0OiAoKSA9PiBzZXR0aW5ncy5nZXQoKS50cmFuc2Zlci5jb25mbGljdCwNCn0pKTsNCg0KYXBwLnVzZShleHByZXNzLmpzb24oeyBsaW1pdDogJzJtYicgfSkpOw0KDQpmdW5jdGlvbiBjbGllbnRGcm9tKHJlcSkgew0KICBjb25zdCBpZCA9IHJlcS5oZWFkZXJzWyd4LWRhdi1zZXNzaW9uJ10gfHwgcmVxLnF1ZXJ5LnNlc3Npb247DQogIGNvbnN0IHMgPSBzZXNzaW9ucy5nZXQoU3RyaW5nKGlkKSk7DQogIGlmICghcykgew0KICAgIGNvbnN0IGVyciA9IG5ldyBFcnJvcign5Lya6K+d5LiN5a2Y5Zyo5oiW5bey5aSx5pWI77yM6K+36YeN5paw6L+e5o6lJyk7DQogICAgZXJyLnN0YXR1cyA9IDQwMTsNCiAgICB0aHJvdyBlcnI7DQogIH0NCiAgcmV0dXJuIHM7DQp9DQoNCi8vIC0tLS0gY29ubmVjdCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQphcHAucG9zdCgnL2FwaS9jb25uZWN0JywgYXN5bmMgKHJlcSwgcmVzLCBuZXh0KSA9PiB7DQogIHRyeSB7DQogICAgY29uc3QgeyBiYXNlVXJsOiBib2R5VXJsLCB1c2VybmFtZSA9ICcnLCBwYXNzd29yZCA9ICcnIH0gPSByZXEuYm9keSB8fCB7fTsNCiAgICBjb25zdCBlbWJlZGRlZCA9ICEhKHJlcS5ib2R5ICYmIHJlcS5ib2R5LmVtYmVkZGVkKTsNCiAgICBjb25zdCBiYXNlVXJsID0gZW1iZWRkZWQgPyBgaHR0cDovLyR7bG9vcGJhY2tIb3N0KCl9OiR7YWN0dWFsUG9ydH0vZGF2L2AgOiBib2R5VXJsOw0KICAgIGlmICghYmFzZVVybCkgcmV0dXJuIHJlcy5zdGF0dXMoNDAwKS5qc29uKHsgZXJyb3I6ICfor7floavlhpkgV2ViREFWIOWcsOWdgCcgfSk7DQogICAgbGV0IGNsaWVudDsNCiAgICB0cnkgew0KICAgICAgY2xpZW50ID0gbmV3IERhdkNsaWVudCh7DQogICAgICAgIGJhc2VVcmwsDQogICAgICAgIHVzZXJuYW1lOiBlbWJlZGRlZCA/IERBVl9VU0VSIDogdXNlcm5hbWUsDQogICAgICAgIHBhc3N3b3JkOiBlbWJlZGRlZCA/IERBVl9QQVNTIDogcGFzc3dvcmQsDQogICAgICB9KTsNCiAgICB9IGNhdGNoIChlKSB7IHJldHVybiByZXMuc3RhdHVzKDQwMCkuanNvbih7IGVycm9yOiBlLm1lc3NhZ2UgfHwgJ+aXoOaViOeahCBXZWJEQVYg5Zyw5Z2AJyB9KTsgfQ0KICAgIC8vIHZhbGlkYXRlOiBhIGRhZW1vbiB0aGF0IGFuc3dlcnMgUFJPUEZJTkQgb24gLyBpcyB1c2FibGUNCiAgICBjb25zdCBwcm9iZSA9IGF3YWl0IGNsaWVudC5saXN0KCcvJyk7DQogICAgY29uc3QgaWQgPSBgcyR7KytzaWR9LSR7TWF0aC5yYW5kb20oKS50b1N0cmluZygzNikuc2xpY2UoMiwgMTApfWA7DQogICAgc2Vzc2lvbnMuc2V0KGlkLCB7IGNsaWVudCwgY3JlYXRlZEF0OiBEYXRlLm5vdygpLCBiYXNlVXJsLCBlbWJlZGRlZCB9KTsNCg0KICAgIC8vIERldGVjdCB0aGUgcGVlcidzIG9wdC1pbiAvZmlsZXMgZW5kcG9pbnQgKG1hcmtlciBoZWFkZXIgb24gT1BUSU9OUykuDQogICAgbGV0IGZpbGVzU2Vzc2lvbiA9IG51bGw7DQogICAgbGV0IGZpbGVzU3VwcG9ydGVkID0gZmFsc2U7DQogICAgbGV0IGZpbGVzRGlzYWJsZWQgPSBmYWxzZTsNCiAgICBpZiAoIWVtYmVkZGVkKSB7DQogICAgICB0cnkgew0KICAgICAgICBjb25zdCBvcmlnaW4gPSBjbGllbnQub3JpZ2luOw0KICAgICAgICBjb25zdCBmaWxlc1VybCA9IGAke29yaWdpbn0vZmlsZXMvYDsNCiAgICAgICAgY29uc3QgaGVhZGVycyA9IHt9Ow0KICAgICAgICBpZiAoY2xpZW50LnVzZXJuYW1lKSB7DQogICAgICAgICAgaGVhZGVycy5BdXRob3JpemF0aW9uID0gJ0Jhc2ljICcgKyBCdWZmZXIuZnJvbShgJHtjbGllbnQudXNlcm5hbWV9OiR7Y2xpZW50LnBhc3N3b3JkfWApLnRvU3RyaW5nKCdiYXNlNjQnKTsNCiAgICAgICAgfQ0KICAgICAgICBjb25zdCBwID0gYXdhaXQgZmV0Y2goZmlsZXNVcmwsIHsgbWV0aG9kOiAnT1BUSU9OUycsIGhlYWRlcnMsIHNpZ25hbDogQWJvcnRTaWduYWwudGltZW91dCgyNTAwKSB9KTsNCiAgICAgICAgZmlsZXNTdXBwb3J0ZWQgPSBwLmhlYWRlcnMuZ2V0KCd4LWRhdngtZmlsZXMnKSA9PT0gJzEnOw0KICAgICAgICBpZiAoZmlsZXNTdXBwb3J0ZWQgJiYgcC5vaykgew0KICAgICAgICAgIGNvbnN0IGZjID0gbmV3IERhdkNsaWVudCh7IGJhc2VVcmw6IGZpbGVzVXJsLCB1c2VybmFtZTogY2xpZW50LnVzZXJuYW1lIHx8ICcnLCBwYXNzd29yZDogY2xpZW50LnBhc3N3b3JkIHx8ICcnIH0pOw0KICAgICAgICAgIGF3YWl0IGZjLmxpc3QoJy8nKTsNCiAgICAgICAgICBjb25zdCBmaWQgPSBgcyR7KytzaWR9LSR7TWF0aC5yYW5kb20oKS50b1N0cmluZygzNikuc2xpY2UoMiwgMTApfWA7DQogICAgICAgICAgc2Vzc2lvbnMuc2V0KGZpZCwgeyBjbGllbnQ6IGZjLCBjcmVhdGVkQXQ6IERhdGUubm93KCksIGJhc2VVcmw6IGZpbGVzVXJsLCBmaWxlczogdHJ1ZSB9KTsNCiAgICAgICAgICBmaWxlc1Nlc3Npb24gPSBmaWQ7DQogICAgICAgIH0gZWxzZSBpZiAoZmlsZXNTdXBwb3J0ZWQgJiYgcC5zdGF0dXMgPT09IDQwMykgew0KICAgICAgICAgIGZpbGVzRGlzYWJsZWQgPSB0cnVlOw0KICAgICAgICB9DQogICAgICB9IGNhdGNoIHsgLyogcGVlciB3aXRob3V0IHRoZSBjaGFubmVsICovIH0NCiAgICB9DQoNCiAgICByZXMuanNvbih7DQogICAgICBzZXNzaW9uOiBpZCwNCiAgICAgIGJhc2VVcmwsDQogICAgICBlbWJlZGRlZCwNCiAgICAgIHdlYmRhdlVybDogZW1iZWRkZWQgPyBgJHtyZXEucHJvdG9jb2x9Oi8vJHtyZXEuZ2V0KCdob3N0Jyl9L2Rhdi9gIDogbnVsbCwNCiAgICAgIHJlYWRPbmx5OiAhIShyZXEuYm9keS5yZWFkT25seSksDQogICAgICByb290OiBwcm9iZSwNCiAgICAgIGRldGVjdGVkOiBkZXRlY3RTZXJ2ZXIocHJvYmUuaXRlbXMpLA0KICAgICAgZmlsZXNTZXNzaW9uLA0KICAgICAgZmlsZXNTdXBwb3J0ZWQsDQogICAgICBmaWxlc0Rpc2FibGVkLA0KICAgIH0pOw0KICB9IGNhdGNoIChlKSB7IG5leHQoZSk7IH0NCn0pOw0KDQpmdW5jdGlvbiBkZXRlY3RTZXJ2ZXIoaXRlbXMpIHsNCiAgLy8gQ2hlYXAgaGV1cmlzdGljIHVzZWQgb25seSB0byBzaG93IGEgaGludCBpbiB0aGUgc3RhdHVzIHBpbGwuDQogIGlmIChpdGVtcy5zb21lKChpKSA9PiBpLm5hbWUgPT09ICcuRFNfU3RvcmUnIHx8IGkubmFtZSA9PT0gJ2luZGV4Lmh0bWwnKSkgcmV0dXJuICdnZW5lcmljJzsNCiAgcmV0dXJuICd3ZWJkYXYnOw0KfQ0KDQovLyAtLS0tIGxpc3RpbmcgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KYXBwLmdldCgnL2FwaS9saXN0JywgYXN5bmMgKHJlcSwgcmVzLCBuZXh0KSA9PiB7DQogIHRyeSB7DQogICAgY29uc3QgeyBjbGllbnQgfSA9IGNsaWVudEZyb20ocmVxKTsNCiAgICByZXMuanNvbihhd2FpdCBjbGllbnQubGlzdChyZXEucXVlcnkucGF0aCB8fCAnLycpKTsNCiAgfSBjYXRjaCAoZSkgeyBuZXh0KGUpOyB9DQp9KTsNCg0KLy8gLS0tLSBta2RpciAoc2luZ2xlIGxldmVsKSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCmFwcC5wb3N0KCcvYXBpL21rZGlyJywgYXN5bmMgKHJlcSwgcmVzLCBuZXh0KSA9PiB7DQogIHRyeSB7DQogICAgY29uc3QgeyBjbGllbnQgfSA9IGNsaWVudEZyb20ocmVxKTsNCiAgICBjb25zdCB7IHBhdGg6IHBhcmVudCA9ICcvJywgbmFtZSB9ID0gcmVxLmJvZHkgfHwge307DQogICAgaWYgKCFuYW1lKSByZXR1cm4gcmVzLnN0YXR1cyg0MDApLmpzb24oeyBlcnJvcjogJ+ivt+Whq+WGmeebruW9leWQjScgfSk7DQogICAgY29uc3QgdGFyZ2V0ID0gam9pblBhdGgobm9ybVBhdGgocGFyZW50KSwgU3RyaW5nKG5hbWUpLnJlcGxhY2UoL1tcXC9dKy9nLCAnXycpKTsNCiAgICBhd2FpdCBjbGllbnQubWtjb2wodGFyZ2V0KTsNCiAgICByZXMuanNvbih7IG9rOiB0cnVlLCBwYXRoOiB0YXJnZXQgfSk7DQogIH0gY2F0Y2ggKGUpIHsgbmV4dChlKTsgfQ0KfSk7DQoNCi8vIC0tLS0gbWtkaXJwIChuZXN0ZWQsIHVzZWQgYnkgZm9sZGVyIHVwbG9hZCkgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQphcHAucG9zdCgnL2FwaS9ta2RpcnAnLCBhc3luYyAocmVxLCByZXMsIG5leHQpID0+IHsNCiAgdHJ5IHsNCiAgICBjb25zdCB7IGNsaWVudCB9ID0gY2xpZW50RnJvbShyZXEpOw0KICAgIGNvbnN0IHRhcmdldCA9IG5vcm1QYXRoKHJlcS5ib2R5Py5wYXRoIHx8ICcvJyk7DQogICAgYXdhaXQgY2xpZW50Lm1rZGlycCh0YXJnZXQpOw0KICAgIHJlcy5qc29uKHsgb2s6IHRydWUsIHBhdGg6IHRhcmdldCB9KTsNCiAgfSBjYXRjaCAoZSkgeyBuZXh0KGUpOyB9DQp9KTsNCg0KLy8gLS0tLSBkZWxldGUgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCmFwcC5wb3N0KCcvYXBpL2RlbGV0ZScsIGFzeW5jIChyZXEsIHJlcywgbmV4dCkgPT4gew0KICB0cnkgew0KICAgIGNvbnN0IHsgY2xpZW50IH0gPSBjbGllbnRGcm9tKHJlcSk7DQogICAgY29uc3QgcGF0aHMgPSBbXS5jb25jYXQocmVxLmJvZHk/LnBhdGhzIHx8IFtdKTsNCiAgICBjb25zdCBkb25lID0gW10sIGZhaWxlZCA9IFtdOw0KICAgIGZvciAoY29uc3QgcCBvZiBwYXRocykgew0KICAgICAgdHJ5IHsgYXdhaXQgY2xpZW50LmRlbChwKTsgZG9uZS5wdXNoKHApOyB9DQogICAgICBjYXRjaCAoZXJyKSB7IGZhaWxlZC5wdXNoKHsgcGF0aDogcCwgZXJyb3I6IGVyci5tZXNzYWdlIH0pOyB9DQogICAgfQ0KICAgIHJlcy5qc29uKHsgZG9uZSwgZmFpbGVkIH0pOw0KICB9IGNhdGNoIChlKSB7IG5leHQoZSk7IH0NCn0pOw0KDQovLyAtLS0tIG1vdmUgLyByZW5hbWUgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KYXBwLnBvc3QoJy9hcGkvbW92ZScsIGFzeW5jIChyZXEsIHJlcywgbmV4dCkgPT4gew0KICB0cnkgew0KICAgIGNvbnN0IHsgY2xpZW50IH0gPSBjbGllbnRGcm9tKHJlcSk7DQogICAgY29uc3QgeyBmcm9tLCB0bywgb3ZlcndyaXRlID0gdHJ1ZSB9ID0gcmVxLmJvZHkgfHwge307DQogICAgYXdhaXQgY2xpZW50Lm1vdmUoZnJvbSwgdG8sIG92ZXJ3cml0ZSk7DQogICAgcmVzLmpzb24oeyBvazogdHJ1ZSB9KTsNCiAgfSBjYXRjaCAoZSkgeyBuZXh0KGUpOyB9DQp9KTsNCg0KLy8gLS0tLSBkb3dubG9hZCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCmFzeW5jIGZ1bmN0aW9uIGRvd25sb2FkT25lKGNsaWVudCwgcCwgcmVzLCBuZXh0KSB7DQogIGNvbnN0IHVwc3RyZWFtID0gYXdhaXQgY2xpZW50LmdldChwKTsNCiAgaWYgKHVwc3RyZWFtLnN0YXR1c0NvZGUgPT09IDQwNCkgcmV0dXJuIHJlcy5zdGF0dXMoNDA0KS5qc29uKHsgZXJyb3I6ICfmlofku7bkuI3lrZjlnKgnIH0pOw0KICBpZiAodXBzdHJlYW0uc3RhdHVzQ29kZSA+PSA0MDApIHsNCiAgICB1cHN0cmVhbS5yZXN1bWUoKTsNCiAgICByZXR1cm4gcmVzLnN0YXR1cyh1cHN0cmVhbS5zdGF0dXNDb2RlKS5qc29uKHsgZXJyb3I6IGBIVFRQICR7dXBzdHJlYW0uc3RhdHVzQ29kZX1gIH0pOw0KICB9DQogIGNvbnN0IG5hbWUgPSBwLnNwbGl0KCcvJykucG9wKCkgfHwgJ2Rvd25sb2FkJzsNCiAgcmVzLnNldEhlYWRlcignQ29udGVudC1UeXBlJywgdXBzdHJlYW0uaGVhZGVyc1snY29udGVudC10eXBlJ10gfHwgJ2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbScpOw0KICBpZiAodXBzdHJlYW0uaGVhZGVyc1snY29udGVudC1sZW5ndGgnXSkgcmVzLnNldEhlYWRlcignQ29udGVudC1MZW5ndGgnLCB1cHN0cmVhbS5oZWFkZXJzWydjb250ZW50LWxlbmd0aCddKTsNCiAgcmVzLnNldEhlYWRlcignQ29udGVudC1EaXNwb3NpdGlvbicsIGBhdHRhY2htZW50OyBmaWxlbmFtZSo9VVRGLTgnJyR7ZW5jb2RlVVJJQ29tcG9uZW50KG5hbWUpfWApOw0KICB1cHN0cmVhbS5waXBlKHJlcyk7DQogIHVwc3RyZWFtLm9uKCdlcnJvcicsICgpID0+IHJlcy5kZXN0cm95KCkpOw0KfQ0KDQovLyAtLS0tIGZvbGRlciBkb3dubG9hZCBhcyBhIHN0cmVhbWVkIHppcCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KYXN5bmMgZnVuY3Rpb24gZG93bmxvYWRaaXAoY2xpZW50LCBkaXJQYXRoLCByZXMpIHsNCiAgY29uc3QgYmFzZSA9IGRpclBhdGguc3BsaXQoJy8nKS5wb3AoKSB8fCAnZG93bmxvYWQnOw0KICByZXMuc2V0SGVhZGVyKCdDb250ZW50LVR5cGUnLCAnYXBwbGljYXRpb24vemlwJyk7DQogIHJlcy5zZXRIZWFkZXIoJ0NvbnRlbnQtRGlzcG9zaXRpb24nLCBgYXR0YWNobWVudDsgZmlsZW5hbWUqPVVURi04Jycke2VuY29kZVVSSUNvbXBvbmVudChiYXNlICsgJy56aXAnKX1gKTsNCg0KICBjb25zdCB3cml0ZSA9IChidWYpID0+DQogICAgbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gew0KICAgICAgaWYgKHJlcy5kZXN0cm95ZWQpIHJldHVybiByZWplY3QobmV3IEVycm9yKCflrqLmiLfnq6/lt7Lmlq3lvIAnKSk7DQogICAgICByZXMud3JpdGUoYnVmKSA/IHJlc29sdmUoKSA6IHJlcy5vbmNlKCdkcmFpbicsIHJlc29sdmUpOw0KICAgIH0pOw0KDQogIGNvbnN0IHppcCA9IG5ldyBaaXBXcml0ZXIod3JpdGUpOw0KICBjb25zdCBjb2xsZWN0ID0gYXN5bmMgKGRpciwgcHJlZml4KSA9PiB7DQogICAgY29uc3QgeyBpdGVtcyB9ID0gYXdhaXQgY2xpZW50Lmxpc3QoZGlyKTsNCiAgICBmb3IgKGNvbnN0IGl0IG9mIGl0ZW1zKSB7DQogICAgICBpZiAoaXQuaXNEaXIpIHsNCiAgICAgICAgYXdhaXQgemlwLmFkZEZpbGUocHJlZml4ICsgaXQubmFtZSArICcvJywgQnVmZmVyLmFsbG9jKDApLCBpdC5tdGltZSB8fCBuZXcgRGF0ZSgpKTsNCiAgICAgICAgYXdhaXQgY29sbGVjdChpdC5wYXRoLCBwcmVmaXggKyBpdC5uYW1lICsgJy8nKTsNCiAgICAgIH0gZWxzZSB7DQogICAgICAgIGNvbnN0IHVwID0gYXdhaXQgY2xpZW50LmdldChpdC5wYXRoKTsNCiAgICAgICAgaWYgKHVwLnN0YXR1c0NvZGUgPj0gNDAwKSB7IHVwLnJlc3VtZSgpOyBjb250aW51ZTsgfQ0KICAgICAgICBjb25zdCBjaHVua3MgPSBbXTsNCiAgICAgICAgZm9yIGF3YWl0IChjb25zdCBjIG9mIHVwKSBjaHVua3MucHVzaChjKTsNCiAgICAgICAgYXdhaXQgemlwLmFkZEZpbGUocHJlZml4ICsgaXQubmFtZSwgQnVmZmVyLmNvbmNhdChjaHVua3MpLCBpdC5tdGltZSB8fCBuZXcgRGF0ZSgpKTsNCiAgICAgIH0NCiAgICB9DQogIH07DQogIGF3YWl0IGNvbGxlY3QoZGlyUGF0aCwgJycpOw0KICBhd2FpdCB6aXAuZmluaXNoKCk7DQogIHJlcy5lbmQoKTsNCn0NCg0KYXBwLmdldCgnL2FwaS9kb3dubG9hZCcsIGFzeW5jIChyZXEsIHJlcywgbmV4dCkgPT4gew0KICB0cnkgew0KICAgIGNvbnN0IHsgY2xpZW50IH0gPSBjbGllbnRGcm9tKHJlcSk7DQogICAgY29uc3QgcCA9IG5vcm1QYXRoKHJlcS5xdWVyeS5wYXRoIHx8ICcvJyk7DQogICAgY29uc3Qgbm9kZSA9IGF3YWl0IGNsaWVudC5zdGF0KHApOw0KICAgIGlmICghbm9kZSkgcmV0dXJuIHJlcy5zdGF0dXMoNDA0KS5qc29uKHsgZXJyb3I6ICfmlofku7bkuI3lrZjlnKgnIH0pOw0KICAgIGlmIChub2RlLmlzRGlyKSByZXR1cm4gYXdhaXQgZG93bmxvYWRaaXAoY2xpZW50LCBwLCByZXMpOw0KICAgIGF3YWl0IGRvd25sb2FkT25lKGNsaWVudCwgcCwgcmVzLCBuZXh0KTsNCiAgfSBjYXRjaCAoZSkgew0KICAgIGlmIChyZXMuaGVhZGVyc1NlbnQpIHJldHVybiByZXMuZGVzdHJveSgpOw0KICAgIG5leHQoZSk7DQogIH0NCn0pOw0KDQovLyAtLS0tIGlubGluZSBwcmV2aWV3IChpbWFnZXMgLyBwZGYgLyB0ZXh0KSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KLy8gUHJldmlldyBpcyBzZXJ2ZWQgZnJvbSB0aGUgYXBwIG9yaWdpbiwgc28gYW4gdXBsb2FkZWQgSFRNTC9TVkcgbXVzdCBuZXZlciBiZQ0KLy8gcmVuZGVyZWQgYXMgYWN0aXZlIGNvbnRlbnQ6IGl0IGNvdWxkIGNhbGwgdGhlIEFQSSB3aXRoIHRoZSBzZXNzaW9uIGluIGl0cyBVUkwuDQphcHAuZ2V0KCcvYXBpL3ByZXZpZXcnLCBhc3luYyAocmVxLCByZXMsIG5leHQpID0+IHsNCiAgdHJ5IHsNCiAgICBjb25zdCB7IGNsaWVudCB9ID0gY2xpZW50RnJvbShyZXEpOw0KICAgIGNvbnN0IHAgPSBub3JtUGF0aChyZXEucXVlcnkucGF0aCB8fCAnLycpOw0KICAgIGNvbnN0IHVwc3RyZWFtID0gYXdhaXQgY2xpZW50LmdldChwKTsNCiAgICBpZiAodXBzdHJlYW0uc3RhdHVzQ29kZSA+PSA0MDApIHsgdXBzdHJlYW0ucmVzdW1lKCk7IHJldHVybiByZXMuc3RhdHVzKHVwc3RyZWFtLnN0YXR1c0NvZGUpLmVuZCgpOyB9DQogICAgY29uc3QgbmFtZSA9IHAuc3BsaXQoJy8nKS5wb3AoKSB8fCAncHJldmlldyc7DQogICAgY29uc3QgdHlwZSA9IHNhZmVQcmV2aWV3VHlwZSh1cHN0cmVhbS5oZWFkZXJzWydjb250ZW50LXR5cGUnXSk7DQogICAgcmVzLnNldEhlYWRlcignQ29udGVudC1UeXBlJywgdHlwZSk7DQogICAgcmVzLnNldEhlYWRlcignWC1Db250ZW50LVR5cGUtT3B0aW9ucycsICdub3NuaWZmJyk7DQogICAgaWYgKHR5cGUgIT09ICdhcHBsaWNhdGlvbi9wZGYnKSB7DQogICAgICByZXMuc2V0SGVhZGVyKCdDb250ZW50LVNlY3VyaXR5LVBvbGljeScsICJkZWZhdWx0LXNyYyAnbm9uZSc7IGltZy1zcmMgJ3NlbGYnIGRhdGE6OyBtZWRpYS1zcmMgJ3NlbGYnOyBzdHlsZS1zcmMgJ3Vuc2FmZS1pbmxpbmUnIik7DQogICAgfQ0KICAgIHJlcy5zZXRIZWFkZXIoJ0NvbnRlbnQtRGlzcG9zaXRpb24nLCBgaW5saW5lOyBmaWxlbmFtZSo9VVRGLTgnJyR7ZW5jb2RlVVJJQ29tcG9uZW50KG5hbWUpfWApOw0KICAgIGlmICh1cHN0cmVhbS5oZWFkZXJzWydjb250ZW50LWxlbmd0aCddKSByZXMuc2V0SGVhZGVyKCdDb250ZW50LUxlbmd0aCcsIHVwc3RyZWFtLmhlYWRlcnNbJ2NvbnRlbnQtbGVuZ3RoJ10pOw0KICAgIHVwc3RyZWFtLnBpcGUocmVzKTsNCiAgfSBjYXRjaCAoZSkgeyBuZXh0KGUpOyB9DQp9KTsNCg0KLy8gLS0tLSB1cGxvYWQgKHJhdyBib2R5IHN0cmVhbWVkIHN0cmFpZ2h0IHRvIERBVikgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCmFwcC5wdXQoJy9hcGkvdXBsb2FkJywgYXN5bmMgKHJlcSwgcmVzLCBuZXh0KSA9PiB7DQogIHRyeSB7DQogICAgY29uc3QgeyBjbGllbnQgfSA9IGNsaWVudEZyb20ocmVxKTsNCiAgICBjb25zdCB7IGRpciA9ICcvJywgbmFtZSB9ID0gcmVxLnF1ZXJ5Ow0KICAgIGlmICghbmFtZSkgcmV0dXJuIHJlcy5zdGF0dXMoNDAwKS5qc29uKHsgZXJyb3I6ICfnvLrlsJHmlofku7blkI0nIH0pOw0KICAgIGNvbnN0IHBvbGljeSA9IHNldHRpbmdzLmdldCgpLnRyYW5zZmVyLmNvbmZsaWN0Ow0KICAgIGNvbnN0IGJhc2VEaXIgPSBub3JtUGF0aChkaXIpOw0KICAgIGxldCB0YXJnZXQgPSBqb2luUGF0aChiYXNlRGlyLCBTdHJpbmcobmFtZSkpOw0KICAgIGxldCByZW5hbWVkID0gZmFsc2U7DQogICAgaWYgKGF3YWl0IGNsaWVudC5leGlzdHModGFyZ2V0KSkgew0KICAgICAgaWYgKHBvbGljeSA9PT0gJ3NraXAnKSB7DQogICAgICAgIHJlcS5yZXN1bWUoKTsNCiAgICAgICAgcmV0dXJuIHJlcy5zdGF0dXMoNDA5KS5qc29uKHsgZXJyb3I6ICfnm67moIflt7LlrZjlnKjvvIzlt7Lot7Pov4cnLCBza2lwcGVkOiB0cnVlLCBwYXRoOiB0YXJnZXQgfSk7DQogICAgICB9DQogICAgICBpZiAocG9saWN5ID09PSAncmVuYW1lJykgew0KICAgICAgICB0YXJnZXQgPSBqb2luUGF0aChiYXNlRGlyLCBhd2FpdCBhdmFpbGFibGVOYW1lKGNsaWVudCwgYmFzZURpciwgU3RyaW5nKG5hbWUpKSk7DQogICAgICAgIHJlbmFtZWQgPSB0cnVlOw0KICAgICAgfQ0KICAgIH0NCiAgICBjb25zdCBzaXplID0gcmVxLmhlYWRlcnNbJ2NvbnRlbnQtbGVuZ3RoJ10gPyBOdW1iZXIocmVxLmhlYWRlcnNbJ2NvbnRlbnQtbGVuZ3RoJ10pIDogdW5kZWZpbmVkOw0KICAgIGF3YWl0IGNsaWVudC5wdXQodGFyZ2V0LCByZXEsIHNpemUpOw0KICAgIHJlcy5qc29uKHsgb2s6IHRydWUsIHBhdGg6IHRhcmdldCwgcmVuYW1lZCB9KTsNCiAgfSBjYXRjaCAoZSkgeyBuZXh0KGUpOyB9DQp9KTsNCg0KLy8gLS0tLSBzZXJ2ZXItc2lkZSBjb3B5IChubyBkYXRhIHRocm91Z2ggdGhlIGJyb3dzZXIpIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCi8vIFRoaXMgaXMgd2hhdCBtYWtlcyAi5Y+R6YCB5Yiw6L+c56uvIiBjaGVhcDogdGhlIGJ5dGVzIGdvIERBViAtPiBEQVYgZGlyZWN0bHkuDQphcHAucG9zdCgnL2FwaS9jb3B5JywgYXN5bmMgKHJlcSwgcmVzLCBuZXh0KSA9PiB7DQogIHRyeSB7DQogICAgY29uc3QgeyBmcm9tU2Vzc2lvbiwgZnJvbVBhdGgsIHRvU2Vzc2lvbiwgdG9QYXRoLCBvdmVyd3JpdGUgPSB0cnVlIH0gPSByZXEuYm9keSB8fCB7fTsNCiAgICBjb25zdCBzcmMgPSBzZXNzaW9ucy5nZXQoU3RyaW5nKGZyb21TZXNzaW9uKSk7DQogICAgY29uc3QgZHN0ID0gc2Vzc2lvbnMuZ2V0KFN0cmluZyh0b1Nlc3Npb24pKTsNCiAgICBpZiAoIXNyYyB8fCAhZHN0KSByZXR1cm4gcmVzLnN0YXR1cyg0MDEpLmpzb24oeyBlcnJvcjogJ+S8muivneW3suWkseaViCcgfSk7DQogICAgY29uc3QgbWV0YSA9IGF3YWl0IHNyYy5jbGllbnQuc3RhdChmcm9tUGF0aCk7DQogICAgaWYgKCFtZXRhKSByZXR1cm4gcmVzLnN0YXR1cyg0MDQpLmpzb24oeyBlcnJvcjogJ+a6kOWvueixoeS4jeWtmOWcqCcgfSk7DQogICAgY29uc3Qgd2FudGVkID0gbm9ybVBhdGgodG9QYXRoKTsNCg0KICAgIGlmIChvdmVyd3JpdGUgPT09IGZhbHNlKSB7DQogICAgICBpZiAoYXdhaXQgZHN0LmNsaWVudC5leGlzdHMod2FudGVkKSkgew0KICAgICAgICBjb25zdCBlID0gbmV3IEVycm9yKCfnm67moIflt7LlrZjlnKgnKTsNCiAgICAgICAgZS5zdGF0dXMgPSA0MDk7DQogICAgICAgIHRocm93IGU7DQogICAgICB9DQogICAgICByZXR1cm4gYXdhaXQgY29weUludG8oc3JjLmNsaWVudCwgZHN0LmNsaWVudCwgbWV0YSwgZnJvbVBhdGgsIHdhbnRlZCwge30sIHJlcyk7DQogICAgfQ0KDQogICAgY29uc3QgcG9saWN5ID0gc2V0dGluZ3MuZ2V0KCkudHJhbnNmZXIuY29uZmxpY3Q7DQogICAgY29uc3QgcmVzb2x2ZWQgPSBhd2FpdCByZXNvbHZlVGFyZ2V0KGRzdC5jbGllbnQsIHdhbnRlZCwgcG9saWN5KTsNCiAgICBpZiAocmVzb2x2ZWQuc2tpcHBlZCkgcmV0dXJuIHJlcy5qc29uKHsgb2s6IHRydWUsIHNraXBwZWQ6IHRydWUsIHBhdGg6IHdhbnRlZCB9KTsNCiAgICBhd2FpdCBjb3B5SW50byhzcmMuY2xpZW50LCBkc3QuY2xpZW50LCBtZXRhLCBmcm9tUGF0aCwgcmVzb2x2ZWQucGF0aCwge30sIHJlcyk7DQogIH0gY2F0Y2ggKGUpIHsgbmV4dChlKTsgfQ0KfSk7DQoNCmFzeW5jIGZ1bmN0aW9uIGNvcHlJbnRvKHNyYywgZHN0LCBtZXRhLCBmcm9tUGF0aCwgdGFyZ2V0LCBleHRyYSwgcmVzKSB7DQogIGlmICghbWV0YS5pc0Rpcikgew0KICAgIGF3YWl0IHN0cmVhbUNvcHkoc3JjLCBkc3QsIGZyb21QYXRoLCB0YXJnZXQsIG1ldGEuc2l6ZSwgdHJ1ZSk7DQogICAgcmV0dXJuIHJlcy5qc29uKHsgb2s6IHRydWUsIG1vZGU6ICdkaXJlY3QnLCBwYXRoOiB0YXJnZXQsIC4uLmV4dHJhIH0pOw0KICB9DQogIGF3YWl0IGRzdC5ta2RpcnAodGFyZ2V0KTsNCiAgbGV0IGNvdW50ID0gMDsNCiAgYXdhaXQgd2FsayhzcmMsIGZyb21QYXRoLCBhc3luYyAoY2hpbGQsIHJlbCkgPT4gew0KICAgIGNvbnN0IGNoaWxkVGFyZ2V0ID0gdGFyZ2V0ICsgJy8nICsgcmVsOw0KICAgIGlmIChjaGlsZC5pc0RpcikgYXdhaXQgZHN0Lm1rZGlycChjaGlsZFRhcmdldCk7DQogICAgZWxzZSBhd2FpdCBzdHJlYW1Db3B5KHNyYywgZHN0LCBjaGlsZC5wYXRoLCBjaGlsZFRhcmdldCwgY2hpbGQuc2l6ZSwgdHJ1ZSk7DQogICAgY291bnQrKzsNCiAgfSk7DQogIHJlcy5qc29uKHsgb2s6IHRydWUsIG1vZGU6ICdkaXJlY3QtdHJlZScsIGNvdW50LCBwYXRoOiB0YXJnZXQsIC4uLmV4dHJhIH0pOw0KfQ0KDQpmdW5jdGlvbiBzcGxpdEV4dChuYW1lKSB7DQogIGNvbnN0IGkgPSBuYW1lLmxhc3RJbmRleE9mKCcuJyk7DQogIHJldHVybiBpID4gMCA/IFtuYW1lLnNsaWNlKDAsIGkpLCBuYW1lLnNsaWNlKGkpXSA6IFtuYW1lLCAnJ107DQp9DQoNCmFzeW5jIGZ1bmN0aW9uIGF2YWlsYWJsZU5hbWUoY2xpZW50LCBkaXIsIG5hbWUpIHsNCiAgY29uc3QgW2Jhc2UsIGV4dF0gPSBzcGxpdEV4dChuYW1lKTsNCiAgZm9yIChsZXQgaSA9IDE7IGkgPCAxMDA7IGkrKykgew0KICAgIGNvbnN0IGNhbmRpZGF0ZSA9IGAke2Jhc2V9ICgke2l9KSR7ZXh0fWA7DQogICAgaWYgKCEoYXdhaXQgY2xpZW50LmV4aXN0cyhqb2luUGF0aChkaXIsIGNhbmRpZGF0ZSkpKSkgcmV0dXJuIGNhbmRpZGF0ZTsNCiAgfQ0KICB0aHJvdyBuZXcgRGF2RXJyb3IoNDA5LCAn5peg5rOV55Sf5oiQ5LiN5Yay56qB55qE5paH5Lu25ZCNJyk7DQp9DQoNCmFzeW5jIGZ1bmN0aW9uIHJlc29sdmVUYXJnZXQoY2xpZW50LCB0b1BhdGgsIHBvbGljeSkgew0KICBpZiAoIShhd2FpdCBjbGllbnQuZXhpc3RzKHRvUGF0aCkpKSByZXR1cm4geyBwYXRoOiB0b1BhdGgsIHNraXBwZWQ6IGZhbHNlIH07DQogIGlmIChwb2xpY3kgPT09ICdza2lwJykgcmV0dXJuIHsgcGF0aDogdG9QYXRoLCBza2lwcGVkOiB0cnVlIH07DQogIGlmIChwb2xpY3kgPT09ICdyZW5hbWUnKSB7DQogICAgY29uc3QgZGlyID0gcGFyZW50UGF0aCh0b1BhdGgpIHx8ICcvJzsNCiAgICBjb25zdCBuYW1lID0gdG9QYXRoLnNwbGl0KCcvJykucG9wKCk7DQogICAgcmV0dXJuIHsgcGF0aDogam9pblBhdGgoZGlyLCBhd2FpdCBhdmFpbGFibGVOYW1lKGNsaWVudCwgZGlyLCBuYW1lKSksIHNraXBwZWQ6IGZhbHNlIH07DQogIH0NCiAgcmV0dXJuIHsgcGF0aDogdG9QYXRoLCBza2lwcGVkOiBmYWxzZSB9Ow0KfQ0KDQphc3luYyBmdW5jdGlvbiB3YWxrKGNsaWVudCwgcm9vdCwgZm4sIHJlbCA9ICcnKSB7DQogIGNvbnN0IHsgaXRlbXMgfSA9IGF3YWl0IGNsaWVudC5saXN0KHJvb3QpOw0KICBmb3IgKGNvbnN0IGl0IG9mIGl0ZW1zKSB7DQogICAgY29uc3QgY2hpbGRSZWwgPSByZWwgPyBgJHtyZWx9LyR7aXQubmFtZX1gIDogaXQubmFtZTsNCiAgICBhd2FpdCBmbihpdCwgY2hpbGRSZWwpOw0KICAgIGlmIChpdC5pc0RpcikgYXdhaXQgd2FsayhjbGllbnQsIGl0LnBhdGgsIGZuLCBjaGlsZFJlbCk7DQogIH0NCn0NCg0KYXN5bmMgZnVuY3Rpb24gc3RyZWFtQ29weShzcmMsIGRzdCwgZnJvbSwgdG8sIHNpemUsIG92ZXJ3cml0ZSkgew0KICBpZiAoIW92ZXJ3cml0ZSAmJiAoYXdhaXQgZHN0LmV4aXN0cyh0bykpKSB7DQogICAgY29uc3QgZSA9IG5ldyBFcnJvcign55uu5qCH5bey5a2Y5ZyoJyk7DQogICAgZS5zdGF0dXMgPSA0MDk7DQogICAgdGhyb3cgZTsNCiAgfQ0KICBjb25zdCB1cCA9IGF3YWl0IHNyYy5nZXQoZnJvbSk7DQogIGlmICh1cC5zdGF0dXNDb2RlID49IDQwMCkgew0KICAgIHVwLnJlc3VtZSgpOw0KICAgIHRocm93IG5ldyBEYXZFcnJvcih1cC5zdGF0dXNDb2RlLCBg6K+75Y+W5rqQ5paH5Lu25aSx6LSlOiBIVFRQICR7dXAuc3RhdHVzQ29kZX1gKTsNCiAgfQ0KICBhd2FpdCBkc3QucHV0KHRvLCB1cCwgc2l6ZSA/PyB1bmRlZmluZWQpOw0KfQ0KDQovLyAtLS0tIHNldHRpbmdzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KZnVuY3Rpb24gc2V0dGluZ3NQYXlsb2FkKHJlcSkgew0KICByZXR1cm4gew0KICAgIHNldHRpbmdzOiBzZXR0aW5ncy5wdWJsaWMoKSwNCiAgICBydW50aW1lOiB7DQogICAgICAuLi5zZXR0aW5ncy5tZXRhKHsNCiAgICAgICAgaG9zdDogYWN0dWFsSG9zdCwNCiAgICAgICAgcG9ydDogYWN0dWFsUG9ydCwNCiAgICAgICAgd2ViZGF2VXJsOiBgJHtyZXEucHJvdG9jb2x9Oi8vJHtyZXEuZ2V0KCdob3N0Jyl9L2Rhdi9gLA0KICAgICAgfSksDQogICAgICBsb2NhbEZzOiBzZXR0aW5ncy5kZXNrdG9wIHx8IGlzTG9vcGJhY2tJcChyZXEuaXApLA0KICAgIH0sDQogICAgcmVzdGFydFJlcXVpcmVkOiBzZXR0aW5ncy5yZXN0YXJ0UmVxdWlyZWQoKSwNCiAgICBuZXh0TGF1bmNoOiBzZXR0aW5ncy5uZXh0TGF1bmNoUmVxdWlyZWQoKSwNCiAgfTsNCn0NCg0KYXBwLmdldCgnL2FwaS91cGRhdGUvc3RhdHVzJywgKHJlcSwgcmVzKSA9PiB7DQogIHJlcy5qc29uKHVwZGF0ZXIuc3RhdHVzKCkpOw0KfSk7DQoNCmFwcC5wb3N0KCcvYXBpL3VwZGF0ZS9jaGVjaycsIChyZXEsIHJlcykgPT4gew0KICB1cGRhdGVyLmNoZWNrKCkuY2F0Y2goKCkgPT4ge30pOw0KICByZXMuanNvbih7IG9rOiB0cnVlLCAuLi51cGRhdGVyLnN0YXR1cygpIH0pOw0KfSk7DQoNCmFwcC5nZXQoJy9hcGkvc2V0dGluZ3MnLCAocmVxLCByZXMpID0+IHsNCiAgcmVzLmpzb24oc2V0dGluZ3NQYXlsb2FkKHJlcSkpOw0KfSk7DQoNCmFwcC5wYXRjaCgnL2FwaS9zZXR0aW5ncycsIGFzeW5jIChyZXEsIHJlcywgbmV4dCkgPT4gew0KICB0cnkgew0KICAgIGNvbnN0IG91dCA9IGF3YWl0IHNldHRpbmdzLnVwZGF0ZShyZXEuYm9keSB8fCB7fSk7DQogICAgY2xlYXJBdXRoQ2FjaGUoKTsNCiAgICByZXMuanNvbih7IG9rOiB0cnVlLCAuLi5vdXQsIC4uLnNldHRpbmdzUGF5bG9hZChyZXEpIH0pOw0KICB9IGNhdGNoIChlKSB7IG5leHQoZSk7IH0NCn0pOw0KDQphcHAucG9zdCgnL2FwaS9zZXR0aW5ncy9yZXN0YXJ0JywgKHJlcSwgcmVzKSA9PiB7DQogIGlmICghc2V0dGluZ3Muc3VwZXJ2aXNlZCkgew0KICAgIHJldHVybiByZXMuc3RhdHVzKDQwOSkuanNvbih7IGVycm9yOiAn5b2T5YmN6L+b56iL5pyq5Y+X5qGM6Z2i56uv5omY566h77yM6K+35omL5Yqo6YeN5ZCv5pyN5YqhJyB9KTsNCiAgfQ0KICByZXMuanNvbih7IG9rOiB0cnVlIH0pOw0KICBzZXRUaW1lb3V0KCgpID0+IHsNCiAgICBpZiAoaHR0cFNlcnZlcikgaHR0cFNlcnZlci5jbG9zZSgoKSA9PiBwcm9jZXNzLmV4aXQoNDIpKTsNCiAgICBlbHNlIHByb2Nlc3MuZXhpdCg0Mik7DQogIH0sIDI1MCk7DQp9KTsNCg0KYXBwLnBvc3QoJy9hcGkvc2V0dGluZ3Mvb3BlbicsIChyZXEsIHJlcywgbmV4dCkgPT4gew0KICB0cnkgew0KICAgIGNvbnN0IHAgPSBzZXR0aW5ncy5vcGVuVGFyZ2V0KHJlcS5ib2R5Py50YXJnZXQsIHJlcS5pcCk7DQogICAgcmVzLmpzb24oeyBvazogdHJ1ZSwgcGF0aDogcCB9KTsNCiAgfSBjYXRjaCAoZSkgeyBuZXh0KGUpOyB9DQp9KTsNCg0KLy8gLS0tLSBlcnJvciBoYW5kbGluZyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCmFwcC51c2UoKGVyciwgcmVxLCByZXMsIF9uZXh0KSA9PiB7DQogIGNvbnN0IHN0YXR1cyA9IGVyciBpbnN0YW5jZW9mIERhdkVycm9yID8gZXJyLnN0YXR1cyA6IGVyci5zdGF0dXMgfHwgNTAwOw0KICBpZiAoc3RhdHVzID49IDUwMCkgY29uc29sZS5lcnJvcignW2Rhdl0nLCBlcnIubWVzc2FnZSk7DQogIHJlcy5zdGF0dXMoc3RhdHVzKS5qc29uKHsgZXJyb3I6IGVyci5tZXNzYWdlIHx8ICfmnI3liqHlmajlhoXpg6jplJnor68nIH0pOw0KfSk7DQoNCi8vIC0tLS0gc3RhdGljIGZyb250ZW5kIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQphcHAudXNlKGV4cHJlc3Muc3RhdGljKHBhdGguam9pbihfX2Rpcm5hbWUsICcuLicsICdwdWJsaWMnKSkpOw0KYXBwLmdldCgnKicsIChfcmVxLCByZXMpID0+IHJlcy5zZW5kRmlsZShwYXRoLmpvaW4oX19kaXJuYW1lLCAnLi4nLCAncHVibGljJywgJ2luZGV4Lmh0bWwnKSkpOw0KDQpsZXQgaHR0cFNlcnZlciA9IG51bGw7DQpodHRwU2VydmVyID0gYXBwLmxpc3RlbihQT1JULCBIT1NULCAoKSA9PiB7DQogIGNvbnN0IGFkZHIgPSBodHRwU2VydmVyLmFkZHJlc3MoKTsNCiAgaWYgKGFkZHIgJiYgdHlwZW9mIGFkZHIgPT09ICdvYmplY3QnKSBhY3R1YWxQb3J0ID0gYWRkci5wb3J0Ow0KICBhY3R1YWxIb3N0ID0gSE9TVDsNCiAgY29uc29sZS5sb2coYGRhdnggbGlzdGVuaW5nIG9uIGh0dHA6Ly8ke0hPU1R9OiR7YWN0dWFsUG9ydH1gKTsNCiAgY29uc29sZS5sb2coYGVtYmVkZGVkIFdlYkRBVjogJHtEQVZfUk9PVH0gLT4gaHR0cDovLyR7bG9vcGJhY2tIb3N0KCl9OiR7YWN0dWFsUG9ydH0vZGF2LyAoJHtEQVZfQVVUSCA/IGAke0RBVl9VU0VSfS8qKipgIDogJ25vIGF1dGgnfSlgKTsNCiAgY29uc29sZS5sb2coYHNldHRpbmdzOiAke3NldHRpbmdzLmNvbmZpZ1BhdGh9JHtzZXR0aW5ncy5kZXNrdG9wID8gJyAoZGVza3RvcCknIDogJyd9YCk7DQp9KTsNCg==
+import express from 'express';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import { DavClient, DavError, normPath, joinPath, parentPath } from './webdav.js';
+import { ZipWriter } from './zip.js';
+import { createDavRouter, checkBasic } from './dav-server.js';
+import { createSettings, verifyPassword } from './config.js';
+import { createLocalRouter } from './local-fs.js';
+import { createFsDavRouter } from './fs-dav.js';
+import { safePreviewType } from './mime.js';
+import { createUpdater } from './update.js';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const projectRoot = path.join(__dirname, '..');
+const app = express();
+app.disable('x-powered-by');
+
+const settings = createSettings({ projectRoot });
+const updater = createUpdater({
+  dataDir: path.dirname(settings.configPath),
+  currentVersion: settings.meta().version,
+  desktop: settings.desktop,
+});
+const RUNTIME = settings.runtimeServer();
+const DAV_ROOT = RUNTIME.root;
+const DAV_USER = RUNTIME.username;
+const DAV_PASS = RUNTIME.password;
+const DAV_AUTH = RUNTIME.auth;
+const HOST = RUNTIME.host;
+const PORT = RUNTIME.port;
+let actualPort = PORT;
+let actualHost = HOST;
+const UI_TOKEN = process.env.DAVX_UI_TOKEN || '';
+
+const loopbackHost = () => (['0.0.0.0', '::', 'localhost'].includes(HOST) ? '127.0.0.1' : HOST);
+// Cookies are scoped by host, not port: namespace per actual port so two
+// desktop instances on 127.0.0.1 do not overwrite each other's token.
+const uiCookie = () => `davx_token_${actualPort}`;
+
+function hasUiToken(req) {
+  if (!UI_TOKEN) return false;
+  const cookie = req.headers.cookie || '';
+  const fromCookie = cookie.split(';').some((c) => c.trim() === `${uiCookie()}=${UI_TOKEN}`);
+  const fromQuery = String(req.query?._davx_token || '') === UI_TOKEN;
+  return fromCookie || fromQuery;
+}
+
+const OWNER = { kind: 'owner', username: DAV_USER, readOnly: false };
+const authCache = new Map();
+function clearAuthCache() { authCache.clear(); }
+
+function parseBasicCred(req) {
+  const h = req.headers.authorization || '';
+  if (!h.startsWith('Basic ')) return null;
+  const decoded = Buffer.from(h.slice(6), 'base64').toString('utf8');
+  const i = decoded.indexOf(':');
+  if (i < 1) return null;
+  return { username: decoded.slice(0, i), password: decoded.slice(i + 1) };
+}
+
+function memberAuth(cred) {
+  const acc = (settings.get().accounts || []).find((a) => a.username === cred.username);
+  if (!acc) return null;
+  const key = crypto.createHash('sha256').update(`${cred.username}\x00${cred.password}`).digest('hex');
+  const hit = authCache.get(key);
+  if (hit && hit.username === acc.username && hit.hash === acc.hash) return hit;
+  if (!verifyPassword(cred.password, acc.hash)) return null;
+  const user = { kind: 'member', username: acc.username, readOnly: !!acc.readOnly, roots: acc.roots || [], hash: acc.hash };
+  authCache.set(key, user);
+  if (authCache.size > 200) authCache.clear();
+  return user;
+}
+
+const isDavPath = (p) => /^\/(dav|files)(\/|$)/.test(String(p || ''));
+
+// Owner: control UI + API + DAV + files. Members: only /dav and /files.
+// A desktop shell may supply DAVX_UI_TOKEN so its WebView authenticates as owner.
+if (DAV_AUTH) {
+  app.use((req, res, next) => {
+    if (hasUiToken(req)) {
+      if (!(req.headers.cookie || '').includes(`${uiCookie()}=${UI_TOKEN}`)) {
+        res.setHeader('Set-Cookie', `${uiCookie()}=${UI_TOKEN}; HttpOnly; SameSite=Strict; Path=/`);
+      }
+      req.user = OWNER;
+      return next();
+    }
+    if (checkBasic(req, DAV_USER, DAV_PASS)) {
+      req.user = OWNER;
+      return next();
+    }
+    const cred = parseBasicCred(req);
+    if (cred) {
+      const member = memberAuth(cred);
+      if (member) {
+        if (isDavPath(req.path)) {
+          req.user = member;
+          return next();
+        }
+        return res.status(403).json({ error: '该账户仅可用于 WebDAV / 远端文件通道' });
+      }
+    }
+    res.setHeader('WWW-Authenticate', 'Basic realm="davx", charset="UTF-8"');
+    res.status(401).end();
+  });
+} else {
+  app.use((req, res, next) => { req.user = OWNER; next(); });
+}
+
+// The embedded DAV server is mounted before express.json(): a PUT of a .json
+// file must stay a raw stream, not be consumed by the JSON body parser.
+app.use('/dav', (req, res, next) => {
+  if (req.user?.kind === 'member' && req.user.readOnly && !['GET', 'HEAD', 'PROPFIND', 'OPTIONS'].includes(req.method)) {
+    return res.status(403).end();
+  }
+  next();
+});
+app.use('/dav', createDavRouter({ root: DAV_ROOT, username: DAV_USER, password: DAV_PASS, auth: false }));
+
+// Opt-in whole-machine DAV view for peers (setting: security.allowRemoteFiles).
+app.use('/files', (req, res, next) => {
+  res.setHeader('X-Davx-Files', '1');
+  if (!settings.get().security.allowRemoteFiles) {
+    return res.status(403).json({ error: '远端本机文件未开启' });
+  }
+  next();
+});
+app.use('/files', createFsDavRouter());
+
+// Credentials live only in server memory, keyed by an opaque session id.
+// The browser never sees the WebDAV password and never talks to the DAV host
+// directly, so no CORS / preflight / custom-method problems.
+const sessions = new Map();
+let sid = 0;
+
+const isLoopbackIp = (ip) => ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(String(ip || ''));
+
+// Local filesystem browsing for the desktop shell (or a loopback operator).
+app.use('/api/local', createLocalRouter({
+  enabled: (req) => settings.desktop || isLoopbackIp(req.ip),
+  sessions,
+  conflict: () => settings.get().transfer.conflict,
+}));
+
+app.use(express.json({ limit: '2mb' }));
+
+function clientFrom(req) {
+  const id = req.headers['x-dav-session'] || req.query.session;
+  const s = sessions.get(String(id));
+  if (!s) {
+    const err = new Error('会话不存在或已失效，请重新连接');
+    err.status = 401;
+    throw err;
+  }
+  return s;
+}
+
+// ---- connect -------------------------------------------------------------
+app.post('/api/connect', async (req, res, next) => {
+  try {
+    const { baseUrl: bodyUrl, username = '', password = '' } = req.body || {};
+    const embedded = !!(req.body && req.body.embedded);
+    const baseUrl = embedded ? `http://${loopbackHost()}:${actualPort}/dav/` : bodyUrl;
+    if (!baseUrl) return res.status(400).json({ error: '请填写 WebDAV 地址' });
+    let client;
+    try {
+      client = new DavClient({
+        baseUrl,
+        username: embedded ? DAV_USER : username,
+        password: embedded ? DAV_PASS : password,
+      });
+    } catch (e) { return res.status(400).json({ error: e.message || '无效的 WebDAV 地址' }); }
+    // validate: a daemon that answers PROPFIND on / is usable
+    const probe = await client.list('/');
+    const id = `s${++sid}-${Math.random().toString(36).slice(2, 10)}`;
+    sessions.set(id, { client, createdAt: Date.now(), baseUrl, embedded });
+
+    // Detect the peer's opt-in /files endpoint (marker header on OPTIONS).
+    let filesSession = null;
+    let filesSupported = false;
+    let filesDisabled = false;
+    if (!embedded) {
+      try {
+        const origin = client.origin;
+        const filesUrl = `${origin}/files/`;
+        const headers = {};
+        if (client.username) {
+          headers.Authorization = 'Basic ' + Buffer.from(`${client.username}:${client.password}`).toString('base64');
+        }
+        const p = await fetch(filesUrl, { method: 'OPTIONS', headers, signal: AbortSignal.timeout(2500) });
+        filesSupported = p.headers.get('x-davx-files') === '1';
+        if (filesSupported && p.ok) {
+          const fc = new DavClient({ baseUrl: filesUrl, username: client.username || '', password: client.password || '' });
+          await fc.list('/');
+          const fid = `s${++sid}-${Math.random().toString(36).slice(2, 10)}`;
+          sessions.set(fid, { client: fc, createdAt: Date.now(), baseUrl: filesUrl, files: true });
+          filesSession = fid;
+        } else if (filesSupported && p.status === 403) {
+          filesDisabled = true;
+        }
+      } catch { /* peer without the channel */ }
+    }
+
+    res.json({
+      session: id,
+      baseUrl,
+      embedded,
+      webdavUrl: embedded ? `${req.protocol}://${req.get('host')}/dav/` : null,
+      readOnly: !!(req.body.readOnly),
+      root: probe,
+      detected: detectServer(probe.items),
+      filesSession,
+      filesSupported,
+      filesDisabled,
+    });
+  } catch (e) { next(e); }
+});
+
+function detectServer(items) {
+  // Cheap heuristic used only to show a hint in the status pill.
+  if (items.some((i) => i.name === '.DS_Store' || i.name === 'index.html')) return 'generic';
+  return 'webdav';
+}
+
+// ---- listing -------------------------------------------------------------
+app.get('/api/list', async (req, res, next) => {
+  try {
+    const { client } = clientFrom(req);
+    res.json(await client.list(req.query.path || '/'));
+  } catch (e) { next(e); }
+});
+
+// ---- mkdir (single level) ------------------------------------------------
+app.post('/api/mkdir', async (req, res, next) => {
+  try {
+    const { client } = clientFrom(req);
+    const { path: parent = '/', name } = req.body || {};
+    if (!name) return res.status(400).json({ error: '请填写目录名' });
+    const target = joinPath(normPath(parent), String(name).replace(/[\\/]+/g, '_'));
+    await client.mkcol(target);
+    res.json({ ok: true, path: target });
+  } catch (e) { next(e); }
+});
+
+// ---- mkdirp (nested, used by folder upload) ------------------------------
+app.post('/api/mkdirp', async (req, res, next) => {
+  try {
+    const { client } = clientFrom(req);
+    const target = normPath(req.body?.path || '/');
+    await client.mkdirp(target);
+    res.json({ ok: true, path: target });
+  } catch (e) { next(e); }
+});
+
+// ---- delete --------------------------------------------------------------
+app.post('/api/delete', async (req, res, next) => {
+  try {
+    const { client } = clientFrom(req);
+    const paths = [].concat(req.body?.paths || []);
+    const done = [], failed = [];
+    for (const p of paths) {
+      try { await client.del(p); done.push(p); }
+      catch (err) { failed.push({ path: p, error: err.message }); }
+    }
+    res.json({ done, failed });
+  } catch (e) { next(e); }
+});
+
+// ---- move / rename -------------------------------------------------------
+app.post('/api/move', async (req, res, next) => {
+  try {
+    const { client } = clientFrom(req);
+    const { from, to, overwrite = true } = req.body || {};
+    await client.move(from, to, overwrite);
+    res.json({ ok: true });
+  } catch (e) { next(e); }
+});
+
+// ---- download ------------------------------------------------------------
+async function downloadOne(client, p, res, next) {
+  const upstream = await client.get(p);
+  if (upstream.statusCode === 404) return res.status(404).json({ error: '文件不存在' });
+  if (upstream.statusCode >= 400) {
+    upstream.resume();
+    return res.status(upstream.statusCode).json({ error: `HTTP ${upstream.statusCode}` });
+  }
+  const name = p.split('/').pop() || 'download';
+  res.setHeader('Content-Type', upstream.headers['content-type'] || 'application/octet-stream');
+  if (upstream.headers['content-length']) res.setHeader('Content-Length', upstream.headers['content-length']);
+  res.setHeader('Content-Disposition', `attachment; filename*=UTF-8''${encodeURIComponent(name)}`);
+  upstream.pipe(res);
+  upstream.on('error', () => res.destroy());
+}
+
+// ---- folder download as a streamed zip -----------------------------------
+async function downloadZip(client, dirPath, res) {
+  const base = dirPath.split('/').pop() || 'download';
+  res.setHeader('Content-Type', 'application/zip');
+  res.setHeader('Content-Disposition', `attachment; filename*=UTF-8''${encodeURIComponent(base + '.zip')}`);
+
+  const write = (buf) =>
+    new Promise((resolve, reject) => {
+      if (res.destroyed) return reject(new Error('客户端已断开'));
+      res.write(buf) ? resolve() : res.once('drain', resolve);
+    });
+
+  const zip = new ZipWriter(write);
+  const collect = async (dir, prefix) => {
+    const { items } = await client.list(dir);
+    for (const it of items) {
+      if (it.isDir) {
+        await zip.addFile(prefix + it.name + '/', Buffer.alloc(0), it.mtime || new Date());
+        await collect(it.path, prefix + it.name + '/');
+      } else {
+        const up = await client.get(it.path);
+        if (up.statusCode >= 400) { up.resume(); continue; }
+        const chunks = [];
+        for await (const c of up) chunks.push(c);
+        await zip.addFile(prefix + it.name, Buffer.concat(chunks), it.mtime || new Date());
+      }
+    }
+  };
+  await collect(dirPath, '');
+  await zip.finish();
+  res.end();
+}
+
+app.get('/api/download', async (req, res, next) => {
+  try {
+    const { client } = clientFrom(req);
+    const p = normPath(req.query.path || '/');
+    const node = await client.stat(p);
+    if (!node) return res.status(404).json({ error: '文件不存在' });
+    if (node.isDir) return await downloadZip(client, p, res);
+    await downloadOne(client, p, res, next);
+  } catch (e) {
+    if (res.headersSent) return res.destroy();
+    next(e);
+  }
+});
+
+// ---- inline preview (images / pdf / text) --------------------------------
+// Preview is served from the app origin, so an uploaded HTML/SVG must never be
+// rendered as active content: it could call the API with the session in its URL.
+app.get('/api/preview', async (req, res, next) => {
+  try {
+    const { client } = clientFrom(req);
+    const p = normPath(req.query.path || '/');
+    const upstream = await client.get(p);
+    if (upstream.statusCode >= 400) { upstream.resume(); return res.status(upstream.statusCode).end(); }
+    const name = p.split('/').pop() || 'preview';
+    const type = safePreviewType(upstream.headers['content-type']);
+    res.setHeader('Content-Type', type);
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    if (type !== 'application/pdf') {
+      res.setHeader('Content-Security-Policy', "default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'unsafe-inline'");
+    }
+    res.setHeader('Content-Disposition', `inline; filename*=UTF-8''${encodeURIComponent(name)}`);
+    if (upstream.headers['content-length']) res.setHeader('Content-Length', upstream.headers['content-length']);
+    upstream.pipe(res);
+  } catch (e) { next(e); }
+});
+
+// ---- upload (raw body streamed straight to DAV) --------------------------
+app.put('/api/upload', async (req, res, next) => {
+  try {
+    const { client } = clientFrom(req);
+    const { dir = '/', name } = req.query;
+    if (!name) return res.status(400).json({ error: '缺少文件名' });
+    const policy = settings.get().transfer.conflict;
+    const baseDir = normPath(dir);
+    let target = joinPath(baseDir, String(name));
+    let renamed = false;
+    if (await client.exists(target)) {
+      if (policy === 'skip') {
+        req.resume();
+        return res.status(409).json({ error: '目标已存在，已跳过', skipped: true, path: target });
+      }
+      if (policy === 'rename') {
+        target = joinPath(baseDir, await availableName(client, baseDir, String(name)));
+        renamed = true;
+      }
+    }
+    const size = req.headers['content-length'] ? Number(req.headers['content-length']) : undefined;
+    await client.put(target, req, size);
+    res.json({ ok: true, path: target, renamed });
+  } catch (e) { next(e); }
+});
+
+// ---- server-side copy (no data through the browser) ----------------------
+// This is what makes "发送到远端" cheap: the bytes go DAV -> DAV directly.
+app.post('/api/copy', async (req, res, next) => {
+  try {
+    const { fromSession, fromPath, toSession, toPath, overwrite = true } = req.body || {};
+    const src = sessions.get(String(fromSession));
+    const dst = sessions.get(String(toSession));
+    if (!src || !dst) return res.status(401).json({ error: '会话已失效' });
+    const meta = await src.client.stat(fromPath);
+    if (!meta) return res.status(404).json({ error: '源对象不存在' });
+    const wanted = normPath(toPath);
+
+    if (overwrite === false) {
+      if (await dst.client.exists(wanted)) {
+        const e = new Error('目标已存在');
+        e.status = 409;
+        throw e;
+      }
+      return await copyInto(src.client, dst.client, meta, fromPath, wanted, {}, res);
+    }
+
+    const policy = settings.get().transfer.conflict;
+    const resolved = await resolveTarget(dst.client, wanted, policy);
+    if (resolved.skipped) return res.json({ ok: true, skipped: true, path: wanted });
+    await copyInto(src.client, dst.client, meta, fromPath, resolved.path, {}, res);
+  } catch (e) { next(e); }
+});
+
+async function copyInto(src, dst, meta, fromPath, target, extra, res) {
+  if (!meta.isDir) {
+    await streamCopy(src, dst, fromPath, target, meta.size, true);
+    return res.json({ ok: true, mode: 'direct', path: target, ...extra });
+  }
+  await dst.mkdirp(target);
+  let count = 0;
+  await walk(src, fromPath, async (child, rel) => {
+    const childTarget = target + '/' + rel;
+    if (child.isDir) await dst.mkdirp(childTarget);
+    else await streamCopy(src, dst, child.path, childTarget, child.size, true);
+    count++;
+  });
+  res.json({ ok: true, mode: 'direct-tree', count, path: target, ...extra });
+}
+
+function splitExt(name) {
+  const i = name.lastIndexOf('.');
+  return i > 0 ? [name.slice(0, i), name.slice(i)] : [name, ''];
+}
+
+async function availableName(client, dir, name) {
+  const [base, ext] = splitExt(name);
+  for (let i = 1; i < 100; i++) {
+    const candidate = `${base} (${i})${ext}`;
+    if (!(await client.exists(joinPath(dir, candidate)))) return candidate;
+  }
+  throw new DavError(409, '无法生成不冲突的文件名');
+}
+
+async function resolveTarget(client, toPath, policy) {
+  if (!(await client.exists(toPath))) return { path: toPath, skipped: false };
+  if (policy === 'skip') return { path: toPath, skipped: true };
+  if (policy === 'rename') {
+    const dir = parentPath(toPath) || '/';
+    const name = toPath.split('/').pop();
+    return { path: joinPath(dir, await availableName(client, dir, name)), skipped: false };
+  }
+  return { path: toPath, skipped: false };
+}
+
+async function walk(client, root, fn, rel = '') {
+  const { items } = await client.list(root);
+  for (const it of items) {
+    const childRel = rel ? `${rel}/${it.name}` : it.name;
+    await fn(it, childRel);
+    if (it.isDir) await walk(client, it.path, fn, childRel);
+  }
+}
+
+async function streamCopy(src, dst, from, to, size, overwrite) {
+  if (!overwrite && (await dst.exists(to))) {
+    const e = new Error('目标已存在');
+    e.status = 409;
+    throw e;
+  }
+  const up = await src.get(from);
+  if (up.statusCode >= 400) {
+    up.resume();
+    throw new DavError(up.statusCode, `读取源文件失败: HTTP ${up.statusCode}`);
+  }
+  await dst.put(to, up, size ?? undefined);
+}
+
+// ---- settings ------------------------------------------------------------
+function settingsPayload(req) {
+  return {
+    settings: settings.public(),
+    runtime: {
+      ...settings.meta({
+        host: actualHost,
+        port: actualPort,
+        webdavUrl: `${req.protocol}://${req.get('host')}/dav/`,
+      }),
+      localFs: settings.desktop || isLoopbackIp(req.ip),
+    },
+    restartRequired: settings.restartRequired(),
+    nextLaunch: settings.nextLaunchRequired(),
+  };
+}
+
+app.get('/api/update/status', (req, res) => {
+  res.json(updater.status());
+});
+
+app.post('/api/update/check', (req, res) => {
+  updater.check().catch(() => {});
+  res.json({ ok: true, ...updater.status() });
+});
+
+app.get('/api/settings', (req, res) => {
+  res.json(settingsPayload(req));
+});
+
+app.patch('/api/settings', async (req, res, next) => {
+  try {
+    const out = await settings.update(req.body || {});
+    clearAuthCache();
+    res.json({ ok: true, ...out, ...settingsPayload(req) });
+  } catch (e) { next(e); }
+});
+
+app.post('/api/settings/restart', (req, res) => {
+  if (!settings.supervised) {
+    return res.status(409).json({ error: '当前进程未受桌面端托管，请手动重启服务' });
+  }
+  res.json({ ok: true });
+  setTimeout(() => {
+    if (httpServer) httpServer.close(() => process.exit(42));
+    else process.exit(42);
+  }, 250);
+});
+
+app.post('/api/settings/open', (req, res, next) => {
+  try {
+    const p = settings.openTarget(req.body?.target, req.ip);
+    res.json({ ok: true, path: p });
+  } catch (e) { next(e); }
+});
+
+// ---- error handling ------------------------------------------------------
+app.use((err, req, res, _next) => {
+  const status = err instanceof DavError ? err.status : err.status || 500;
+  if (status >= 500) console.error('[dav]', err.message);
+  res.status(status).json({ error: err.message || '服务器内部错误' });
+});
+
+// ---- static frontend -----------------------------------------------------
+app.use(express.static(path.join(__dirname, '..', 'public')));
+app.get('*', (_req, res) => res.sendFile(path.join(__dirname, '..', 'public', 'index.html')));
+
+let httpServer = null;
+httpServer = app.listen(PORT, HOST, () => {
+  const addr = httpServer.address();
+  if (addr && typeof addr === 'object') actualPort = addr.port;
+  actualHost = HOST;
+  console.log(`davx listening on http://${HOST}:${actualPort}`);
+  console.log(`embedded WebDAV: ${DAV_ROOT} -> http://${loopbackHost()}:${actualPort}/dav/ (${DAV_AUTH ? `${DAV_USER}/***` : 'no auth'})`);
+  console.log(`settings: ${settings.configPath}${settings.desktop ? ' (desktop)' : ''}`);
+});

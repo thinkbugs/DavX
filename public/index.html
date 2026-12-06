@@ -1,1 +1,365 @@
-PCFET0NUWVBFIGh0bWw+DQo8aHRtbCBsYW5nPSJ6aC1DTiI+DQo8aGVhZD4NCjxtZXRhIGNoYXJzZXQ9InV0Zi04IiAvPg0KPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIiAvPg0KPHRpdGxlPkRhdlggwrcg5paH5Lu25Lyg6L6TPC90aXRsZT4NCjxsaW5rIHJlbD0ic3R5bGVzaGVldCIgaHJlZj0iLi9zdHlsZXMuY3NzIiAvPg0KPC9oZWFkPg0KPGJvZHk+DQo8ZGl2IGNsYXNzPSJhcHAiPg0KICA8aGVhZGVyIGNsYXNzPSJ0b3BiYXIiPg0KICAgIDxoMSBjbGFzcz0iYnJhbmQiPkRhdlggPHNtYWxsPuaWh+S7tuS8oOi+kzwvc21hbGw+PC9oMT4NCiAgICA8ZGl2IGNsYXNzPSJ0b3BiYXItcmlnaHQiPg0KICAgICAgPHNwYW4gY2xhc3M9InNlcnZlci1uYW1lIiBpZD0ic2VydmVyTmFtZSI+5pyq6L+e5o6lPC9zcGFuPg0KICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuIiBpZD0iYnRuU2V0dGluZ3MiPg0KICAgICAgICA8c3ZnIHZpZXdCb3g9IjAgMCAyNCAyNCIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik0xOS4xNCAxMi45NGE3LjA3IDcuMDcgMCAwIDAgMC0xLjg4bDIuMDMtMS41OGEuNS41IDAgMCAwIC4xMi0uNjRsLTEuOTItMy4zMmEuNS41IDAgMCAwLS42MS0uMjJsLTIuMzkuOTZhNy4zIDcuMyAwIDAgMC0xLjYyLS45NGwtLjM2LTIuNTRhLjUuNSAwIDAgMC0uNS0uNDJoLTMuODRhLjUuNSAwIDAgMC0uNS40MmwtLjM2IDIuNTRhNy4zIDcuMyAwIDAgMC0xLjYyLjk0bC0yLjM5LS45NmEuNS41IDAgMCAwLS42MS4yMkwyLjcxIDguODRhLjUuNSAwIDAgMCAuMTIuNjRsMi4wMyAxLjU4YTcuMDcgNy4wNyAwIDAgMCAwIDEuODhMMi44MyAxNC41MmEuNS41IDAgMCAwLS4xMi42NGwxLjkyIDMuMzJhLjUuNSAwIDAgMCAuNjEuMjJsMi4zOS0uOTZhNy4zIDcuMyAwIDAgMCAxLjYyLjk0bC4zNiAyLjU0YS41LjUgMCAwIDAgLjUuNDJoMy44NGEuNS41IDAgMCAwIC41LS40MmwuMzYtMi41NGE3LjMgNy4zIDAgMCAwIDEuNjItLjk0bDIuMzkuOTZhLjUuNSAwIDAgMCAuNjEtLjIybDEuOTItMy4zMmEuNS41IDAgMCAwLS4xMi0uNjRaTTEyIDE1LjUyQTMuNTIgMy41MiAwIDEgMSAxNS41MiAxMiAzLjUyIDMuNTIgMCAwIDEgMTIgMTUuNTJaIi8+PC9zdmc+DQogICAgICAgIOiuvue9rg0KICAgICAgPC9idXR0b24+DQogICAgICA8YnV0dG9uIGNsYXNzPSJidG4iIGlkPSJidG5Db25uZWN0Ij7ov57mjqXov5znq688L2J1dHRvbj4NCiAgICAgIDxidXR0b24gY2xhc3M9ImJ0biIgaWQ9ImJ0blJlZnJlc2hBbGwiPg0KICAgICAgICA8c3ZnIHZpZXdCb3g9IjAgMCAyNCAyNCIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik0xNy42NSA2LjM1QTcuOTUgNy45NSAwIDAgMCAxMiA0YTggOCAwIDEgMCA3LjczIDEwaC0yLjA4QTYgNiAwIDEgMSAxMiA2YzEuNjYgMCAzLjE0LjY5IDQuMjIgMS43OEwxMyAxMWg3VjRsLTIuMzUgMi4zNXoiLz48L3N2Zz4NCiAgICAgICAg5Yi35paw55uu5b2VDQogICAgICA8L2J1dHRvbj4NCiAgICA8L2Rpdj4NCiAgPC9oZWFkZXI+DQoNCiAgPG1haW4gY2xhc3M9InBhbmVzIj4NCiAgICA8IS0tIExPQ0FMIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSAtLT4NCiAgICA8c2VjdGlvbiBjbGFzcz0icGFuZSIgaWQ9InBhbmVMb2NhbCI+DQogICAgICA8ZGl2IGNsYXNzPSJwYW5lLWhlYWQiPg0KICAgICAgICA8aDI+5pys5py6PC9oMj4NCiAgICAgICAgPGRpdiBjbGFzcz0icGFuZS10b29scyI+DQogICAgICAgICAgPGRpdiBjbGFzcz0ic2VnIiBpZD0ibG9jYWxTb3VyY2UiIGhpZGRlbj4NCiAgICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBkYXRhLXNyYz0iZnMiPuacrOacuuaWh+S7tjwvYnV0dG9uPg0KICAgICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGRhdGEtc3JjPSJub2RlIj7oioLngrnlrZjlgqg8L2J1dHRvbj4NCiAgICAgICAgICA8L2Rpdj4NCiAgICAgICAgICA8bGFiZWwgY2xhc3M9InJvbGUiIGlkPSJsb2NhbFJvbGUiPuiKgueCueWtmOWCqDwvbGFiZWw+DQogICAgICAgICAgPGlucHV0IGNsYXNzPSJmaWx0ZXIiIGlkPSJmaWx0ZXJMb2NhbCIgcGxhY2Vob2xkZXI9Iuetm+mAieWQjeensC4uLiIgLz4NCiAgICAgICAgPC9kaXY+DQogICAgICA8L2Rpdj4NCg0KICAgICAgPGRpdiBjbGFzcz0icGF0aC1yb3ciPg0KICAgICAgICA8c2VsZWN0IGNsYXNzPSJyb290cyIgaWQ9ImxvY2FsUm9vdHMiIGhpZGRlbiB0aXRsZT0i6YCJ5oup56OB55uY5oiW5L2N572uIj48L3NlbGVjdD4NCiAgICAgICAgPGJ1dHRvbiBjbGFzcz0iaWNvbi1idG4iIGlkPSJsb2NhbFVwIiB0aXRsZT0i5LiK5LiA57qnIj4NCiAgICAgICAgICA8c3ZnIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDVsNyA3aC00djdoLTZ2LTdINWw3LTd6Ii8+PC9zdmc+DQogICAgICAgIDwvYnV0dG9uPg0KICAgICAgICA8aW5wdXQgY2xhc3M9InBhdGgtaW5wdXQiIGlkPSJsb2NhbFBhdGgiIHZhbHVlPSIvIiBwbGFjZWhvbGRlcj0i6L6T5YWl6Lev5b6E77yM5oyJ5Zue6L2m5omT5byAIiAvPg0KICAgICAgICA8YnV0dG9uIGNsYXNzPSJpY29uLWJ0biIgaWQ9ImxvY2FsR28iIHRpdGxlPSLmiZPlvIDot6/lvoQiPg0KICAgICAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMTAgNEg0YTIgMiAwIDAgMC0yIDJ2MTJhMiAyIDAgMCAwIDIgMmgxNmEyIDIgMCAwIDAgMi0yVjhhMiAyIDAgMCAwLTItMmgtOGwtMi0yeiIvPjwvc3ZnPg0KICAgICAgICA8L2J1dHRvbj4NCiAgICAgIDwvZGl2Pg0KDQogICAgICA8ZGl2IGNsYXNzPSJ0YWJsZSIgaWQ9InRhYmxlTG9jYWwiPg0KICAgICAgICA8ZGl2IGNsYXNzPSJ0aGVhZCI+DQogICAgICAgICAgPHNwYW4gY2xhc3M9ImMtY2hlY2siPjxpbnB1dCB0eXBlPSJjaGVja2JveCIgaWQ9ImNoZWNrQWxsTG9jYWwiIC8+PC9zcGFuPg0KICAgICAgICAgIDxidXR0b24gY2xhc3M9ImMtbmFtZSBzb3J0YWJsZSIgZGF0YS1zb3J0PSJuYW1lIiBkYXRhLXBhbmU9ImxvY2FsIj7lkI3np7AgPGkgY2xhc3M9ImNhcmV0Ij5ePC9pPjwvYnV0dG9uPg0KICAgICAgICAgIDxidXR0b24gY2xhc3M9ImMtZGF0ZSBzb3J0YWJsZSIgZGF0YS1zb3J0PSJtdGltZSIgZGF0YS1wYW5lPSJsb2NhbCI+5L+u5pS55pel5pyfPC9idXR0b24+DQogICAgICAgICAgPGJ1dHRvbiBjbGFzcz0iYy1zaXplIHNvcnRhYmxlIiBkYXRhLXNvcnQ9InNpemUiIGRhdGEtcGFuZT0ibG9jYWwiPuWkp+WwjzwvYnV0dG9uPg0KICAgICAgICA8L2Rpdj4NCiAgICAgICAgPGRpdiBjbGFzcz0idGJvZHkiIGlkPSJib2R5TG9jYWwiIHRhYmluZGV4PSIwIj48L2Rpdj4NCiAgICAgIDwvZGl2Pg0KICAgICAgPGRpdiBjbGFzcz0icGFuZS1mb290Ij48c3BhbiBpZD0iY291bnRMb2NhbCI+MCDpobk8L3NwYW4+PHNwYW4gY2xhc3M9ImRhdi1oaW50IiBpZD0ibG9jYWxEYXZIaW50Ij48L3NwYW4+PC9kaXY+DQogICAgPC9zZWN0aW9uPg0KDQogICAgPGRpdiBjbGFzcz0idHJhbnNmZXItcmFpbCI+DQogICAgICA8ZGl2IGNsYXNzPSJyYWlsLWl0ZW0iPg0KICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9InRyYW5zZmVyLWJ0biIgaWQ9InNlbmRSaWdodCIgdGl0bGU9IuWPkemAgeWIsOi/nOerryIgYXJpYS1sYWJlbD0i5Y+R6YCB5Yiw6L+c56uvIiBkaXNhYmxlZD4NCiAgICAgICAgICA8c3ZnIHZpZXdCb3g9IjAgMCAyNCAyNCIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik0xMiA0bC0xLjQxIDEuNDFMMTYuMTcgMTFINHYyaDEyLjE3bC01LjU4IDUuNTlMMTIgMjBsOC04eiIvPjwvc3ZnPg0KICAgICAgICA8L2J1dHRvbj4NCiAgICAgICAgPHNwYW4gY2xhc3M9InJhaWwtbGFiZWwiIGlkPSJzZW5kUmlnaHRMYWJlbCI+5Y+R6YCBPC9zcGFuPg0KICAgICAgPC9kaXY+DQogICAgICA8ZGl2IGNsYXNzPSJyYWlsLWl0ZW0iPg0KICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9InRyYW5zZmVyLWJ0biIgaWQ9InNlbmRMZWZ0IiB0aXRsZT0i5LiL6L295Yiw5pys5py6IiBhcmlhLWxhYmVsPSLkuIvovb3liLDmnKzmnLoiIGRpc2FibGVkPg0KICAgICAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTEyIDIwbDEuNDEtMS40MUw3LjgzIDEzSDIwdi0ySDcuODNsNS41OC01LjU5TDEyIDRsLTggOHoiLz48L3N2Zz4NCiAgICAgICAgPC9idXR0b24+DQogICAgICAgIDxzcGFuIGNsYXNzPSJyYWlsLWxhYmVsIiBpZD0ic2VuZExlZnRMYWJlbCI+5o6l5pS2PC9zcGFuPg0KICAgICAgPC9kaXY+DQogICAgPC9kaXY+DQoNCiAgICA8IS0tIFJFTU9URSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSAtLT4NCiAgICA8c2VjdGlvbiBjbGFzcz0icGFuZSIgaWQ9InBhbmVSZW1vdGUiPg0KICAgICAgPGRpdiBjbGFzcz0icGFuZS1oZWFkIj4NCiAgICAgICAgPGgyPui/nOerrzwvaDI+DQogICAgICAgIDxkaXYgY2xhc3M9InBhbmUtdG9vbHMiPg0KICAgICAgICAgIDxkaXYgY2xhc3M9InNlZyIgaWQ9InJlbW90ZVNvdXJjZSIgaGlkZGVuPg0KICAgICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGRhdGEtc3JjPSJzdG9yZSI+6L+c56uv5a2Y5YKoPC9idXR0b24+DQogICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgZGF0YS1zcmM9ImZpbGVzIj7ov5znq6/mlofku7Y8L2J1dHRvbj4NCiAgICAgICAgICA8L2Rpdj4NCiAgICAgICAgICA8bGFiZWwgY2xhc3M9InJvbGUiIGlkPSJyZW1vdGVSb2xlIj7ov5znq6/lrZjlgqg8L2xhYmVsPg0KICAgICAgICAgIDxpbnB1dCBjbGFzcz0iZmlsdGVyIiBpZD0iZmlsdGVyUmVtb3RlIiBwbGFjZWhvbGRlcj0i562b6YCJ5ZCN56ewLi4uIiAvPg0KICAgICAgICA8L2Rpdj4NCiAgICAgIDwvZGl2Pg0KDQogICAgICA8ZGl2IGNsYXNzPSJwYXRoLXJvdyI+DQogICAgICAgIDxidXR0b24gY2xhc3M9Imljb24tYnRuIiBpZD0icmVtb3RlVXAiIHRpdGxlPSLkuIrkuIDnuqciPg0KICAgICAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMTIgNWw3IDdoLTR2N2gtNnYtN0g1bDctN3oiLz48L3N2Zz4NCiAgICAgICAgPC9idXR0b24+DQogICAgICAgIDxpbnB1dCBjbGFzcz0icGF0aC1pbnB1dCIgaWQ9InJlbW90ZVBhdGgiIHBsYWNlaG9sZGVyPSLovpPlhaXot6/lvoTvvIzmjInlm57ovabmiZPlvIAiIC8+DQogICAgICAgIDxidXR0b24gY2xhc3M9Imljb24tYnRuIiBpZD0icmVtb3RlR28iIHRpdGxlPSLmiZPlvIDot6/lvoQiPg0KICAgICAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMTAgNEg0YTIgMiAwIDAgMC0yIDJ2MTJhMiAyIDAgMCAwIDIgMmgxNmEyIDIgMCAwIDAgMi0yVjhhMiAyIDAgMCAwLTItMmgtOGwtMi0yeiIvPjwvc3ZnPg0KICAgICAgICA8L2J1dHRvbj4NCiAgICAgIDwvZGl2Pg0KDQogICAgICA8ZGl2IGNsYXNzPSJ0YWJsZSIgaWQ9InRhYmxlUmVtb3RlIj4NCiAgICAgICAgPGRpdiBjbGFzcz0idGhlYWQiPg0KICAgICAgICAgIDxzcGFuIGNsYXNzPSJjLWNoZWNrIj48aW5wdXQgdHlwZT0iY2hlY2tib3giIGlkPSJjaGVja0FsbFJlbW90ZSIgLz48L3NwYW4+DQogICAgICAgICAgPGJ1dHRvbiBjbGFzcz0iYy1uYW1lIHNvcnRhYmxlIiBkYXRhLXNvcnQ9Im5hbWUiIGRhdGEtcGFuZT0icmVtb3RlIj7lkI3np7AgPGkgY2xhc3M9ImNhcmV0Ij5ePC9pPjwvYnV0dG9uPg0KICAgICAgICAgIDxidXR0b24gY2xhc3M9ImMtZGF0ZSBzb3J0YWJsZSIgZGF0YS1zb3J0PSJtdGltZSIgZGF0YS1wYW5lPSJyZW1vdGUiPuS/ruaUueaXpeacnzwvYnV0dG9uPg0KICAgICAgICAgIDxidXR0b24gY2xhc3M9ImMtc2l6ZSBzb3J0YWJsZSIgZGF0YS1zb3J0PSJzaXplIiBkYXRhLXBhbmU9InJlbW90ZSI+5aSn5bCPPC9idXR0b24+DQogICAgICAgIDwvZGl2Pg0KICAgICAgICA8ZGl2IGNsYXNzPSJ0Ym9keSIgaWQ9ImJvZHlSZW1vdGUiIHRhYmluZGV4PSIwIj48L2Rpdj4NCiAgICAgIDwvZGl2Pg0KICAgICAgPGRpdiBjbGFzcz0icGFuZS1mb290Ij48c3BhbiBpZD0iY291bnRSZW1vdGUiPuebruW9leS4jeWPr+eUqDwvc3Bhbj48L2Rpdj4NCiAgICA8L3NlY3Rpb24+DQogIDwvbWFpbj4NCg0KICA8c2VjdGlvbiBjbGFzcz0idGFza3MiPg0KICAgIDxidXR0b24gY2xhc3M9InRhc2tzLXRvZ2dsZSIgaWQ9InRhc2tzVG9nZ2xlIiBhcmlhLWV4cGFuZGVkPSJmYWxzZSI+DQogICAgICA8c3ZnIGNsYXNzPSJjaGV2IiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGQ9Ik05IDZsNiA2LTYgNnoiLz48L3N2Zz4NCiAgICAgIOS8oOi+k+S7u+WKoQ0KICAgICAgPHNwYW4gY2xhc3M9InRhc2tzLXN1bW1hcnkiIGlkPSJ0YXNrc1N1bW1hcnkiPsK3IOaaguaXoOS7u+WKoTwvc3Bhbj4NCiAgICA8L2J1dHRvbj4NCiAgICA8ZGl2IGNsYXNzPSJ0YXNrcy1ib2R5IiBpZD0idGFza3NCb2R5Ij48L2Rpdj4NCiAgPC9zZWN0aW9uPg0KPC9kaXY+DQoNCjwhLS0gY29ubmVjdCBkaWFsb2cgLS0+DQo8ZGlhbG9nIGNsYXNzPSJkaWFsb2ciIGlkPSJkbGdDb25uZWN0Ij4NCiAgPGZvcm0gbWV0aG9kPSJkaWFsb2ciIGlkPSJjb25uZWN0Rm9ybSI+DQogICAgPGgzPui/nuaOpei/nOerryBXZWJEQVY8L2gzPg0KICAgIDxsYWJlbCBpZD0iY29ubmVjdFByZXNldFdyYXAiIGhpZGRlbj7lt7Lkv53lrZjnmoTlnLDlnYANCiAgICAgIDxzZWxlY3QgaWQ9ImNvbm5lY3RQcmVzZXQiPjwvc2VsZWN0Pg0KICAgIDwvbGFiZWw+DQogICAgPGxhYmVsPuacjeWKoeWZqOWcsOWdgA0KICAgICAgPGlucHV0IG5hbWU9ImJhc2VVcmwiIHBsYWNlaG9sZGVyPSJodHRwczovL2Rhdi5leGFtcGxlLmNvbS9yZW1vdGUucGhwL2Rhdi9maWxlcy9tZS8iIHJlcXVpcmVkIC8+DQogICAgPC9sYWJlbD4NCiAgICA8ZGl2IGNsYXNzPSJyb3cyIj4NCiAgICAgIDxsYWJlbD7nlKjmiLflkI0gPGlucHV0IG5hbWU9InVzZXJuYW1lIiBhdXRvY29tcGxldGU9InVzZXJuYW1lIiAvPjwvbGFiZWw+DQogICAgICA8bGFiZWw+5a+G56CBIDxpbnB1dCBuYW1lPSJwYXNzd29yZCIgdHlwZT0icGFzc3dvcmQiIGF1dG9jb21wbGV0ZT0iY3VycmVudC1wYXNzd29yZCIgLz48L2xhYmVsPg0KICAgIDwvZGl2Pg0KICAgIDxwIGNsYXNzPSJ0aXAiPuWPr+Whq+WPpuS4gOWPsCBEYXZYIOeahOWcsOWdgO+8jOS+i+WmgiA8Y29kZT5odHRwOi8vMTkyLjE2OC4xLjIwOjg3OTAvZGF2LzwvY29kZT7jgILlh63mja7lj6rkv53lrZjlnKjmnI3liqHnq6/lhoXlrZjkuK3vvIzkuI3kvJrlhpnov5vmtY/op4jlmajlrZjlgqjjgII8L3A+DQogICAgPGxhYmVsIGNsYXNzPSJjaGVjay1yb3ciPjxpbnB1dCB0eXBlPSJjaGVja2JveCIgaWQ9ImNvbm5lY3RSZW1lbWJlciIgLz4g6K6w5L2P5q2k5Zyw5Z2A77yI5Y+q5L+d5a2Y5Zyw5Z2A5LiO55So5oi35ZCN77yM5LiN5L+d5a2Y5a+G56CB77yJPC9sYWJlbD4NCiAgICA8bWVudT4NCiAgICAgIDxidXR0b24gdmFsdWU9ImNhbmNlbCIgY2xhc3M9ImJ0biI+5Y+W5raIPC9idXR0b24+DQogICAgICA8YnV0dG9uIHZhbHVlPSJvayIgY2xhc3M9ImJ0bi1wcmltYXJ5IiBpZD0iYnRuQ29ubmVjdFN1Ym1pdCI+6L+e5o6lPC9idXR0b24+DQogICAgPC9tZW51Pg0KICAgIDxwIGNsYXNzPSJlcnIiIGlkPSJjb25uZWN0RXJyIj48L3A+DQogIDwvZm9ybT4NCjwvZGlhbG9nPg0KDQo8IS0tIHNldHRpbmdzIGRpYWxvZyAtLT4NCjxkaWFsb2cgY2xhc3M9ImRpYWxvZyBzZXR0aW5ncyIgaWQ9ImRsZ1NldHRpbmdzIj4NCiAgPGRpdiBjbGFzcz0ic2V0dGluZ3Mtc2hlbGwiPg0KICAgIDxoZWFkZXIgY2xhc3M9InNldHRpbmdzLWhlYWQiPg0KICAgICAgPGgzPuiuvue9rjwvaDM+DQogICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9Imljb24tYnRuIiBpZD0ic2V0dGluZ3NDbG9zZSIgdGl0bGU9IuWFs+mXrSI+DQogICAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNNi40IDUgNSA2LjQgMTAuNiAxMiA1IDE3LjYgNi40IDE5bDUuNi01LjYgNS42IDUuNiAxLjQtMS40TDEzLjQgMTIgMTkgNi40IDE3LjYgNSAxMiAxMC42eiIvPjwvc3ZnPg0KICAgICAgPC9idXR0b24+DQogICAgPC9oZWFkZXI+DQogICAgPGRpdiBjbGFzcz0ic2V0dGluZ3MtbWFpbiI+DQogICAgICA8bmF2IGNsYXNzPSJzZXR0aW5ncy1uYXYiIGlkPSJzZXR0aW5nc05hdiI+DQogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBkYXRhLXNlYz0iZ2VuZXJhbCIgY2xhc3M9ImFjdGl2ZSI+5bi46KeEPC9idXR0b24+DQogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBkYXRhLXNlYz0ibmV0d29yayI+572R57uc5LiO56uv5Y+jPC9idXR0b24+DQogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBkYXRhLXNlYz0iYWNjb3VudCI+6LSm5oi3PC9idXR0b24+DQogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBkYXRhLXNlYz0ibWVtYmVycyI+5oiQ5ZGY6LSm5oi3PC9idXR0b24+DQogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBkYXRhLXNlYz0ic3RvcmFnZSI+5a2Y5YKoPC9idXR0b24+DQogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBkYXRhLXNlYz0icmVtb3RlcyI+6L+c56uv5Zyw5Z2A57C/PC9idXR0b24+DQogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBkYXRhLXNlYz0idHJhbnNmZXIiPuS8oOi+kzwvYnV0dG9uPg0KICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgZGF0YS1zZWM9ImFib3V0Ij7lhbPkuo48L2J1dHRvbj4NCiAgICAgIDwvbmF2Pg0KICAgICAgPGRpdiBjbGFzcz0ic2V0dGluZ3MtY29udGVudCI+DQogICAgICAgIDxzZWN0aW9uIGNsYXNzPSJzZXR0aW5ncy1zZWMiIGRhdGEtc2VjPSJnZW5lcmFsIj4NCiAgICAgICAgICA8aDQ+5aSW6KeCPC9oND4NCiAgICAgICAgICA8ZGl2IGNsYXNzPSJjYXJkIj4NCiAgICAgICAgICAgIDxsYWJlbCBjbGFzcz0iZmllbGQiPjxzcGFuIGNsYXNzPSJmaWVsZC1sYWJlbCI+5Li76aKYPC9zcGFuPjxzcGFuIGNsYXNzPSJmaWVsZC1jb250cm9sIj4NCiAgICAgICAgICAgICAgPHNlbGVjdCBpZD0ic2V0VGhlbWUiPg0KICAgICAgICAgICAgICAgIDxvcHRpb24gdmFsdWU9InN5c3RlbSI+6Lef6ZqP57O757ufPC9vcHRpb24+DQogICAgICAgICAgICAgICAgPG9wdGlvbiB2YWx1ZT0ibGlnaHQiPua1heiJsjwvb3B0aW9uPg0KICAgICAgICAgICAgICAgIDxvcHRpb24gdmFsdWU9ImRhcmsiPua3seiJsjwvb3B0aW9uPg0KICAgICAgICAgICAgICA8L3NlbGVjdD4NCiAgICAgICAgICAgIDwvc3Bhbj48L2xhYmVsPg0KICAgICAgICAgIDwvZGl2Pg0KICAgICAgICAgIDxoND7lkK/liqg8L2g0Pg0KICAgICAgICAgIDxkaXYgY2xhc3M9ImNhcmQgZGVza3RvcC1vbmx5Ij4NCiAgICAgICAgICAgIDxsYWJlbCBjbGFzcz0ic3dpdGNoLXJvdyI+PHNwYW4+PHN0cm9uZz7lvIDmnLroh6rlkK88L3N0cm9uZz48c21hbGw+55m75b2VIFdpbmRvd3Mg5ZCO5Zyo5omY55uY5ZCO5Y+w5ZCv5YqoIERhdlg8L3NtYWxsPjwvc3Bhbj48aW5wdXQgdHlwZT0iY2hlY2tib3giIGlkPSJzZXRBdXRvc3RhcnQiIGNsYXNzPSJzd2l0Y2giIC8+PC9sYWJlbD4NCiAgICAgICAgICAgIDxsYWJlbCBjbGFzcz0ic3dpdGNoLXJvdyI+PHNwYW4+PHN0cm9uZz7oh6rlkK/ml7bpmpDol4/liLDmiZjnm5g8L3N0cm9uZz48c21hbGw+5LuF6YCa6L+H5byA5py66Ieq5ZCv5ZCv5Yqo5pe255Sf5pWI77yb5LiN5by55Ye656qX5Y+jPC9zbWFsbD48L3NwYW4+PGlucHV0IHR5cGU9ImNoZWNrYm94IiBpZD0ic2V0U3RhcnRNaW4iIGNsYXNzPSJzd2l0Y2giIC8+PC9sYWJlbD4NCiAgICAgICAgICA8L2Rpdj4NCiAgICAgICAgICA8cCBjbGFzcz0ic2V0dGluZ3Mtbm90ZSBkZXNrdG9wLW9ubHkiPuiHquWQr+WRveS7pOS8muWGmeWFpeW9k+WJjeeUqOaIt+eahCBXaW5kb3dzIOWQr+WKqOmhueOAguWFs+mXreeql+WPo+WPquS8mumakOiXj+WIsOaJmOebmO+8jOS8oOi+k+S4jui/nOeoi+iuv+mXrue7p+e7re+8m+mAgOWHuuivt+eUqOaJmOebmOiPnOWNleOAgjwvcD4NCiAgICAgICAgICA8cCBjbGFzcz0ic2V0dGluZ3Mtbm90ZSIgaWQ9IndlYk9ubHlOb3RlIiBoaWRkZW4+5b2T5YmN5piv572R6aG16IqC54K577ya5byA5py66Ieq5ZCv44CB5omY55uY5LiO5ZCO5Y+w5bi46am7562J5qGM6Z2i6IO95Yqb5LuF5ZyoIFdpbmRvd3Mg5a6i5oi356uv5Lit5Y+v55So44CCPC9wPg0KICAgICAgICA8L3NlY3Rpb24+DQoNCiAgICAgICAgPHNlY3Rpb24gY2xhc3M9InNldHRpbmdzLXNlYyIgZGF0YS1zZWM9Im5ldHdvcmsiIGhpZGRlbj4NCiAgICAgICAgICA8aDQ+55uR5ZCsPC9oND4NCiAgICAgICAgICA8ZGl2IGNsYXNzPSJjYXJkIj4NCiAgICAgICAgICAgIDxsYWJlbCBjbGFzcz0iZmllbGQiPjxzcGFuIGNsYXNzPSJmaWVsZC1sYWJlbCI+55uR5ZCs5Zyw5Z2APC9zcGFuPjxzcGFuIGNsYXNzPSJmaWVsZC1jb250cm9sIj4NCiAgICAgICAgICAgICAgPHNlbGVjdCBpZD0ic2V0SG9zdE1vZGUiPg0KICAgICAgICAgICAgICAgIDxvcHRpb24gdmFsdWU9ImxvY2FsIj7ku4XmnKzmnLogKDEyNy4wLjAuMSk8L29wdGlvbj4NCiAgICAgICAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJsYW4iPuWxgOWfn+e9kSAoMC4wLjAuMCk8L29wdGlvbj4NCiAgICAgICAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJjdXN0b20iPuiHquWumuS5iSBJUDwvb3B0aW9uPg0KICAgICAgICAgICAgICA8L3NlbGVjdD4NCiAgICAgICAgICAgIDwvc3Bhbj48L2xhYmVsPg0KICAgICAgICAgICAgPGxhYmVsIGNsYXNzPSJmaWVsZCIgaWQ9InNldEhvc3RDdXN0b21XcmFwIiBoaWRkZW4+PHNwYW4gY2xhc3M9ImZpZWxkLWxhYmVsIj7oh6rlrprkuYkgSVA8L3NwYW4+PHNwYW4gY2xhc3M9ImZpZWxkLWNvbnRyb2wiPjxpbnB1dCBpZD0ic2V0SG9zdEN1c3RvbSIgcGxhY2Vob2xkZXI9IjE5Mi4xNjguMS4yMCIgLz48L3NwYW4+PC9sYWJlbD4NCiAgICAgICAgICAgIDxsYWJlbCBjbGFzcz0iZmllbGQiPjxzcGFuIGNsYXNzPSJmaWVsZC1sYWJlbCI+56uv5Y+jPC9zcGFuPjxzcGFuIGNsYXNzPSJmaWVsZC1jb250cm9sIj4NCiAgICAgICAgICAgICAgPHNlbGVjdCBpZD0ic2V0UG9ydE1vZGUiPjxvcHRpb24gdmFsdWU9ImF1dG8iPuiHquWKqO+8iOavj+asoeWQr+WKqOmaj+acuu+8iTwvb3B0aW9uPjxvcHRpb24gdmFsdWU9ImZpeGVkIj7lm7rlrpo8L29wdGlvbj48L3NlbGVjdD4NCiAgICAgICAgICAgICAgPGlucHV0IGlkPSJzZXRQb3J0IiB0eXBlPSJudW1iZXIiIG1pbj0iMTAyNCIgbWF4PSI2NTUzNSIgcGxhY2Vob2xkZXI9Ijg3ODciIGhpZGRlbiAvPg0KICAgICAgICAgICAgPC9zcGFuPjwvbGFiZWw+DQogICAgICAgICAgICA8ZGl2IGNsYXNzPSJydW50aW1lLWxpbmUiPuW9k+WJjei/kOihjO+8mjxzcGFuIGlkPSJzZXRSdW50aW1lQWRkciI+4oCUPC9zcGFuPjwvZGl2Pg0KICAgICAgICAgICAgPGRpdiBjbGFzcz0icnVudGltZS1saW5lIj5XZWJEQVbvvJo8c3BhbiBpZD0ic2V0UnVudGltZURhdiI+4oCUPC9zcGFuPiA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImxpbmstYnRuIiBpZD0ic2V0Q29weURhdiI+5aSN5Yi2PC9idXR0b24+PC9kaXY+DQogICAgICAgICAgPC9kaXY+DQogICAgICAgICAgPHAgY2xhc3M9InJlc3RhcnQtaGludCI+5L+u5pS555uR5ZCs5Zyw5Z2A5oiW56uv5Y+j5ZCO6ZyA6KaB6YeN5ZCv6IqC54K555Sf5pWI44CCPC9wPg0KICAgICAgICA8L3NlY3Rpb24+DQoNCiAgICAgICAgPHNlY3Rpb24gY2xhc3M9InNldHRpbmdzLXNlYyIgZGF0YS1zZWM9ImFjY291bnQiIGhpZGRlbj4NCiAgICAgICAgICA8aDQ+6IqC54K56LSm5oi3PC9oND4NCiAgICAgICAgICA8ZGl2IGNsYXNzPSJjYXJkIj4NCiAgICAgICAgICAgIDxsYWJlbCBjbGFzcz0ic3dpdGNoLXJvdyI+PHNwYW4+PHN0cm9uZz7lkK/nlKjorqTor4E8L3N0cm9uZz48c21hbGw+5YWz6Zet5ZCO5ZCM572R57uc5Lu75L2V5Lq66YO95Y+v6K+75YaZ5pys6IqC54K5PC9zbWFsbD48L3NwYW4+PGlucHV0IHR5cGU9ImNoZWNrYm94IiBpZD0ic2V0QXV0aCIgY2xhc3M9InN3aXRjaCIgLz48L2xhYmVsPg0KICAgICAgICAgICAgPGxhYmVsIGNsYXNzPSJzd2l0Y2gtcm93Ij48c3Bhbj48c3Ryb25nPuWFgeiuuOWFtuS7luiKgueCuea1j+iniOacrOacuuaWh+S7tjwvc3Ryb25nPjxzbWFsbD7lvIDlkK/lkI7vvIzmi6XmnInmnKzoioLngrnotKblj7fnmoToioLngrnlj6/pgJrov4cgL2ZpbGVzLyDmtY/op4gv6K+75YaZ5pW05Y+w55S16ISR77yI6buY6K6k5YWz6Zet77yJPC9zbWFsbD48L3NwYW4+PGlucHV0IHR5cGU9ImNoZWNrYm94IiBpZD0ic2V0UmVtb3RlRmlsZXMiIGNsYXNzPSJzd2l0Y2giIC8+PC9sYWJlbD4NCiAgICAgICAgICAgIDxsYWJlbCBjbGFzcz0iZmllbGQiPjxzcGFuIGNsYXNzPSJmaWVsZC1sYWJlbCI+55So5oi35ZCNPC9zcGFuPjxzcGFuIGNsYXNzPSJmaWVsZC1jb250cm9sIj48aW5wdXQgaWQ9InNldFVzZXIiIGF1dG9jb21wbGV0ZT0ib2ZmIiAvPjwvc3Bhbj48L2xhYmVsPg0KICAgICAgICAgICAgPGxhYmVsIGNsYXNzPSJmaWVsZCI+PHNwYW4gY2xhc3M9ImZpZWxkLWxhYmVsIj7lr4bnoIE8L3NwYW4+PHNwYW4gY2xhc3M9ImZpZWxkLWNvbnRyb2wiPjxpbnB1dCBpZD0ic2V0UGFzcyIgdHlwZT0icGFzc3dvcmQiIGF1dG9jb21wbGV0ZT0ibmV3LXBhc3N3b3JkIiBwbGFjZWhvbGRlcj0i55WZ56m66KGo56S65LiN5L+u5pS5IiAvPjwvc3Bhbj48L2xhYmVsPg0KICAgICAgICAgICAgPGxhYmVsIGNsYXNzPSJmaWVsZCI+PHNwYW4gY2xhc3M9ImZpZWxkLWxhYmVsIj7noa7orqTlr4bnoIE8L3NwYW4+PHNwYW4gY2xhc3M9ImZpZWxkLWNvbnRyb2wiPjxpbnB1dCBpZD0ic2V0UGFzczIiIHR5cGU9InBhc3N3b3JkIiBhdXRvY29tcGxldGU9Im5ldy1wYXNzd29yZCIgcGxhY2Vob2xkZXI9IuWGjeasoei+k+WFpeaWsOWvhueggSIgLz48L3NwYW4+PC9sYWJlbD4NCiAgICAgICAgICAgIDxkaXYgY2xhc3M9InJ1bnRpbWUtbGluZSI+6L+Z57uE6LSm5Y+355So5LqOIFdlYkRBViDlrqLmiLfnq6/jgIHnvZHpobXnmbvlvZXkuI7ov5znq6/oioLngrnkupLov57jgII8L2Rpdj4NCiAgICAgICAgICA8L2Rpdj4NCiAgICAgICAgICA8cCBjbGFzcz0icmVzdGFydC1oaW50Ij7kv67mlLnotKbmiLflkI7pnIDopoHph43lkK/oioLngrnnlJ/mlYjjgII8L3A+DQogICAgICAgIDwvc2VjdGlvbj4NCg0KICAgICAgICA8c2VjdGlvbiBjbGFzcz0ic2V0dGluZ3Mtc2VjIiBkYXRhLXNlYz0ibWVtYmVycyIgaGlkZGVuPg0KICAgICAgICAgIDxoND7miJDlkZjotKbmiLfkuI7nm67lvZXmnYPpmZA8L2g0Pg0KICAgICAgICAgIDxkaXYgY2xhc3M9ImNhcmQiPg0KICAgICAgICAgICAgPGRpdiBjbGFzcz0icnVudGltZS1saW5lIj7mnIDlpJogMjAg5Liq5oiQ5ZGY77yM5q+P5Liq5oiQ5ZGY5pyJ54us56uL5a+G56CB44CB5o6I5p2D55uu5b2V5LiO5Y+q6K+75byA5YWz44CCPC9kaXY+DQogICAgICAgICAgICA8ZGl2IGNsYXNzPSJydW50aW1lLWxpbmUiPuaJgOacieiAhe+8mjxzdHJvbmcgaWQ9Im1lbWJlck93bmVyIj7igJQ8L3N0cm9uZz7vvIjlrozlhajorr/pl67mlbTlj7DnlLXohJHvvIzmjqfliLblj7Dku4XmiYDmnInogIXlj6/nlKjvvInjgILmiJDlkZjlj6rog73orr/pl67lhbHkuqvlrZjlgqjkuI7kuIvmlrnmjojmnYPnmoTnm67lvZXvvIzkuI3og73ov5vlhaXorr7nva4v5o6n5Yi25Y+w44CCPC9kaXY+DQogICAgICAgICAgICA8ZGl2IGNsYXNzPSJydW50aW1lLWxpbmUiIGlkPSJtZW1iZXJFbXB0eSI+6L+Y5rKh5pyJ5oiQ5ZGY6LSm5oi344CCPC9kaXY+DQogICAgICAgICAgICA8ZGl2IGNsYXNzPSJyZW1vdGUtbGlzdCIgaWQ9Im1lbWJlckxpc3QiPjwvZGl2Pg0KICAgICAgICAgIDwvZGl2Pg0KICAgICAgICAgIDxkaXYgY2xhc3M9ImNhcmQiPg0KICAgICAgICAgICAgPGg1IGlkPSJtZW1iZXJGb3JtVGl0bGUiPua3u+WKoOaIkOWRmDwvaDU+DQogICAgICAgICAgICA8bGFiZWwgY2xhc3M9ImZpZWxkIj48c3BhbiBjbGFzcz0iZmllbGQtbGFiZWwiPueUqOaIt+WQjTwvc3Bhbj48c3BhbiBjbGFzcz0iZmllbGQtY29udHJvbCI+PGlucHV0IGlkPSJtZW1iZXJVc2VyIiBhdXRvY29tcGxldGU9Im9mZiIgcGxhY2Vob2xkZXI9IuS+i+Wmgu+8mmd1ZXN0IiAvPjwvc3Bhbj48L2xhYmVsPg0KICAgICAgICAgICAgPGxhYmVsIGNsYXNzPSJmaWVsZCI+PHNwYW4gY2xhc3M9ImZpZWxkLWxhYmVsIj7lr4bnoIE8L3NwYW4+PHNwYW4gY2xhc3M9ImZpZWxkLWNvbnRyb2wiPjxpbnB1dCBpZD0ibWVtYmVyUGFzcyIgdHlwZT0icGFzc3dvcmQiIGF1dG9jb21wbGV0ZT0ibmV3LXBhc3N3b3JkIiBwbGFjZWhvbGRlcj0i57yW6L6R5pe255WZ56m66KGo56S65LiN5L+u5pS5IiAvPjwvc3Bhbj48L2xhYmVsPg0KICAgICAgICAgICAgPGxhYmVsIGNsYXNzPSJmaWVsZCI+PHNwYW4gY2xhc3M9ImZpZWxkLWxhYmVsIj7noa7orqTlr4bnoIE8L3NwYW4+PHNwYW4gY2xhc3M9ImZpZWxkLWNvbnRyb2wiPjxpbnB1dCBpZD0ibWVtYmVyUGFzczIiIHR5cGU9InBhc3N3b3JkIiBhdXRvY29tcGxldGU9Im5ldy1wYXNzd29yZCIgcGxhY2Vob2xkZXI9IuWGjeasoei+k+WFpSIgLz48L3NwYW4+PC9sYWJlbD4NCiAgICAgICAgICAgIDxsYWJlbCBjbGFzcz0ic3dpdGNoLXJvdyI+PHNwYW4+PHN0cm9uZz7lj6ror7s8L3N0cm9uZz48c21hbGw+5Y+q6IO95rWP6KeIL+S4i+i9ve+8m+WFseS6q+WtmOWCqOS4juaOiOadg+ebruW9lemDveS4jeiDveWGmeWFpTwvc21hbGw+PC9zcGFuPjxpbnB1dCB0eXBlPSJjaGVja2JveCIgaWQ9Im1lbWJlclJlYWRvbmx5IiBjbGFzcz0ic3dpdGNoIiAvPjwvbGFiZWw+DQogICAgICAgICAgICA8ZGl2IGNsYXNzPSJydW50aW1lLWxpbmUiPuaOiOadg+ebruW9le+8iOi/nOerr+OAjOi/nOerr+aWh+S7tuOAjemHjOWPquWHuueOsOi/meS6m+ebruW9le+8ie+8mjwvZGl2Pg0KICAgICAgICAgICAgPGRpdiBjbGFzcz0icmVtb3RlLWxpc3QiIGlkPSJtZW1iZXJSb290cyI+PC9kaXY+DQogICAgICAgICAgICA8bGFiZWwgY2xhc3M9ImZpZWxkIj48c3BhbiBjbGFzcz0iZmllbGQtbGFiZWwiPuebruW9leWQjeensDwvc3Bhbj48c3BhbiBjbGFzcz0iZmllbGQtY29udHJvbCI+PGlucHV0IGlkPSJtZW1iZXJSb290TmFtZSIgcGxhY2Vob2xkZXI9IueVmeepuuWImeeUqOebruW9leWQjSIgLz48L3NwYW4+PC9sYWJlbD4NCiAgICAgICAgICAgIDxsYWJlbCBjbGFzcz0iZmllbGQiPjxzcGFuIGNsYXNzPSJmaWVsZC1sYWJlbCI+55uu5b2V6Lev5b6EPC9zcGFuPjxzcGFuIGNsYXNzPSJmaWVsZC1jb250cm9sIj48aW5wdXQgaWQ9Im1lbWJlclJvb3RQYXRoIiBwbGFjZWhvbGRlcj0i6L6T5YWl57ud5a+56Lev5b6E77yM5oiW54K55Y+z5L6n44CM6YCJ5oup4oCm44CNIiAvPjxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzcz0iYnRuIHNtIiBpZD0ibWVtYmVyUm9vdFBpY2siPumAieaLqeKApjwvYnV0dG9uPjwvc3Bhbj48L2xhYmVsPg0KICAgICAgICAgICAgPGRpdiBjbGFzcz0icnVudGltZS1saW5lIj7npLrkvovot6/lvoTvvJo8Y29kZT5EOlzotYTmlplc5YWx5LqrPC9jb2RlPu+8iOmcgOecn+WunuWtmOWcqOeahOe7neWvuei3r+W+hO+8m+WPr+ebtOaOpeeUqOOAjOmAieaLqeKApuOAjea1j+iniOacrOacuuebruW9le+8iTwvZGl2Pg0KICAgICAgICAgICAgPGRpdiBjbGFzcz0iYWN0aW9ucy1yb3ciPg0KICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImJ0biBzbSIgaWQ9Im1lbWJlclJvb3RBZGQiPua3u+WKoOebruW9lTwvYnV0dG9uPg0KICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImJ0bi1wcmltYXJ5IHNtIiBpZD0ibWVtYmVyU2F2ZSI+5Yqg5YWl5YiX6KGoPC9idXR0b24+DQogICAgICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzcz0iYnRuIHNtIiBpZD0ibWVtYmVyUmVzZXQiPua4heepujwvYnV0dG9uPg0KICAgICAgICAgICAgPC9kaXY+DQogICAgICAgICAgICA8ZGl2IGNsYXNzPSJydW50aW1lLWxpbmUiPuaIkOWRmOaUueWKqOWcqOeCueW6lemDqOOAjOS/neWtmOOAjeWQjueUn+aViO+8m+W3sui/nuaOpeeahOWvueerr+mcgOimgemHjeaWsOi/nuaOpeOAgjwvZGl2Pg0KICAgICAgICAgIDwvZGl2Pg0KICAgICAgICA8L3NlY3Rpb24+DQoNCiAgICAgICAgPHNlY3Rpb24gY2xhc3M9InNldHRpbmdzLXNlYyIgZGF0YS1zZWM9InN0b3JhZ2UiIGhpZGRlbj4NCiAgICAgICAgICA8aDQ+5pys5py65a2Y5YKoPC9oND4NCiAgICAgICAgICA8ZGl2IGNsYXNzPSJjYXJkIj4NCiAgICAgICAgICAgIDxsYWJlbCBjbGFzcz0iZmllbGQiIGlkPSJzZXRTaGFyZVdyYXAiIGhpZGRlbj48c3BhbiBjbGFzcz0iZmllbGQtbGFiZWwiPuWFseS6q+S9jee9rjwvc3Bhbj48c3BhbiBjbGFzcz0iZmllbGQtY29udHJvbCI+DQogICAgICAgICAgICAgIDxzZWxlY3QgaWQ9InNldFNoYXJlUGljayI+PG9wdGlvbiB2YWx1ZT0iIj7pgInmi6nnm5jnrKbmiJbluLjnlKjnm67lvZXigKY8L29wdGlvbj48L3NlbGVjdD4NCiAgICAgICAgICAgIDwvc3Bhbj48L2xhYmVsPg0KICAgICAgICAgICAgPGxhYmVsIGNsYXNzPSJmaWVsZCI+PHNwYW4gY2xhc3M9ImZpZWxkLWxhYmVsIj7nm67lvZU8L3NwYW4+PHNwYW4gY2xhc3M9ImZpZWxkLWNvbnRyb2wiPjxpbnB1dCBpZD0ic2V0Um9vdCIgLz48L3NwYW4+PC9sYWJlbD4NCiAgICAgICAgICAgIDxkaXYgY2xhc3M9ImFjdGlvbnMtcm93Ij4NCiAgICAgICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzPSJidG4gc20iIGlkPSJzZXRPcGVuU3RvcmUiPuaJk+W8gOebruW9lTwvYnV0dG9uPg0KICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImJ0biBzbSIgaWQ9InNldE9wZW5Db25maWciPumFjee9ruaWh+S7tjwvYnV0dG9uPg0KICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImJ0biBzbSIgaWQ9InNldE9wZW5Mb2dzIj7ml6Xlv5fnm67lvZU8L2J1dHRvbj4NCiAgICAgICAgICAgIDwvZGl2Pg0KICAgICAgICAgICAgPGRpdiBjbGFzcz0icnVudGltZS1saW5lIj7ov5nmmK/oioLngrnpgJrov4cgV2ViREFWIOWvueWkluWFseS6q+eahOWtmOWCqO+8m+W3puS+p+OAjOacrOacuuaWh+S7tuOAjea1j+iniOeahOaYr+i/kOihjCBEYXZYIOeahOi/meWPsOeUteiEke+8jOS4pOiAheS6kuS4jeW9seWTjeOAguaKiui/memHjOiuvuS4uuaVtOebmO+8iOWmgiA8Y29kZT5DOlw8L2NvZGU+77yJ5ZCO77yM6L+c56uv6IqC54K55Y+v5rWP6KeI6K+l55uY5LiL55qE5omA5pyJ55uu5b2V5LiO5paH5qGj44CCPC9kaXY+DQogICAgICAgICAgICA8ZGl2IGNsYXNzPSJydW50aW1lLWxpbmUiPuWFseS6q+iMg+WbtOi2iuWkp++8jOaLpeacieiKgueCuei0puWPt+eahOi/nOerr+WPr+ingS/lj6/lhpnnmoTlhoXlrrnotorlpJrvvIzor7fphY3lkIjlvLrlr4bnoIHmiJbku4XlnKjmnKzmnLrlm57njq/kvb/nlKjjgII8L2Rpdj4NCiAgICAgICAgICA8L2Rpdj4NCiAgICAgICAgICA8cCBjbGFzcz0icmVzdGFydC1oaW50Ij7kv67mlLnlrZjlgqjnm67lvZXlkI7pnIDopoHph43lkK/oioLngrnnlJ/mlYjvvIzlt7LmnInmlofku7bkuI3kvJrooqvov4Hnp7vjgII8L3A+DQogICAgICAgIDwvc2VjdGlvbj4NCg0KICAgICAgICA8c2VjdGlvbiBjbGFzcz0ic2V0dGluZ3Mtc2VjIiBkYXRhLXNlYz0icmVtb3RlcyIgaGlkZGVuPg0KICAgICAgICAgIDxoND7ov5znq6/lnLDlnYDnsL88L2g0Pg0KICAgICAgICAgIDxkaXYgY2xhc3M9ImNhcmQiPg0KICAgICAgICAgICAgPGRpdiBjbGFzcz0icmVtb3RlLWxpc3QiIGlkPSJyZW1vdGVMaXN0Ij48L2Rpdj4NCiAgICAgICAgICA8L2Rpdj4NCiAgICAgICAgICA8ZGl2IGNsYXNzPSJjYXJkIj4NCiAgICAgICAgICAgIDxoNSBpZD0icmVtb3RlRm9ybVRpdGxlIj7mt7vliqDov5znq688L2g1Pg0KICAgICAgICAgICAgPGxhYmVsIGNsYXNzPSJmaWVsZCI+PHNwYW4gY2xhc3M9ImZpZWxkLWxhYmVsIj7lkI3np7A8L3NwYW4+PHNwYW4gY2xhc3M9ImZpZWxkLWNvbnRyb2wiPjxpbnB1dCBpZD0icmVtb3RlTmFtZSIgcGxhY2Vob2xkZXI9IuS+i+Wmgu+8muWKnuWFrOWupOiKgueCuSIgLz48L3NwYW4+PC9sYWJlbD4NCiAgICAgICAgICAgIDxsYWJlbCBjbGFzcz0iZmllbGQiPjxzcGFuIGNsYXNzPSJmaWVsZC1sYWJlbCI+5Zyw5Z2APC9zcGFuPjxzcGFuIGNsYXNzPSJmaWVsZC1jb250cm9sIj48aW5wdXQgaWQ9InJlbW90ZVVybCIgcGxhY2Vob2xkZXI9Imh0dHA6Ly8xOTIuMTY4LjEuMjA6ODc5MC9kYXYvIiAvPjwvc3Bhbj48L2xhYmVsPg0KICAgICAgICAgICAgPGxhYmVsIGNsYXNzPSJmaWVsZCI+PHNwYW4gY2xhc3M9ImZpZWxkLWxhYmVsIj7nlKjmiLflkI08L3NwYW4+PHNwYW4gY2xhc3M9ImZpZWxkLWNvbnRyb2wiPjxpbnB1dCBpZD0icmVtb3RlVXNlciIgcGxhY2Vob2xkZXI9ImRhdngiIC8+PC9zcGFuPjwvbGFiZWw+DQogICAgICAgICAgICA8ZGl2IGNsYXNzPSJhY3Rpb25zLXJvdyI+DQogICAgICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzcz0iYnRuLXByaW1hcnkgc20iIGlkPSJyZW1vdGVBZGQiPua3u+WKoDwvYnV0dG9uPg0KICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImJ0biBzbSIgaWQ9InJlbW90ZVJlc2V0Ij7muIXnqbo8L2J1dHRvbj4NCiAgICAgICAgICAgIDwvZGl2Pg0KICAgICAgICAgICAgPGRpdiBjbGFzcz0icnVudGltZS1saW5lIj7lj6rkv53lrZjlnLDlnYDkuI7nlKjmiLflkI3vvIzkuI3kv53lrZjlr4bnoIHvvJvov57mjqXml7blho3ovpPlhaXjgILkv67mlLnlkI7ngrnlupXpg6jjgIzkv53lrZjjgI3nlJ/mlYjjgII8L2Rpdj4NCiAgICAgICAgICA8L2Rpdj4NCiAgICAgICAgPC9zZWN0aW9uPg0KDQogICAgICAgIDxzZWN0aW9uIGNsYXNzPSJzZXR0aW5ncy1zZWMiIGRhdGEtc2VjPSJ0cmFuc2ZlciIgaGlkZGVuPg0KICAgICAgICAgIDxoND7kvKDovpM8L2g0Pg0KICAgICAgICAgIDxkaXYgY2xhc3M9ImNhcmQiPg0KICAgICAgICAgICAgPGxhYmVsIGNsYXNzPSJmaWVsZCI+PHNwYW4gY2xhc3M9ImZpZWxkLWxhYmVsIj7lkIzlkI3lhrLnqoE8L3NwYW4+PHNwYW4gY2xhc3M9ImZpZWxkLWNvbnRyb2wiPg0KICAgICAgICAgICAgICA8c2VsZWN0IGlkPSJzZXRDb25mbGljdCI+DQogICAgICAgICAgICAgICAgPG9wdGlvbiB2YWx1ZT0ib3ZlcndyaXRlIj7opobnm5bnm67moIc8L29wdGlvbj4NCiAgICAgICAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJza2lwIj7ot7Pov4flt7LlrZjlnKg8L29wdGlvbj4NCiAgICAgICAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJyZW5hbWUiPuiHquWKqOmHjeWRveWQjTwvb3B0aW9uPg0KICAgICAgICAgICAgICA8L3NlbGVjdD4NCiAgICAgICAgICAgIDwvc3Bhbj48L2xhYmVsPg0KICAgICAgICAgICAgPGxhYmVsIGNsYXNzPSJmaWVsZCI+PHNwYW4gY2xhc3M9ImZpZWxkLWxhYmVsIj7lubblj5Hku7vliqE8L3NwYW4+PHNwYW4gY2xhc3M9ImZpZWxkLWNvbnRyb2wiPg0KICAgICAgICAgICAgICA8c2VsZWN0IGlkPSJzZXRDb25jdXJyZW5jeSI+PG9wdGlvbiB2YWx1ZT0iMSI+MTwvb3B0aW9uPjxvcHRpb24gdmFsdWU9IjIiPjI8L29wdGlvbj48b3B0aW9uIHZhbHVlPSIzIj4zPC9vcHRpb24+PG9wdGlvbiB2YWx1ZT0iNCI+NDwvb3B0aW9uPjwvc2VsZWN0Pg0KICAgICAgICAgICAgPC9zcGFuPjwvbGFiZWw+DQogICAgICAgICAgICA8bGFiZWwgY2xhc3M9InN3aXRjaC1yb3ciPjxzcGFuPjxzdHJvbmc+5Lyg6L6T5ZCO6Ieq5Yqo5Yi35pawPC9zdHJvbmc+PHNtYWxsPuWFs+mXreWQjumcgOimgeaJi+WKqOeCueOAjOWIt+aWsOebruW9leOAjTwvc21hbGw+PC9zcGFuPjxpbnB1dCB0eXBlPSJjaGVja2JveCIgaWQ9InNldEF1dG9SZWZyZXNoIiBjbGFzcz0ic3dpdGNoIiAvPjwvbGFiZWw+DQogICAgICAgICAgPC9kaXY+DQogICAgICAgICAgPHAgY2xhc3M9InNldHRpbmdzLW5vdGUiPuWGsueqgeetlueVpeeUseacjeWKoeerr+aJp+ihjO+8m+W5tuWPkeaVsOOAgeiHquWKqOWIt+aWsOWcqOS/neWtmOWQjueri+WNs+eUn+aViOOAgjwvcD4NCiAgICAgICAgPC9zZWN0aW9uPg0KDQogICAgICAgIDxzZWN0aW9uIGNsYXNzPSJzZXR0aW5ncy1zZWMiIGRhdGEtc2VjPSJhYm91dCIgaGlkZGVuPg0KICAgICAgICAgIDxoND7lhbPkuo48L2g0Pg0KICAgICAgICAgIDxkaXYgY2xhc3M9ImNhcmQgYWJvdXQtZ3JpZCI+DQogICAgICAgICAgICA8ZGl2PjxzcGFuPueJiOacrDwvc3Bhbj48c3Ryb25nIGlkPSJhYm91dFZlcnNpb24iPuKAlDwvc3Ryb25nPjwvZGl2Pg0KICAgICAgICAgICAgPGRpdj48c3Bhbj7ov5DooYzmqKHlvI88L3NwYW4+PHN0cm9uZyBpZD0iYWJvdXRNb2RlIj7igJQ8L3N0cm9uZz48L2Rpdj4NCiAgICAgICAgICAgIDxkaXY+PHNwYW4+5ZCO5Y+wPC9zcGFuPjxzdHJvbmc+5YWz6Zet56qX5Y+j6ZqQ6JeP5Yiw5omY55uY77yM5Lyg6L6T5LiO6L+c56iL6K6/6Zeu57un57utPC9zdHJvbmc+PC9kaXY+DQogICAgICAgICAgICA8ZGl2PjxzcGFuPui/kOihjOWcsOWdgDwvc3Bhbj48c3Ryb25nIGlkPSJhYm91dEFkZHIiPuKAlDwvc3Ryb25nPjwvZGl2Pg0KICAgICAgICAgICAgPGRpdj48c3Bhbj5XZWJEQVY8L3NwYW4+PHN0cm9uZyBpZD0iYWJvdXREYXYiPuKAlDwvc3Ryb25nPjwvZGl2Pg0KICAgICAgICAgICAgPGRpdj48c3Bhbj7phY3nva7mlofku7Y8L3NwYW4+PHN0cm9uZyBpZD0iYWJvdXRDb25maWciIGNsYXNzPSJwYXRoLXRleHQiPuKAlDwvc3Ryb25nPjwvZGl2Pg0KICAgICAgICAgICAgPGRpdj48c3Bhbj7lrZjlgqjnm67lvZU8L3NwYW4+PHN0cm9uZyBpZD0iYWJvdXRTdG9yZSIgY2xhc3M9InBhdGgtdGV4dCI+4oCUPC9zdHJvbmc+PC9kaXY+DQogICAgICAgICAgPC9kaXY+DQogICAgICAgICAgPGRpdiBjbGFzcz0iY2FyZCI+DQogICAgICAgICAgICA8ZGl2IGNsYXNzPSJ1cGRhdGUtaGVhZCI+PHN0cm9uZz7oh6rliqjmm7TmlrA8L3N0cm9uZz48c3BhbiBpZD0idXBkYXRlU3RhdGUiIGNsYXNzPSJ1cGRhdGUtc3RhdGUiPuKAlDwvc3Bhbj48L2Rpdj4NCiAgICAgICAgICAgIDxkaXYgY2xhc3M9InJ1bnRpbWUtbGluZSI+5b2T5YmN54mI5pysIDxzcGFuIGlkPSJ1cGRhdGVDdXJyZW50Ij7igJQ8L3NwYW4+IMK3IOacgOaWsOeJiOacrCA8c3BhbiBpZD0idXBkYXRlTGF0ZXN0Ij7igJQ8L3NwYW4+PC9kaXY+DQogICAgICAgICAgICA8cCBjbGFzcz0idXBkYXRlLW5vdGVzIiBpZD0idXBkYXRlTm90ZXMiPjwvcD4NCiAgICAgICAgICAgIDxkaXYgY2xhc3M9ImFjdGlvbnMtcm93Ij48YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImJ0biBzbSIgaWQ9InVwZGF0ZUNoZWNrIj7mo4Dmn6Xmm7TmlrA8L2J1dHRvbj48L2Rpdj4NCiAgICAgICAgICAgIDxkaXYgY2xhc3M9InJ1bnRpbWUtbGluZSI+5paw54mI5pys5Lya5Zyo5ZCO5Y+w6Z2Z6buY5LiL6L2977yM5LiL5qyh5ZCv5Yqo5a6i5oi356uv5pe26Ieq5Yqo5a6J6KOF44CCPC9kaXY+DQogICAgICAgICAgPC9kaXY+DQogICAgICAgIDwvc2VjdGlvbj4NCiAgICAgIDwvZGl2Pg0KICAgIDwvZGl2Pg0KICAgIDxmb290ZXIgY2xhc3M9InNldHRpbmdzLWZvb3QiPg0KICAgICAgPHNwYW4gY2xhc3M9InNldHRpbmdzLW1zZyIgaWQ9InNldHRpbmdzTXNnIj48L3NwYW4+DQogICAgICA8ZGl2IGNsYXNzPSJzZXR0aW5ncy1hY3Rpb25zIj4NCiAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzPSJidG4iIGlkPSJzZXR0aW5nc1Jlc3RhcnQiIGhpZGRlbj7nq4vljbPph43lkK88L2J1dHRvbj4NCiAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzPSJidG4iIGlkPSJzZXR0aW5nc0NhbmNlbCI+5Y+W5raIPC9idXR0b24+DQogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzcz0iYnRuLXByaW1hcnkiIGlkPSJzZXR0aW5nc1NhdmUiPuS/neWtmDwvYnV0dG9uPg0KICAgICAgPC9kaXY+DQogICAgPC9mb290ZXI+DQogIDwvZGl2Pg0KPC9kaWFsb2c+DQoNCjxkaWFsb2cgY2xhc3M9ImRpYWxvZyBwaWNrZXIiIGlkPSJkbGdGb2xkZXJQaWNrIj4NCiAgPGRpdiBjbGFzcz0icGlja2VyLXNoZWxsIj4NCiAgICA8ZGl2IGNsYXNzPSJwaWNrZXItaGVhZCI+DQogICAgICA8aDM+6YCJ5oup5o6I5p2D55uu5b2VPC9oMz4NCiAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzcz0iaWNvbi1idG4iIGlkPSJmc1BpY2tDbG9zZSIgdGl0bGU9IuWFs+mXrSI+DQogICAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNNi40IDUgNSA2LjQgMTAuNiAxMiA1IDE3LjYgNi40IDE5bDUuNi01LjYgNS42IDUuNiAxLjQtMS40TDEzLjQgMTIgMTkgNi40IDE3LjYgNSAxMiAxMC42eiIvPjwvc3ZnPg0KICAgICAgPC9idXR0b24+DQogICAgPC9kaXY+DQogICAgPGRpdiBjbGFzcz0icGlja2VyLXRvb2xzIj4NCiAgICAgIDxzZWxlY3QgaWQ9ImZzUGlja1Jvb3RzIiBjbGFzcz0icm9vdHMiPjwvc2VsZWN0Pg0KICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzPSJidG4gc20iIGlkPSJmc1BpY2tVcCI+5LiK5LiA57qnPC9idXR0b24+DQogICAgPC9kaXY+DQogICAgPGRpdiBjbGFzcz0icGlja2VyLXBhdGgiPjxpbnB1dCBpZD0iZnNQaWNrUGF0aCIgcGxhY2Vob2xkZXI9Iui+k+WFpee7neWvuei3r+W+hO+8jOaMieWbnui9puaJk+W8gCIgLz48L2Rpdj4NCiAgICA8ZGl2IGNsYXNzPSJyZW1vdGUtbGlzdCBwaWNrZXItbGlzdCIgaWQ9ImZzUGlja0xpc3QiPjwvZGl2Pg0KICAgIDxkaXYgY2xhc3M9InBpY2tlci1mb290Ij4NCiAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzcz0iYnRuLXByaW1hcnkgc20iIGlkPSJmc1BpY2tDaG9vc2UiPumAieaLqeatpOebruW9lTwvYnV0dG9uPg0KICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzPSJidG4gc20iIGlkPSJmc1BpY2tDYW5jZWwiPuWPlua2iDwvYnV0dG9uPg0KICAgIDwvZGl2Pg0KICA8L2Rpdj4NCjwvZGlhbG9nPg0KDQo8ZGl2IGNsYXNzPSJ0b2FzdCIgaWQ9InRvYXN0Ij48L2Rpdj4NCjxkaXYgY2xhc3M9InJlc3RhcnQtbWFzayIgaWQ9InJlc3RhcnRNYXNrIiBoaWRkZW4+PGRpdiBjbGFzcz0icmVzdGFydC1ib3giPjxzcGFuIGNsYXNzPSJzcGlubmVyIj48L3NwYW4+5q2j5Zyo6YeN5ZCv5a6i5oi356uv4oCmPC9kaXY+PC9kaXY+DQo8c2NyaXB0IHR5cGU9Im1vZHVsZSIgc3JjPSIuL2FwcC5qcyI+PC9zY3JpcHQ+DQo8L2JvZHk+DQo8L2h0bWw+DQo=
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DavX · 文件传输</title>
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <h1 class="brand">DavX <small>文件传输</small></h1>
+    <div class="topbar-right">
+      <span class="server-name" id="serverName">未连接</span>
+      <button class="btn" id="btnSettings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.14 12.94a7.07 7.07 0 0 0 0-1.88l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.61-.22l-2.39.96a7.3 7.3 0 0 0-1.62-.94l-.36-2.54a.5.5 0 0 0-.5-.42h-3.84a.5.5 0 0 0-.5.42l-.36 2.54a7.3 7.3 0 0 0-1.62.94l-2.39-.96a.5.5 0 0 0-.61.22L2.71 8.84a.5.5 0 0 0 .12.64l2.03 1.58a7.07 7.07 0 0 0 0 1.88L2.83 14.52a.5.5 0 0 0-.12.64l1.92 3.32a.5.5 0 0 0 .61.22l2.39-.96a7.3 7.3 0 0 0 1.62.94l.36 2.54a.5.5 0 0 0 .5.42h3.84a.5.5 0 0 0 .5-.42l.36-2.54a7.3 7.3 0 0 0 1.62-.94l2.39.96a.5.5 0 0 0 .61-.22l1.92-3.32a.5.5 0 0 0-.12-.64ZM12 15.52A3.52 3.52 0 1 1 15.52 12 3.52 3.52 0 0 1 12 15.52Z"/></svg>
+        设置
+      </button>
+      <button class="btn" id="btnConnect">连接远端</button>
+      <button class="btn" id="btnRefreshAll">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.65 6.35A7.95 7.95 0 0 0 12 4a8 8 0 1 0 7.73 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+        刷新目录
+      </button>
+    </div>
+  </header>
+
+  <main class="panes">
+    <!-- LOCAL ------------------------------------------------------------ -->
+    <section class="pane" id="paneLocal">
+      <div class="pane-head">
+        <h2>本机</h2>
+        <div class="pane-tools">
+          <div class="seg" id="localSource" hidden>
+            <button type="button" data-src="fs">本机文件</button>
+            <button type="button" data-src="node">节点存储</button>
+          </div>
+          <label class="role" id="localRole">节点存储</label>
+          <input class="filter" id="filterLocal" placeholder="筛选名称..." />
+        </div>
+      </div>
+
+      <div class="path-row">
+        <select class="roots" id="localRoots" hidden title="选择磁盘或位置"></select>
+        <button class="icon-btn" id="localUp" title="上一级">
+          <svg viewBox="0 0 24 24"><path d="M12 5l7 7h-4v7h-6v-7H5l7-7z"/></svg>
+        </button>
+        <input class="path-input" id="localPath" value="/" placeholder="输入路径，按回车打开" />
+        <button class="icon-btn" id="localGo" title="打开路径">
+          <svg viewBox="0 0 24 24"><path d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-2z"/></svg>
+        </button>
+      </div>
+
+      <div class="table" id="tableLocal">
+        <div class="thead">
+          <span class="c-check"><input type="checkbox" id="checkAllLocal" /></span>
+          <button class="c-name sortable" data-sort="name" data-pane="local">名称 <i class="caret">^</i></button>
+          <button class="c-date sortable" data-sort="mtime" data-pane="local">修改日期</button>
+          <button class="c-size sortable" data-sort="size" data-pane="local">大小</button>
+        </div>
+        <div class="tbody" id="bodyLocal" tabindex="0"></div>
+      </div>
+      <div class="pane-foot"><span id="countLocal">0 项</span><span class="dav-hint" id="localDavHint"></span></div>
+    </section>
+
+    <div class="transfer-rail">
+      <div class="rail-item">
+        <button type="button" class="transfer-btn" id="sendRight" title="发送到远端" aria-label="发送到远端" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+        </button>
+        <span class="rail-label" id="sendRightLabel">发送</span>
+      </div>
+      <div class="rail-item">
+        <button type="button" class="transfer-btn" id="sendLeft" title="下载到本机" aria-label="下载到本机" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20l1.41-1.41L7.83 13H20v-2H7.83l5.58-5.59L12 4l-8 8z"/></svg>
+        </button>
+        <span class="rail-label" id="sendLeftLabel">接收</span>
+      </div>
+    </div>
+
+    <!-- REMOTE ----------------------------------------------------------- -->
+    <section class="pane" id="paneRemote">
+      <div class="pane-head">
+        <h2>远端</h2>
+        <div class="pane-tools">
+          <div class="seg" id="remoteSource" hidden>
+            <button type="button" data-src="store">远端存储</button>
+            <button type="button" data-src="files">远端文件</button>
+          </div>
+          <label class="role" id="remoteRole">远端存储</label>
+          <input class="filter" id="filterRemote" placeholder="筛选名称..." />
+        </div>
+      </div>
+
+      <div class="path-row">
+        <button class="icon-btn" id="remoteUp" title="上一级">
+          <svg viewBox="0 0 24 24"><path d="M12 5l7 7h-4v7h-6v-7H5l7-7z"/></svg>
+        </button>
+        <input class="path-input" id="remotePath" placeholder="输入路径，按回车打开" />
+        <button class="icon-btn" id="remoteGo" title="打开路径">
+          <svg viewBox="0 0 24 24"><path d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-2z"/></svg>
+        </button>
+      </div>
+
+      <div class="table" id="tableRemote">
+        <div class="thead">
+          <span class="c-check"><input type="checkbox" id="checkAllRemote" /></span>
+          <button class="c-name sortable" data-sort="name" data-pane="remote">名称 <i class="caret">^</i></button>
+          <button class="c-date sortable" data-sort="mtime" data-pane="remote">修改日期</button>
+          <button class="c-size sortable" data-sort="size" data-pane="remote">大小</button>
+        </div>
+        <div class="tbody" id="bodyRemote" tabindex="0"></div>
+      </div>
+      <div class="pane-foot"><span id="countRemote">目录不可用</span></div>
+    </section>
+  </main>
+
+  <section class="tasks">
+    <button class="tasks-toggle" id="tasksToggle" aria-expanded="false">
+      <svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6z"/></svg>
+      传输任务
+      <span class="tasks-summary" id="tasksSummary">· 暂无任务</span>
+    </button>
+    <div class="tasks-body" id="tasksBody"></div>
+  </section>
+</div>
+
+<!-- connect dialog -->
+<dialog class="dialog" id="dlgConnect">
+  <form method="dialog" id="connectForm">
+    <h3>连接远端 WebDAV</h3>
+    <label id="connectPresetWrap" hidden>已保存的地址
+      <select id="connectPreset"></select>
+    </label>
+    <label>服务器地址
+      <input name="baseUrl" placeholder="https://dav.example.com/remote.php/dav/files/me/" required />
+    </label>
+    <div class="row2">
+      <label>用户名 <input name="username" autocomplete="username" /></label>
+      <label>密码 <input name="password" type="password" autocomplete="current-password" /></label>
+    </div>
+    <p class="tip">可填另一台 DavX 的地址，例如 <code>http://192.168.1.20:8790/dav/</code>。凭据只保存在服务端内存中，不会写进浏览器存储。</p>
+    <label class="check-row"><input type="checkbox" id="connectRemember" /> 记住此地址（只保存地址与用户名，不保存密码）</label>
+    <menu>
+      <button value="cancel" class="btn">取消</button>
+      <button value="ok" class="btn-primary" id="btnConnectSubmit">连接</button>
+    </menu>
+    <p class="err" id="connectErr"></p>
+  </form>
+</dialog>
+
+<!-- settings dialog -->
+<dialog class="dialog settings" id="dlgSettings">
+  <div class="settings-shell">
+    <header class="settings-head">
+      <h3>设置</h3>
+      <button type="button" class="icon-btn" id="settingsClose" title="关闭">
+        <svg viewBox="0 0 24 24"><path d="M6.4 5 5 6.4 10.6 12 5 17.6 6.4 19l5.6-5.6 5.6 5.6 1.4-1.4L13.4 12 19 6.4 17.6 5 12 10.6z"/></svg>
+      </button>
+    </header>
+    <div class="settings-main">
+      <nav class="settings-nav" id="settingsNav">
+        <button type="button" data-sec="general" class="active">常规</button>
+        <button type="button" data-sec="network">网络与端口</button>
+        <button type="button" data-sec="account">账户</button>
+        <button type="button" data-sec="members">成员账户</button>
+        <button type="button" data-sec="storage">存储</button>
+        <button type="button" data-sec="remotes">远端地址簿</button>
+        <button type="button" data-sec="transfer">传输</button>
+        <button type="button" data-sec="about">关于</button>
+      </nav>
+      <div class="settings-content">
+        <section class="settings-sec" data-sec="general">
+          <h4>外观</h4>
+          <div class="card">
+            <label class="field"><span class="field-label">主题</span><span class="field-control">
+              <select id="setTheme">
+                <option value="system">跟随系统</option>
+                <option value="light">浅色</option>
+                <option value="dark">深色</option>
+              </select>
+            </span></label>
+          </div>
+          <h4>启动</h4>
+          <div class="card desktop-only">
+            <label class="switch-row"><span><strong>开机自启</strong><small>登录 Windows 后在托盘后台启动 DavX</small></span><input type="checkbox" id="setAutostart" class="switch" /></label>
+            <label class="switch-row"><span><strong>自启时隐藏到托盘</strong><small>仅通过开机自启启动时生效；不弹出窗口</small></span><input type="checkbox" id="setStartMin" class="switch" /></label>
+          </div>
+          <p class="settings-note desktop-only">自启命令会写入当前用户的 Windows 启动项。关闭窗口只会隐藏到托盘，传输与远程访问继续；退出请用托盘菜单。</p>
+          <p class="settings-note" id="webOnlyNote" hidden>当前是网页节点：开机自启、托盘与后台常驻等桌面能力仅在 Windows 客户端中可用。</p>
+        </section>
+
+        <section class="settings-sec" data-sec="network" hidden>
+          <h4>监听</h4>
+          <div class="card">
+            <label class="field"><span class="field-label">监听地址</span><span class="field-control">
+              <select id="setHostMode">
+                <option value="local">仅本机 (127.0.0.1)</option>
+                <option value="lan">局域网 (0.0.0.0)</option>
+                <option value="custom">自定义 IP</option>
+              </select>
+            </span></label>
+            <label class="field" id="setHostCustomWrap" hidden><span class="field-label">自定义 IP</span><span class="field-control"><input id="setHostCustom" placeholder="192.168.1.20" /></span></label>
+            <label class="field"><span class="field-label">端口</span><span class="field-control">
+              <select id="setPortMode"><option value="auto">自动（每次启动随机）</option><option value="fixed">固定</option></select>
+              <input id="setPort" type="number" min="1024" max="65535" placeholder="8787" hidden />
+            </span></label>
+            <div class="runtime-line">当前运行：<span id="setRuntimeAddr">—</span></div>
+            <div class="runtime-line">WebDAV：<span id="setRuntimeDav">—</span> <button type="button" class="link-btn" id="setCopyDav">复制</button></div>
+          </div>
+          <p class="restart-hint">修改监听地址或端口后需要重启节点生效。</p>
+        </section>
+
+        <section class="settings-sec" data-sec="account" hidden>
+          <h4>节点账户</h4>
+          <div class="card">
+            <label class="switch-row"><span><strong>启用认证</strong><small>关闭后同网络任何人都可读写本节点</small></span><input type="checkbox" id="setAuth" class="switch" /></label>
+            <label class="switch-row"><span><strong>允许其他节点浏览本机文件</strong><small>开启后，拥有本节点账号的节点可通过 /files/ 浏览/读写整台电脑（默认关闭）</small></span><input type="checkbox" id="setRemoteFiles" class="switch" /></label>
+            <label class="field"><span class="field-label">用户名</span><span class="field-control"><input id="setUser" autocomplete="off" /></span></label>
+            <label class="field"><span class="field-label">密码</span><span class="field-control"><input id="setPass" type="password" autocomplete="new-password" placeholder="留空表示不修改" /></span></label>
+            <label class="field"><span class="field-label">确认密码</span><span class="field-control"><input id="setPass2" type="password" autocomplete="new-password" placeholder="再次输入新密码" /></span></label>
+            <div class="runtime-line">这组账号用于 WebDAV 客户端、网页登录与远端节点互连。</div>
+          </div>
+          <p class="restart-hint">修改账户后需要重启节点生效。</p>
+        </section>
+
+        <section class="settings-sec" data-sec="members" hidden>
+          <h4>成员账户与目录权限</h4>
+          <div class="card">
+            <div class="runtime-line">最多 20 个成员，每个成员有独立密码、授权目录与只读开关。</div>
+            <div class="runtime-line">所有者：<strong id="memberOwner">—</strong>（完全访问整台电脑，控制台仅所有者可用）。成员只能访问共享存储与下方授权的目录，不能进入设置/控制台。</div>
+            <div class="runtime-line" id="memberEmpty">还没有成员账户。</div>
+            <div class="remote-list" id="memberList"></div>
+          </div>
+          <div class="card">
+            <h5 id="memberFormTitle">添加成员</h5>
+            <label class="field"><span class="field-label">用户名</span><span class="field-control"><input id="memberUser" autocomplete="off" placeholder="例如：guest" /></span></label>
+            <label class="field"><span class="field-label">密码</span><span class="field-control"><input id="memberPass" type="password" autocomplete="new-password" placeholder="编辑时留空表示不修改" /></span></label>
+            <label class="field"><span class="field-label">确认密码</span><span class="field-control"><input id="memberPass2" type="password" autocomplete="new-password" placeholder="再次输入" /></span></label>
+            <label class="switch-row"><span><strong>只读</strong><small>只能浏览/下载；共享存储与授权目录都不能写入</small></span><input type="checkbox" id="memberReadonly" class="switch" /></label>
+            <div class="runtime-line">授权目录（远端「远端文件」里只出现这些目录）：</div>
+            <div class="remote-list" id="memberRoots"></div>
+            <label class="field"><span class="field-label">目录名称</span><span class="field-control"><input id="memberRootName" placeholder="留空则用目录名" /></span></label>
+            <label class="field"><span class="field-label">目录路径</span><span class="field-control"><input id="memberRootPath" placeholder="输入绝对路径，或点右侧「选择…」" /><button type="button" class="btn sm" id="memberRootPick">选择…</button></span></label>
+            <div class="runtime-line">示例路径：<code>D:\资料\共享</code>（需真实存在的绝对路径；可直接用「选择…」浏览本机目录）</div>
+            <div class="actions-row">
+              <button type="button" class="btn sm" id="memberRootAdd">添加目录</button>
+              <button type="button" class="btn-primary sm" id="memberSave">加入列表</button>
+              <button type="button" class="btn sm" id="memberReset">清空</button>
+            </div>
+            <div class="runtime-line">成员改动在点底部「保存」后生效；已连接的对端需要重新连接。</div>
+          </div>
+        </section>
+
+        <section class="settings-sec" data-sec="storage" hidden>
+          <h4>本机存储</h4>
+          <div class="card">
+            <label class="field" id="setShareWrap" hidden><span class="field-label">共享位置</span><span class="field-control">
+              <select id="setSharePick"><option value="">选择盘符或常用目录…</option></select>
+            </span></label>
+            <label class="field"><span class="field-label">目录</span><span class="field-control"><input id="setRoot" /></span></label>
+            <div class="actions-row">
+              <button type="button" class="btn sm" id="setOpenStore">打开目录</button>
+              <button type="button" class="btn sm" id="setOpenConfig">配置文件</button>
+              <button type="button" class="btn sm" id="setOpenLogs">日志目录</button>
+            </div>
+            <div class="runtime-line">这是节点通过 WebDAV 对外共享的存储；左侧「本机文件」浏览的是运行 DavX 的这台电脑，两者互不影响。把这里设为整盘（如 <code>C:\</code>）后，远端节点可浏览该盘下的所有目录与文档。</div>
+            <div class="runtime-line">共享范围越大，拥有节点账号的远端可见/可写的内容越多，请配合强密码或仅在本机回环使用。</div>
+          </div>
+          <p class="restart-hint">修改存储目录后需要重启节点生效，已有文件不会被迁移。</p>
+        </section>
+
+        <section class="settings-sec" data-sec="remotes" hidden>
+          <h4>远端地址簿</h4>
+          <div class="card">
+            <div class="remote-list" id="remoteList"></div>
+          </div>
+          <div class="card">
+            <h5 id="remoteFormTitle">添加远端</h5>
+            <label class="field"><span class="field-label">名称</span><span class="field-control"><input id="remoteName" placeholder="例如：办公室节点" /></span></label>
+            <label class="field"><span class="field-label">地址</span><span class="field-control"><input id="remoteUrl" placeholder="http://192.168.1.20:8790/dav/" /></span></label>
+            <label class="field"><span class="field-label">用户名</span><span class="field-control"><input id="remoteUser" placeholder="davx" /></span></label>
+            <div class="actions-row">
+              <button type="button" class="btn-primary sm" id="remoteAdd">添加</button>
+              <button type="button" class="btn sm" id="remoteReset">清空</button>
+            </div>
+            <div class="runtime-line">只保存地址与用户名，不保存密码；连接时再输入。修改后点底部「保存」生效。</div>
+          </div>
+        </section>
+
+        <section class="settings-sec" data-sec="transfer" hidden>
+          <h4>传输</h4>
+          <div class="card">
+            <label class="field"><span class="field-label">同名冲突</span><span class="field-control">
+              <select id="setConflict">
+                <option value="overwrite">覆盖目标</option>
+                <option value="skip">跳过已存在</option>
+                <option value="rename">自动重命名</option>
+              </select>
+            </span></label>
+            <label class="field"><span class="field-label">并发任务</span><span class="field-control">
+              <select id="setConcurrency"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select>
+            </span></label>
+            <label class="switch-row"><span><strong>传输后自动刷新</strong><small>关闭后需要手动点「刷新目录」</small></span><input type="checkbox" id="setAutoRefresh" class="switch" /></label>
+          </div>
+          <p class="settings-note">冲突策略由服务端执行；并发数、自动刷新在保存后立即生效。</p>
+        </section>
+
+        <section class="settings-sec" data-sec="about" hidden>
+          <h4>关于</h4>
+          <div class="card about-grid">
+            <div><span>版本</span><strong id="aboutVersion">—</strong></div>
+            <div><span>运行模式</span><strong id="aboutMode">—</strong></div>
+            <div><span>后台</span><strong>关闭窗口隐藏到托盘，传输与远程访问继续</strong></div>
+            <div><span>运行地址</span><strong id="aboutAddr">—</strong></div>
+            <div><span>WebDAV</span><strong id="aboutDav">—</strong></div>
+            <div><span>配置文件</span><strong id="aboutConfig" class="path-text">—</strong></div>
+            <div><span>存储目录</span><strong id="aboutStore" class="path-text">—</strong></div>
+          </div>
+          <div class="card">
+            <div class="update-head"><strong>自动更新</strong><span id="updateState" class="update-state">—</span></div>
+            <div class="runtime-line">当前版本 <span id="updateCurrent">—</span> · 最新版本 <span id="updateLatest">—</span></div>
+            <p class="update-notes" id="updateNotes"></p>
+            <div class="actions-row"><button type="button" class="btn sm" id="updateCheck">检查更新</button></div>
+            <div class="runtime-line">新版本会在后台静默下载，下次启动客户端时自动安装。</div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <footer class="settings-foot">
+      <span class="settings-msg" id="settingsMsg"></span>
+      <div class="settings-actions">
+        <button type="button" class="btn" id="settingsRestart" hidden>立即重启</button>
+        <button type="button" class="btn" id="settingsCancel">取消</button>
+        <button type="button" class="btn-primary" id="settingsSave">保存</button>
+      </div>
+    </footer>
+  </div>
+</dialog>
+
+<dialog class="dialog picker" id="dlgFolderPick">
+  <div class="picker-shell">
+    <div class="picker-head">
+      <h3>选择授权目录</h3>
+      <button type="button" class="icon-btn" id="fsPickClose" title="关闭">
+        <svg viewBox="0 0 24 24"><path d="M6.4 5 5 6.4 10.6 12 5 17.6 6.4 19l5.6-5.6 5.6 5.6 1.4-1.4L13.4 12 19 6.4 17.6 5 12 10.6z"/></svg>
+      </button>
+    </div>
+    <div class="picker-tools">
+      <select id="fsPickRoots" class="roots"></select>
+      <button type="button" class="btn sm" id="fsPickUp">上一级</button>
+    </div>
+    <div class="picker-path"><input id="fsPickPath" placeholder="输入绝对路径，按回车打开" /></div>
+    <div class="remote-list picker-list" id="fsPickList"></div>
+    <div class="picker-foot">
+      <button type="button" class="btn-primary sm" id="fsPickChoose">选择此目录</button>
+      <button type="button" class="btn sm" id="fsPickCancel">取消</button>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast"></div>
+<div class="restart-mask" id="restartMask" hidden><div class="restart-box"><span class="spinner"></span>正在重启客户端…</div></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

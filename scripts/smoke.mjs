@@ -1,1 +1,214 @@
-Ly8gQ3Jvc3MtcGxhdGZvcm0gQVBJIHNtb2tlIHRlc3QgKFdpbmRvd3MvTGludXgvbWFjT1MpLgovLyBVc2FnZTogbm9kZSBzY3JpcHRzL3Ntb2tlLm1qcyAgIChuZWVkcyBtb2NrICsgYXBwIHJ1bm5pbmcpCmNvbnN0IEIgPSBwcm9jZXNzLmVudi5EQVZYX0JBU0UgfHwgYGh0dHA6Ly8xMjcuMC4wLjE6JHtwcm9jZXNzLmVudi5QT1JUIHx8IDg3ODd9YDsKY29uc3QgREFWID0gcHJvY2Vzcy5lbnYuTU9DS19EQVYgfHwgJ2h0dHA6Ly8xMjcuMC4wLjE6OTk5OS8nOwpjb25zdCBBVVRIID0gJ0Jhc2ljICcgKyBCdWZmZXIuZnJvbShgJHtwcm9jZXNzLmVudi5EQVZYX1VTRVIgfHwgJ2RhdngnfToke3Byb2Nlc3MuZW52LkRBVlhfUEFTUyB8fCAnZGF2eCd9YCkudG9TdHJpbmcoJ2Jhc2U2NCcpOwpjb25zdCByYXdGZXRjaCA9IGdsb2JhbFRoaXMuZmV0Y2g7Cmdsb2JhbFRoaXMuZmV0Y2ggPSAodXJsLCBvcHRzID0ge30pID0+IHJhd0ZldGNoKHVybCwgeyAuLi5vcHRzLCBoZWFkZXJzOiB7IC4uLihvcHRzLmhlYWRlcnMgfHwge30pLCBBdXRob3JpemF0aW9uOiBBVVRIIH0gfSk7CmNvbnN0IFRBRyA9IGBzbW9rZS0ke0RhdGUubm93KCkudG9TdHJpbmcoMzYpfWA7CmNvbnN0IHJlc3VsdHMgPSBbXTsKbGV0IHNpZCA9ICcnOwoKZnVuY3Rpb24gb2sobmFtZSwgY29uZCwgZGV0YWlsID0gJycpIHsKICByZXN1bHRzLnB1c2goeyBuYW1lLCBwYXNzOiAhIWNvbmQsIGRldGFpbCB9KTsKICBpZiAoIWNvbmQpIGNvbnNvbGUubG9nKGBGQUlMICAke25hbWV9ICAke2RldGFpbH1gKTsKfQoKYXN5bmMgZnVuY3Rpb24gY2FsbChwYXRoLCB7IG1ldGhvZCA9ICdHRVQnLCBib2R5LCBzZXNzaW9uID0gc2lkLCByYXcgPSBmYWxzZSB9ID0ge30pIHsKICBjb25zdCBoZWFkZXJzID0ge307CiAgaWYgKHNlc3Npb24pIGhlYWRlcnNbJ3gtZGF2LXNlc3Npb24nXSA9IHNlc3Npb247CiAgbGV0IHBheWxvYWQ7CiAgaWYgKGJvZHkgIT09IHVuZGVmaW5lZCkgewogICAgaGVhZGVyc1snQ29udGVudC1UeXBlJ10gPSAnYXBwbGljYXRpb24vanNvbic7CiAgICBwYXlsb2FkID0gSlNPTi5zdHJpbmdpZnkoYm9keSk7CiAgfQogIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKEIgKyBwYXRoLCB7IG1ldGhvZCwgaGVhZGVycywgYm9keTogcGF5bG9hZCB9KTsKICBpZiAocmF3KSByZXR1cm4gcmVzOwogIGNvbnN0IGN0ID0gcmVzLmhlYWRlcnMuZ2V0KCdjb250ZW50LXR5cGUnKSB8fCAnJzsKICBjb25zdCBkYXRhID0gY3QuaW5jbHVkZXMoJ2pzb24nKSA/IGF3YWl0IHJlcy5qc29uKCkgOiBhd2FpdCByZXMudGV4dCgpOwogIHJldHVybiB7IHN0YXR1czogcmVzLnN0YXR1cywgaGVhZGVyczogcmVzLmhlYWRlcnMsIGRhdGEgfTsKfQoKYXN5bmMgZnVuY3Rpb24gY29ubmVjdChiYXNlVXJsID0gREFWLCBwYXNzd29yZCA9ICdkZW1vJykgewogIHJldHVybiBjYWxsKCcvYXBpL2Nvbm5lY3QnLCB7IG1ldGhvZDogJ1BPU1QnLCBzZXNzaW9uOiBudWxsLCBib2R5OiB7IGJhc2VVcmwsIHVzZXJuYW1lOiAnZGVtbycsIHBhc3N3b3JkIH0gfSk7Cn0KCmZ1bmN0aW9uIHppcE5hbWVzKGJ1ZikgewogIGNvbnN0IGVvY2QgPSBidWYubGFzdEluZGV4T2YoQnVmZmVyLmZyb20oWzB4NTAsIDB4NGIsIDB4MDUsIDB4MDZdKSk7CiAgaWYgKGVvY2QgPCAwKSByZXR1cm4gbnVsbDsKICBjb25zdCBjb3VudCA9IGJ1Zi5yZWFkVUludDE2TEUoZW9jZCArIDEwKTsKICBsZXQgb2ZmID0gYnVmLnJlYWRVSW50MzJMRShlb2NkICsgMTYpOwogIGNvbnN0IG5hbWVzID0gW107CiAgZm9yIChsZXQgaSA9IDA7IGkgPCBjb3VudDsgaSsrKSB7CiAgICBpZiAoYnVmLnJlYWRVSW50MzJMRShvZmYpICE9PSAweDAyMDE0YjUwKSByZXR1cm4gbnVsbDsKICAgIGNvbnN0IG5hbWVMZW4gPSBidWYucmVhZFVJbnQxNkxFKG9mZiArIDI4KTsKICAgIG5hbWVzLnB1c2goYnVmLnN1YmFycmF5KG9mZiArIDQ2LCBvZmYgKyA0NiArIG5hbWVMZW4pLnRvU3RyaW5nKCd1dGY4JykpOwogICAgb2ZmICs9IDQ2ICsgbmFtZUxlbiArIGJ1Zi5yZWFkVUludDE2TEUob2ZmICsgMzApICsgYnVmLnJlYWRVSW50MTZMRShvZmYgKyAzMik7CiAgfQogIHJldHVybiBuYW1lczsKfQoKLy8gMS4gY29ubmVjdApjb25zdCBjID0gYXdhaXQgY29ubmVjdCgpOwpzaWQgPSBjLmRhdGE/LnNlc3Npb247Cm9rKCdjb25uZWN0IHJldHVybnMgc2Vzc2lvbicsIGMuc3RhdHVzID09PSAyMDAgJiYgISFzaWQsIEpTT04uc3RyaW5naWZ5KGMuZGF0YSkpOwpvaygnY29ubmVjdCByb290IGxpc3RpbmcnLCBjLmRhdGE/LnJvb3Q/LmV4aXN0cyA9PT0gdHJ1ZSwgSlNPTi5zdHJpbmdpZnkoYy5kYXRhPy5yb290KSk7CgovLyAyLiBhdXRoIGVycm9ycwpjb25zdCBiYWQgPSBhd2FpdCBjb25uZWN0KERBViwgJ3dyb25nJyk7Cm9rKCd3cm9uZyBwYXNzd29yZCAtPiA0MDEnLCBiYWQuc3RhdHVzID09PSA0MDEsIGBnb3QgJHtiYWQuc3RhdHVzfWApOwpjb25zdCBub1Nlc3MgPSBhd2FpdCBjYWxsKCcvYXBpL2xpc3Q/cGF0aD0vJywgeyBzZXNzaW9uOiAnJyB9KTsKb2soJ25vIHNlc3Npb24gLT4gNDAxJywgbm9TZXNzLnN0YXR1cyA9PT0gNDAxLCBgZ290ICR7bm9TZXNzLnN0YXR1c31gKTsKY29uc3QgbWlzc2luZ0Jhc2UgPSBhd2FpdCBjb25uZWN0KERBVi5yZXBsYWNlKC9cLyQvLCAnL25vLXN1Y2gtYmFzZS8nKSk7Cm9rKCdtaXNzaW5nIGJhc2UgcGF0aCAtPiA0MDQnLCBtaXNzaW5nQmFzZS5zdGF0dXMgPT09IDQwNCwgYGdvdCAke21pc3NpbmdCYXNlLnN0YXR1c31gKTsKCi8vIDMuIGxpc3RpbmcgKyBudW1lcmljIGRpc3BsYXluYW1lIGtlcHQgYXMgc3RyaW5nCmNvbnN0IHJvb3QgPSBhd2FpdCBjYWxsKCcvYXBpL2xpc3Q/cGF0aD0vJyk7CmNvbnN0IG5hbWVzID0gKHJvb3QuZGF0YT8uaXRlbXMgfHwgW10pLm1hcCgoaSkgPT4gaS5uYW1lKTsKb2soJ3Jvb3QgaGFzIGRvY3MgKyBub3Rlcy50eHQnLCBuYW1lcy5pbmNsdWRlcygnZG9jcycpICYmIG5hbWVzLmluY2x1ZGVzKCdub3Rlcy50eHQnKSwgSlNPTi5zdHJpbmdpZnkobmFtZXMpKTsKY29uc3QgZG9jcyA9IGF3YWl0IGNhbGwoJy9hcGkvbGlzdD9wYXRoPS9kb2NzJyk7CmNvbnN0IHkyMDI2ID0gKGRvY3MuZGF0YT8uaXRlbXMgfHwgW10pLmZpbmQoKGkpID0+IGkubmFtZSA9PT0gJzIwMjYnKTsKb2soJ251bWVyaWMgZGlyIG5hbWUgc3RheXMgc3RyaW5nICIyMDI2IicsIHkyMDI2Py5uYW1lID09PSAnMjAyNicgJiYgeTIwMjY/LmlzRGlyID09PSB0cnVlLCBKU09OLnN0cmluZ2lmeShkb2NzLmRhdGE/Lml0ZW1zKSk7CgovLyA0LiB0cmF2ZXJzYWwgcmVqZWN0ZWQKY29uc3QgdHJhdiA9IGF3YWl0IGNhbGwoJy9hcGkvbGlzdD9wYXRoPS8uLi8uLi9ldGMvcGFzc3dkJyk7Cm9rKCd0cmF2ZXJzYWwgcmVmdXNlZCcsIHRyYXYuc3RhdHVzID09PSA0MDQsIGBnb3QgJHt0cmF2LnN0YXR1c31gKTsKCi8vIDUuIG1rZGlyIC8gbWtkaXJwCmNvbnN0IG1rID0gYXdhaXQgY2FsbCgnL2FwaS9ta2RpcicsIHsgbWV0aG9kOiAnUE9TVCcsIGJvZHk6IHsgcGF0aDogJy8nLCBuYW1lOiBgJHtUQUd9LWRpcmAgfSB9KTsKb2soJ21rZGlyJywgbWsuc3RhdHVzID09PSAyMDAgJiYgbWsuZGF0YS5vaywgSlNPTi5zdHJpbmdpZnkobWsuZGF0YSkpOwpjb25zdCBta3AgPSBhd2FpdCBjYWxsKCcvYXBpL21rZGlycCcsIHsgbWV0aG9kOiAnUE9TVCcsIGJvZHk6IHsgcGF0aDogYC8ke1RBR30tdHJlZS9hL2JgIH0gfSk7CmNvbnN0IGFmdGVyTWtwID0gYXdhaXQgY2FsbCgnL2FwaS9saXN0P3BhdGg9LycpOwpvaygnbWtkaXJwIGNyZWF0ZXMgbmVzdGVkIGRpcicsIG1rcC5zdGF0dXMgPT09IDIwMCAmJiAoYWZ0ZXJNa3AuZGF0YS5pdGVtcyB8fCBbXSkuc29tZSgoaSkgPT4gaS5uYW1lID09PSBgJHtUQUd9LXRyZWVgKSwgSlNPTi5zdHJpbmdpZnkobWtwLmRhdGEpKTsKCi8vIDYuIHVwbG9hZCBVVEYtOCBuYW1lICsgcm91bmQtdHJpcApjb25zdCB1dGY4TmFtZSA9IGAke1RBR30t5rWL6K+VLeaWh+S7ti50eHRgOwpjb25zdCB1dGY4Qm9keSA9ICfkvaDlpb0gV2ViREFWIOS4reaWh+WGheWuuVxuJzsKY29uc3QgcHV0MSA9IGF3YWl0IGZldGNoKGAke0J9L2FwaS91cGxvYWQ/ZGlyPS8mbmFtZT0ke2VuY29kZVVSSUNvbXBvbmVudCh1dGY4TmFtZSl9YCwgewogIG1ldGhvZDogJ1BVVCcsIGhlYWRlcnM6IHsgJ3gtZGF2LXNlc3Npb24nOiBzaWQgfSwgYm9keTogdXRmOEJvZHksCn0pOwpvaygndXBsb2FkIFVURi04IGZpbGVuYW1lJywgcHV0MS5zdGF0dXMgPT09IDIwMCwgYGdvdCAke3B1dDEuc3RhdHVzfWApOwpjb25zdCBkbDEgPSBhd2FpdCBmZXRjaChgJHtCfS9hcGkvZG93bmxvYWQ/cGF0aD0ke2VuY29kZVVSSUNvbXBvbmVudCgnLycgKyB1dGY4TmFtZSl9YCwgeyBoZWFkZXJzOiB7ICd4LWRhdi1zZXNzaW9uJzogc2lkIH0gfSk7CmNvbnN0IGRsMVRleHQgPSBhd2FpdCBkbDEudGV4dCgpOwpvaygnZG93bmxvYWQgcm91bmQtdHJpcCBjb250ZW50JywgZGwxLnN0YXR1cyA9PT0gMjAwICYmIGRsMVRleHQgPT09IHV0ZjhCb2R5LCBgJHtkbDEuc3RhdHVzfSAke0pTT04uc3RyaW5naWZ5KGRsMVRleHQpfWApOwoKLy8gNy4gMyBNQiBiaW5hcnkgdXBsb2FkIGtlZXBzIHNpemUKY29uc3QgYmlnID0gQnVmZmVyLmFsbG9jKDMgKiAxMDI0ICogMTAyNCwgNyk7CmNvbnN0IGJpZ05hbWUgPSBgJHtUQUd9LWJpZy5iaW5gOwpjb25zdCBwdXRCaWcgPSBhd2FpdCBmZXRjaChgJHtCfS9hcGkvdXBsb2FkP2Rpcj0vJm5hbWU9JHtlbmNvZGVVUklDb21wb25lbnQoYmlnTmFtZSl9YCwgewogIG1ldGhvZDogJ1BVVCcsIGhlYWRlcnM6IHsgJ3gtZGF2LXNlc3Npb24nOiBzaWQgfSwgYm9keTogYmlnLAp9KTsKY29uc3QgYmlnTGlzdCA9IGF3YWl0IGNhbGwoJy9hcGkvbGlzdD9wYXRoPS8nKTsKY29uc3QgYmlnRW50cnkgPSAoYmlnTGlzdC5kYXRhLml0ZW1zIHx8IFtdKS5maW5kKChpKSA9PiBpLm5hbWUgPT09IGJpZ05hbWUpOwpvaygnM01CIHVwbG9hZCBzaXplIG1hdGNoZXMnLCBwdXRCaWcuc3RhdHVzID09PSAyMDAgJiYgYmlnRW50cnk/LnNpemUgPT09IGJpZy5sZW5ndGgsIGAke3B1dEJpZy5zdGF0dXN9IHNpemU9JHtiaWdFbnRyeT8uc2l6ZX1gKTsKCi8vIDguIGZvbGRlciBkb3dubG9hZCA9IHppcCB3aXRoIFVURi04IG5hbWVzCmNvbnN0IHppcFBhdGggPSBgLyR7VEFHfS16aXBgOwphd2FpdCBjYWxsKCcvYXBpL21rZGlyJywgeyBtZXRob2Q6ICdQT1NUJywgYm9keTogeyBwYXRoOiAnLycsIG5hbWU6IGAke1RBR30temlwYCB9IH0pOwphd2FpdCBmZXRjaChgJHtCfS9hcGkvdXBsb2FkP2Rpcj0ke2VuY29kZVVSSUNvbXBvbmVudCh6aXBQYXRoKX0mbmFtZT0ke2VuY29kZVVSSUNvbXBvbmVudCgn5a2Q55uu5b2V6K+05piOLnR4dCcpfWAsIHsKICBtZXRob2Q6ICdQVVQnLCBoZWFkZXJzOiB7ICd4LWRhdi1zZXNzaW9uJzogc2lkIH0sIGJvZHk6ICd6aXAgY29udGVudFxuJywKfSk7CmNvbnN0IHppcFJlcyA9IGF3YWl0IGZldGNoKGAke0J9L2FwaS9kb3dubG9hZD9wYXRoPSR7ZW5jb2RlVVJJQ29tcG9uZW50KHppcFBhdGgpfWAsIHsgaGVhZGVyczogeyAneC1kYXYtc2Vzc2lvbic6IHNpZCB9IH0pOwpjb25zdCB6aXBCdWYgPSBCdWZmZXIuZnJvbShhd2FpdCB6aXBSZXMuYXJyYXlCdWZmZXIoKSk7CmNvbnN0IHpOYW1lcyA9IHppcE5hbWVzKHppcEJ1Zik7Cm9rKCdmb2xkZXIgZG93bmxvYWQgaXMgYSB6aXAnLCB6aXBSZXMuc3RhdHVzID09PSAyMDAgJiYgemlwQnVmLnN1YmFycmF5KDAsIDIpLnRvU3RyaW5nKCkgPT09ICdQSycsIGBzdGF0dXM9JHt6aXBSZXMuc3RhdHVzfSBieXRlcz0ke3ppcEJ1Zi5sZW5ndGh9YCk7Cm9rKCd6aXAga2VlcHMgVVRGLTggZW50cnkgbmFtZScsIEFycmF5LmlzQXJyYXkoek5hbWVzKSAmJiB6TmFtZXMuaW5jbHVkZXMoJ+WtkOebruW9leivtOaYji50eHQnKSwgSlNPTi5zdHJpbmdpZnkoek5hbWVzKSk7Cm9rKCd6aXAgc2VuZHMgZG93bmxvYWQgaGVhZGVycycsIC9hcHBsaWNhdGlvblwvemlwLy50ZXN0KHppcFJlcy5oZWFkZXJzLmdldCgnY29udGVudC10eXBlJykgfHwgJycpICYmIC9hdHRhY2htZW50Ly50ZXN0KHppcFJlcy5oZWFkZXJzLmdldCgnY29udGVudC1kaXNwb3NpdGlvbicpIHx8ICcnKSwgemlwUmVzLmhlYWRlcnMuZ2V0KCdjb250ZW50LWRpc3Bvc2l0aW9uJykpOwoKLy8gOS4gcHJldmlldyBoYXJkZW5pbmcKY29uc3QgaHRtbE5hbWUgPSBgJHtUQUd9LWV2aWwuaHRtbGA7CmF3YWl0IGZldGNoKGAke0J9L2FwaS91cGxvYWQ/ZGlyPS8mbmFtZT0ke2VuY29kZVVSSUNvbXBvbmVudChodG1sTmFtZSl9YCwgewogIG1ldGhvZDogJ1BVVCcsIGhlYWRlcnM6IHsgJ3gtZGF2LXNlc3Npb24nOiBzaWQgfSwgYm9keTogJzxzY3JpcHQ+YWxlcnQoZG9jdW1lbnQuY29va2llKTwvc2NyaXB0PicsCn0pOwpjb25zdCBwdiA9IGF3YWl0IGZldGNoKGAke0J9L2FwaS9wcmV2aWV3P3BhdGg9JHtlbmNvZGVVUklDb21wb25lbnQoJy8nICsgaHRtbE5hbWUpfSZzZXNzaW9uPSR7ZW5jb2RlVVJJQ29tcG9uZW50KHNpZCl9YCk7Cm9rKCdwcmV2aWV3IG5ldmVyIHNlcnZlcyB0ZXh0L2h0bWwnLCAhL3RleHRcL2h0bWwvaS50ZXN0KHB2LmhlYWRlcnMuZ2V0KCdjb250ZW50LXR5cGUnKSB8fCAnJyksIHB2LmhlYWRlcnMuZ2V0KCdjb250ZW50LXR5cGUnKSk7Cm9rKCdwcmV2aWV3IHNldHMgbm9zbmlmZicsIHB2LmhlYWRlcnMuZ2V0KCd4LWNvbnRlbnQtdHlwZS1vcHRpb25zJykgPT09ICdub3NuaWZmJywgcHYuaGVhZGVycy5nZXQoJ3gtY29udGVudC10eXBlLW9wdGlvbnMnKSk7CmNvbnN0IHB2VHh0ID0gYXdhaXQgZmV0Y2goYCR7Qn0vYXBpL3ByZXZpZXc/cGF0aD0ke2VuY29kZVVSSUNvbXBvbmVudCgnLycgKyB1dGY4TmFtZSl9JnNlc3Npb249JHtlbmNvZGVVUklDb21wb25lbnQoc2lkKX1gKTsKb2soJ3ByZXZpZXcgdGV4dCByZWFkYWJsZScsIChhd2FpdCBwdlR4dC50ZXh0KCkpID09PSB1dGY4Qm9keSwgcHZUeHQuaGVhZGVycy5nZXQoJ2NvbnRlbnQtdHlwZScpKTsKY29uc3QgcG5nTmFtZSA9IGAke1RBR30tZG90LnBuZ2A7CmNvbnN0IHBuZzF4MSA9IEJ1ZmZlci5mcm9tKCdpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBQUVBQUFBQkNBWUFBQUFmRmNTSkFBQUFEVWxFUVZSNDJtUDh6OEJRRHdBRWhRR0FoS21NSVFBQUFBQkpSVTVFcmtKZ2dnPT0nLCAnYmFzZTY0Jyk7CmF3YWl0IGZldGNoKGAke0J9L2FwaS91cGxvYWQ/ZGlyPS8mbmFtZT0ke2VuY29kZVVSSUNvbXBvbmVudChwbmdOYW1lKX1gLCB7CiAgbWV0aG9kOiAnUFVUJywgaGVhZGVyczogeyAneC1kYXYtc2Vzc2lvbic6IHNpZCB9LCBib2R5OiBwbmcxeDEsCn0pOwpjb25zdCBwdlBuZyA9IGF3YWl0IGZldGNoKGAke0J9L2FwaS9wcmV2aWV3P3BhdGg9JHtlbmNvZGVVUklDb21wb25lbnQoJy8nICsgcG5nTmFtZSl9JnNlc3Npb249JHtlbmNvZGVVUklDb21wb25lbnQoc2lkKX1gKTsKb2soJ3ByZXZpZXcga2VlcHMgcmFzdGVyIGltYWdlcyBpbmxpbmUnLCBwdlBuZy5oZWFkZXJzLmdldCgnY29udGVudC10eXBlJykgPT09ICdpbWFnZS9wbmcnICYmIHB2UG5nLmhlYWRlcnMuZ2V0KCdjb250ZW50LXNlY3VyaXR5LXBvbGljeScpLCBwdlBuZy5oZWFkZXJzLmdldCgnY29udGVudC10eXBlJykpOwphd2FpdCBwdlBuZy5hcnJheUJ1ZmZlcigpOwoKLy8gMTAuIG1vdmUKY29uc3QgbW92ZWQgPSBhd2FpdCBjYWxsKCcvYXBpL21vdmUnLCB7IG1ldGhvZDogJ1BPU1QnLCBib2R5OiB7IGZyb206IGAvJHt1dGY4TmFtZX1gLCB0bzogYC8ke1RBR30tbW92ZWQudHh0YCB9IH0pOwpjb25zdCBvbGREbCA9IGF3YWl0IGNhbGwoYC9hcGkvZG93bmxvYWQ/cGF0aD0ke2VuY29kZVVSSUNvbXBvbmVudCgnLycgKyB1dGY4TmFtZSl9YCwgeyByYXc6IHRydWUgfSk7CmNvbnN0IG5ld0RsID0gYXdhaXQgY2FsbChgL2FwaS9kb3dubG9hZD9wYXRoPSR7ZW5jb2RlVVJJQ29tcG9uZW50KCcvJyArIFRBRyArICctbW92ZWQudHh0Jyl9YCwgeyByYXc6IHRydWUgfSk7Cm9rKCdtb3ZlIHJlbmFtZXMnLCBtb3ZlZC5zdGF0dXMgPT09IDIwMCAmJiBvbGREbC5zdGF0dXMgPT09IDQwNCAmJiBuZXdEbC5zdGF0dXMgPT09IDIwMCwgYCR7bW92ZWQuc3RhdHVzfS8ke29sZERsLnN0YXR1c30vJHtuZXdEbC5zdGF0dXN9YCk7CmF3YWl0IG5ld0RsLmFycmF5QnVmZmVyKCk7CgovLyAxMS4gc2VydmVyLXNpZGUgY29weSAoZmlsZSArIHRyZWUpCmNvbnN0IGNwID0gYXdhaXQgY2FsbCgnL2FwaS9jb3B5JywgewogIG1ldGhvZDogJ1BPU1QnLAogIGJvZHk6IHsgZnJvbVNlc3Npb246IHNpZCwgZnJvbVBhdGg6IGAvJHtUQUd9LW1vdmVkLnR4dGAsIHRvU2Vzc2lvbjogc2lkLCB0b1BhdGg6IGAvJHtUQUd9LWNvcGllZC50eHRgIH0sCn0pOwpjb25zdCBjcERsID0gYXdhaXQgZmV0Y2goYCR7Qn0vYXBpL2Rvd25sb2FkP3BhdGg9JHtlbmNvZGVVUklDb21wb25lbnQoJy8nICsgVEFHICsgJy1jb3BpZWQudHh0Jyl9YCwgeyBoZWFkZXJzOiB7ICd4LWRhdi1zZXNzaW9uJzogc2lkIH0gfSk7Cm9rKCdjb3B5IGZpbGUgY29udGVudCcsIGNwLnN0YXR1cyA9PT0gMjAwICYmIChhd2FpdCBjcERsLnRleHQoKSkgPT09IHV0ZjhCb2R5LCBgc3RhdHVzPSR7Y3Auc3RhdHVzfWApOwpjb25zdCBjcE5vID0gYXdhaXQgY2FsbCgnL2FwaS9jb3B5JywgewogIG1ldGhvZDogJ1BPU1QnLAogIGJvZHk6IHsgZnJvbVNlc3Npb246IHNpZCwgZnJvbVBhdGg6IGAvJHtUQUd9LW1vdmVkLnR4dGAsIHRvU2Vzc2lvbjogc2lkLCB0b1BhdGg6IGAvJHtUQUd9LWNvcGllZC50eHRgLCBvdmVyd3JpdGU6IGZhbHNlIH0sCn0pOwpvaygnY29weSB3aXRob3V0IG92ZXJ3cml0ZSAtPiA0MDknLCBjcE5vLnN0YXR1cyA9PT0gNDA5LCBgZ290ICR7Y3BOby5zdGF0dXN9YCk7CmNvbnN0IGNwVHJlZSA9IGF3YWl0IGNhbGwoJy9hcGkvY29weScsIHsKICBtZXRob2Q6ICdQT1NUJywKICBib2R5OiB7IGZyb21TZXNzaW9uOiBzaWQsIGZyb21QYXRoOiAnL2RvY3MnLCB0b1Nlc3Npb246IHNpZCwgdG9QYXRoOiBgLyR7VEFHfS1kb2NzLWNvcHlgIH0sCn0pOwpjb25zdCB0cmVlTGlzdCA9IGF3YWl0IGNhbGwoYC9hcGkvbGlzdD9wYXRoPS8ke1RBR30tZG9jcy1jb3B5LzIwMjZgKTsKb2soJ2NvcHkgZGlyZWN0b3J5IHRyZWUnLCBjcFRyZWUuc3RhdHVzID09PSAyMDAgJiYgdHJlZUxpc3Quc3RhdHVzID09PSAyMDAgJiYgKHRyZWVMaXN0LmRhdGEuaXRlbXMgfHwgW10pLnNvbWUoKGkpID0+IGkubmFtZSA9PT0gJ3ExLXJlcG9ydC5tZCcpLCBKU09OLnN0cmluZ2lmeShjcFRyZWUuZGF0YSkpOwoKLy8gMTIuIGJhc2VVcmwgd2l0aCBwYXRoIHByZWZpeCAoTmV4dGNsb3VkL+WdmuaenOS6kSBzdHlsZSkKY29uc3QgcHJlZiA9IGF3YWl0IGNvbm5lY3QoREFWLnJlcGxhY2UoL1wvJC8sICcvZG9jcy8nKSk7CmNvbnN0IHByZWZTaWQgPSBwcmVmLmRhdGE/LnNlc3Npb247CmNvbnN0IHByZWZMaXN0ID0gYXdhaXQgY2FsbCgnL2FwaS9saXN0P3BhdGg9LycsIHsgc2Vzc2lvbjogcHJlZlNpZCB9KTsKY29uc3QgcHJlZlBhdGhzID0gKHByZWZMaXN0LmRhdGE/Lml0ZW1zIHx8IFtdKS5tYXAoKGkpID0+IGkucGF0aCk7Cm9rKCdwcmVmaXg6IHBhdGhzIGFyZSByb290LXJlbGF0aXZlJywgcHJlZlBhdGhzLmluY2x1ZGVzKCcvMjAyNicpICYmICFwcmVmUGF0aHMuc29tZSgocCkgPT4gcC5pbmNsdWRlcygnL2RvY3MvJykpLCBKU09OLnN0cmluZ2lmeShwcmVmUGF0aHMpKTsKY29uc3QgcHJlZk5lc3RlZCA9IGF3YWl0IGNhbGwoJy9hcGkvbGlzdD9wYXRoPS8yMDI2JywgeyBzZXNzaW9uOiBwcmVmU2lkIH0pOwpjb25zdCBwcmVmRGwgPSBhd2FpdCBjYWxsKCcvYXBpL2Rvd25sb2FkP3BhdGg9L3JlYWRtZS50eHQnLCB7IHNlc3Npb246IHByZWZTaWQsIHJhdzogdHJ1ZSB9KTsKb2soJ3ByZWZpeDogbmF2aWdhdGUgKyBkb3dubG9hZCcsIHByZWZOZXN0ZWQuc3RhdHVzID09PSAyMDAgJiYgcHJlZkRsLnN0YXR1cyA9PT0gMjAwLCBgJHtwcmVmTmVzdGVkLnN0YXR1c30vJHtwcmVmRGwuc3RhdHVzfWApOwphd2FpdCBwcmVmRGwuYXJyYXlCdWZmZXIoKTsKCi8vIDEzLiBlbWJlZGRlZCBub2RlICh0aGlzIGRhdngncyBvd24gREFWKSArIHNlcnZlci10by1zZXJ2ZXIgY29weQpjb25zdCBlbWIgPSBhd2FpdCBjYWxsKCcvYXBpL2Nvbm5lY3QnLCB7IG1ldGhvZDogJ1BPU1QnLCBzZXNzaW9uOiBudWxsLCBib2R5OiB7IGVtYmVkZGVkOiB0cnVlIH0gfSk7CmNvbnN0IGVzaWQgPSBlbWIuZGF0YT8uc2Vzc2lvbjsKb2soJ2VtYmVkZGVkIGNvbm5lY3QgcmV0dXJucyBvd24gREFWIFVSTCcsIGVtYi5zdGF0dXMgPT09IDIwMCAmJiAhIWVzaWQgJiYgL15odHRwOlwvXC8uK1wvZGF2XC8kLy50ZXN0KGVtYi5kYXRhLndlYmRhdlVybCB8fCAnJyksIEpTT04uc3RyaW5naWZ5KGVtYi5kYXRhPy53ZWJkYXZVcmwpKTsKY29uc3Qgbm9kZVVwID0gYXdhaXQgZmV0Y2goYCR7Qn0vYXBpL3VwbG9hZD9kaXI9LyZuYW1lPSR7ZW5jb2RlVVJJQ29tcG9uZW50KGAke1RBR30tbm9kZS50eHRgKX1gLCB7CiAgbWV0aG9kOiAnUFVUJywgaGVhZGVyczogeyAneC1kYXYtc2Vzc2lvbic6IGVzaWQgfSwgYm9keTogJ25vZGUtdG8tbm9kZVxuJywKfSk7CmNvbnN0IG5vZGVMaXN0ID0gYXdhaXQgY2FsbCgnL2FwaS9saXN0P3BhdGg9LycsIHsgc2Vzc2lvbjogZXNpZCB9KTsKb2soJ2VtYmVkZGVkIG5vZGUgYWNjZXB0cyB1cGxvYWRzJywgbm9kZVVwLnN0YXR1cyA9PT0gMjAwICYmIChub2RlTGlzdC5kYXRhLml0ZW1zIHx8IFtdKS5zb21lKChpKSA9PiBpLm5hbWUgPT09IGAke1RBR30tbm9kZS50eHRgKSwgYCR7bm9kZVVwLnN0YXR1c31gKTsKY29uc3QgZTJtID0gYXdhaXQgY2FsbCgnL2FwaS9jb3B5JywgewogIG1ldGhvZDogJ1BPU1QnLAogIGJvZHk6IHsgZnJvbVNlc3Npb246IGVzaWQsIGZyb21QYXRoOiBgLyR7VEFHfS1ub2RlLnR4dGAsIHRvU2Vzc2lvbjogc2lkLCB0b1BhdGg6IGAvJHtUQUd9LWZyb20tbm9kZS50eHRgIH0sCn0pOwpjb25zdCBlMm1EbCA9IGF3YWl0IGZldGNoKGAke0J9L2FwaS9kb3dubG9hZD9wYXRoPSR7ZW5jb2RlVVJJQ29tcG9uZW50KCcvJyArIFRBRyArICctZnJvbS1ub2RlLnR4dCcpfWAsIHsgaGVhZGVyczogeyAneC1kYXYtc2Vzc2lvbic6IHNpZCB9IH0pOwpvaygnZW1iZWRkZWQgLT4gcmVtb3RlIGRpcmVjdCBjb3B5JywgZTJtLnN0YXR1cyA9PT0gMjAwICYmIChhd2FpdCBlMm1EbC50ZXh0KCkpID09PSAnbm9kZS10by1ub2RlXG4nLCBgc3RhdHVzPSR7ZTJtLnN0YXR1c31gKTsKY29uc3QgbTJlID0gYXdhaXQgY2FsbCgnL2FwaS9jb3B5JywgewogIG1ldGhvZDogJ1BPU1QnLAogIGJvZHk6IHsgZnJvbVNlc3Npb246IHNpZCwgZnJvbVBhdGg6IGAvJHtUQUd9LWZyb20tbm9kZS50eHRgLCB0b1Nlc3Npb246IGVzaWQsIHRvUGF0aDogYC8ke1RBR30tYmFjay50eHRgIH0sCn0pOwpjb25zdCBtMmVEbCA9IGF3YWl0IGZldGNoKGAke0J9L2FwaS9kb3dubG9hZD9wYXRoPSR7ZW5jb2RlVVJJQ29tcG9uZW50KCcvJyArIFRBRyArICctYmFjay50eHQnKX1gLCB7IGhlYWRlcnM6IHsgJ3gtZGF2LXNlc3Npb24nOiBlc2lkIH0gfSk7Cm9rKCdyZW1vdGUgLT4gZW1iZWRkZWQgZGlyZWN0IGNvcHknLCBtMmUuc3RhdHVzID09PSAyMDAgJiYgKGF3YWl0IG0yZURsLnRleHQoKSkgPT09ICdub2RlLXRvLW5vZGVcbicsIGBzdGF0dXM9JHttMmUuc3RhdHVzfWApOwphd2FpdCBjYWxsKCcvYXBpL2RlbGV0ZScsIHsgbWV0aG9kOiAnUE9TVCcsIHNlc3Npb246IGVzaWQsIGJvZHk6IHsgcGF0aHM6IFtgLyR7VEFHfS1ub2RlLnR4dGAsIGAvJHtUQUd9LWJhY2sudHh0YF0gfSB9KTsKCi8vIDE0LiBkZWxldGUgYmF0Y2gKY29uc3QgZGVsID0gYXdhaXQgY2FsbCgnL2FwaS9kZWxldGUnLCB7CiAgbWV0aG9kOiAnUE9TVCcsCiAgYm9keTogeyBwYXRoczogW2AvJHtUQUd9LWRpcmAsIGAvJHtUQUd9LXRyZWVgLCBgLyR7VEFHfS16aXBgLCBgLyR7VEFHfS1tb3ZlZC50eHRgLCBgLyR7VEFHfS1jb3BpZWQudHh0YCwgYC8ke1RBR30tZG9jcy1jb3B5YCwgYC8ke1RBR30tYmlnLmJpbmAsIGAvJHtUQUd9LWV2aWwuaHRtbGAsIGAvJHtUQUd9LWRvdC5wbmdgLCBgLyR7VEFHfS1mcm9tLW5vZGUudHh0YF0gfSwKfSk7CmNvbnN0IGZpbmFsTGlzdCA9IGF3YWl0IGNhbGwoJy9hcGkvbGlzdD9wYXRoPS8nKTsKY29uc3QgbGVmdG92ZXJzID0gKGZpbmFsTGlzdC5kYXRhLml0ZW1zIHx8IFtdKS5maWx0ZXIoKGkpID0+IGkubmFtZS5zdGFydHNXaXRoKFRBRykpOwpjb25zdCBlbWJGaW5hbCA9IGF3YWl0IGNhbGwoJy9hcGkvbGlzdD9wYXRoPS8nLCB7IHNlc3Npb246IGVzaWQgfSk7CmNvbnN0IGVtYkxlZnQgPSAoZW1iRmluYWwuZGF0YS5pdGVtcyB8fCBbXSkuZmlsdGVyKChpKSA9PiBpLm5hbWUuc3RhcnRzV2l0aChUQUcpKTsKb2soJ2RlbGV0ZSBiYXRjaCcsIGRlbC5zdGF0dXMgPT09IDIwMCAmJiBkZWwuZGF0YS5kb25lLmxlbmd0aCA9PT0gMTAsIEpTT04uc3RyaW5naWZ5KGRlbC5kYXRhKSk7Cm9rKCdubyB0ZXN0IGxlZnRvdmVycycsIGxlZnRvdmVycy5sZW5ndGggPT09IDAgJiYgZW1iTGVmdC5sZW5ndGggPT09IDAsIEpTT04uc3RyaW5naWZ5KFsuLi5sZWZ0b3ZlcnMsIC4uLmVtYkxlZnRdLm1hcCgoaSkgPT4gaS5uYW1lKSkpOwoKY29uc3QgcGFzcyA9IHJlc3VsdHMuZmlsdGVyKChyKSA9PiByLnBhc3MpLmxlbmd0aDsKY29uc29sZS5sb2coYFxuJHtwYXNzfS8ke3Jlc3VsdHMubGVuZ3RofSBjaGVja3MgcGFzc2VkYCk7CmlmIChwYXNzICE9PSByZXN1bHRzLmxlbmd0aCkgewogIGZvciAoY29uc3QgciBvZiByZXN1bHRzLmZpbHRlcigoeCkgPT4gIXgucGFzcykpIGNvbnNvbGUubG9nKGAgLSAke3IubmFtZX06ICR7ci5kZXRhaWx9YCk7CiAgcHJvY2Vzcy5leGl0Q29kZSA9IDE7Cn0K
+// Cross-platform API smoke test (Windows/Linux/macOS).
+// Usage: node scripts/smoke.mjs   (needs mock + app running)
+const B = process.env.DAVX_BASE || `http://127.0.0.1:${process.env.PORT || 8787}`;
+const DAV = process.env.MOCK_DAV || 'http://127.0.0.1:9999/';
+const AUTH = 'Basic ' + Buffer.from(`${process.env.DAVX_USER || 'davx'}:${process.env.DAVX_PASS || 'davx'}`).toString('base64');
+const rawFetch = globalThis.fetch;
+globalThis.fetch = (url, opts = {}) => rawFetch(url, { ...opts, headers: { ...(opts.headers || {}), Authorization: AUTH } });
+const TAG = `smoke-${Date.now().toString(36)}`;
+const results = [];
+let sid = '';
+
+function ok(name, cond, detail = '') {
+  results.push({ name, pass: !!cond, detail });
+  if (!cond) console.log(`FAIL  ${name}  ${detail}`);
+}
+
+async function call(path, { method = 'GET', body, session = sid, raw = false } = {}) {
+  const headers = {};
+  if (session) headers['x-dav-session'] = session;
+  let payload;
+  if (body !== undefined) {
+    headers['Content-Type'] = 'application/json';
+    payload = JSON.stringify(body);
+  }
+  const res = await fetch(B + path, { method, headers, body: payload });
+  if (raw) return res;
+  const ct = res.headers.get('content-type') || '';
+  const data = ct.includes('json') ? await res.json() : await res.text();
+  return { status: res.status, headers: res.headers, data };
+}
+
+async function connect(baseUrl = DAV, password = 'demo') {
+  return call('/api/connect', { method: 'POST', session: null, body: { baseUrl, username: 'demo', password } });
+}
+
+function zipNames(buf) {
+  const eocd = buf.lastIndexOf(Buffer.from([0x50, 0x4b, 0x05, 0x06]));
+  if (eocd < 0) return null;
+  const count = buf.readUInt16LE(eocd + 10);
+  let off = buf.readUInt32LE(eocd + 16);
+  const names = [];
+  for (let i = 0; i < count; i++) {
+    if (buf.readUInt32LE(off) !== 0x02014b50) return null;
+    const nameLen = buf.readUInt16LE(off + 28);
+    names.push(buf.subarray(off + 46, off + 46 + nameLen).toString('utf8'));
+    off += 46 + nameLen + buf.readUInt16LE(off + 30) + buf.readUInt16LE(off + 32);
+  }
+  return names;
+}
+
+// 1. connect
+const c = await connect();
+sid = c.data?.session;
+ok('connect returns session', c.status === 200 && !!sid, JSON.stringify(c.data));
+ok('connect root listing', c.data?.root?.exists === true, JSON.stringify(c.data?.root));
+
+// 2. auth errors
+const bad = await connect(DAV, 'wrong');
+ok('wrong password -> 401', bad.status === 401, `got ${bad.status}`);
+const noSess = await call('/api/list?path=/', { session: '' });
+ok('no session -> 401', noSess.status === 401, `got ${noSess.status}`);
+const missingBase = await connect(DAV.replace(/\/$/, '/no-such-base/'));
+ok('missing base path -> 404', missingBase.status === 404, `got ${missingBase.status}`);
+
+// 3. listing + numeric displayname kept as string
+const root = await call('/api/list?path=/');
+const names = (root.data?.items || []).map((i) => i.name);
+ok('root has docs + notes.txt', names.includes('docs') && names.includes('notes.txt'), JSON.stringify(names));
+const docs = await call('/api/list?path=/docs');
+const y2026 = (docs.data?.items || []).find((i) => i.name === '2026');
+ok('numeric dir name stays string "2026"', y2026?.name === '2026' && y2026?.isDir === true, JSON.stringify(docs.data?.items));
+
+// 4. traversal rejected
+const trav = await call('/api/list?path=/../../etc/passwd');
+ok('traversal refused', trav.status === 404, `got ${trav.status}`);
+
+// 5. mkdir / mkdirp
+const mk = await call('/api/mkdir', { method: 'POST', body: { path: '/', name: `${TAG}-dir` } });
+ok('mkdir', mk.status === 200 && mk.data.ok, JSON.stringify(mk.data));
+const mkp = await call('/api/mkdirp', { method: 'POST', body: { path: `/${TAG}-tree/a/b` } });
+const afterMkp = await call('/api/list?path=/');
+ok('mkdirp creates nested dir', mkp.status === 200 && (afterMkp.data.items || []).some((i) => i.name === `${TAG}-tree`), JSON.stringify(mkp.data));
+
+// 6. upload UTF-8 name + round-trip
+const utf8Name = `${TAG}-测试-文件.txt`;
+const utf8Body = '你好 WebDAV 中文内容\n';
+const put1 = await fetch(`${B}/api/upload?dir=/&name=${encodeURIComponent(utf8Name)}`, {
+  method: 'PUT', headers: { 'x-dav-session': sid }, body: utf8Body,
+});
+ok('upload UTF-8 filename', put1.status === 200, `got ${put1.status}`);
+const dl1 = await fetch(`${B}/api/download?path=${encodeURIComponent('/' + utf8Name)}`, { headers: { 'x-dav-session': sid } });
+const dl1Text = await dl1.text();
+ok('download round-trip content', dl1.status === 200 && dl1Text === utf8Body, `${dl1.status} ${JSON.stringify(dl1Text)}`);
+
+// 7. 3 MB binary upload keeps size
+const big = Buffer.alloc(3 * 1024 * 1024, 7);
+const bigName = `${TAG}-big.bin`;
+const putBig = await fetch(`${B}/api/upload?dir=/&name=${encodeURIComponent(bigName)}`, {
+  method: 'PUT', headers: { 'x-dav-session': sid }, body: big,
+});
+const bigList = await call('/api/list?path=/');
+const bigEntry = (bigList.data.items || []).find((i) => i.name === bigName);
+ok('3MB upload size matches', putBig.status === 200 && bigEntry?.size === big.length, `${putBig.status} size=${bigEntry?.size}`);
+
+// 8. folder download = zip with UTF-8 names
+const zipPath = `/${TAG}-zip`;
+await call('/api/mkdir', { method: 'POST', body: { path: '/', name: `${TAG}-zip` } });
+await fetch(`${B}/api/upload?dir=${encodeURIComponent(zipPath)}&name=${encodeURIComponent('子目录说明.txt')}`, {
+  method: 'PUT', headers: { 'x-dav-session': sid }, body: 'zip content\n',
+});
+const zipRes = await fetch(`${B}/api/download?path=${encodeURIComponent(zipPath)}`, { headers: { 'x-dav-session': sid } });
+const zipBuf = Buffer.from(await zipRes.arrayBuffer());
+const zNames = zipNames(zipBuf);
+ok('folder download is a zip', zipRes.status === 200 && zipBuf.subarray(0, 2).toString() === 'PK', `status=${zipRes.status} bytes=${zipBuf.length}`);
+ok('zip keeps UTF-8 entry name', Array.isArray(zNames) && zNames.includes('子目录说明.txt'), JSON.stringify(zNames));
+ok('zip sends download headers', /application\/zip/.test(zipRes.headers.get('content-type') || '') && /attachment/.test(zipRes.headers.get('content-disposition') || ''), zipRes.headers.get('content-disposition'));
+
+// 9. preview hardening
+const htmlName = `${TAG}-evil.html`;
+await fetch(`${B}/api/upload?dir=/&name=${encodeURIComponent(htmlName)}`, {
+  method: 'PUT', headers: { 'x-dav-session': sid }, body: '<script>alert(document.cookie)</script>',
+});
+const pv = await fetch(`${B}/api/preview?path=${encodeURIComponent('/' + htmlName)}&session=${encodeURIComponent(sid)}`);
+ok('preview never serves text/html', !/text\/html/i.test(pv.headers.get('content-type') || ''), pv.headers.get('content-type'));
+ok('preview sets nosniff', pv.headers.get('x-content-type-options') === 'nosniff', pv.headers.get('x-content-type-options'));
+const pvTxt = await fetch(`${B}/api/preview?path=${encodeURIComponent('/' + utf8Name)}&session=${encodeURIComponent(sid)}`);
+ok('preview text readable', (await pvTxt.text()) === utf8Body, pvTxt.headers.get('content-type'));
+const pngName = `${TAG}-dot.png`;
+const png1x1 = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==', 'base64');
+await fetch(`${B}/api/upload?dir=/&name=${encodeURIComponent(pngName)}`, {
+  method: 'PUT', headers: { 'x-dav-session': sid }, body: png1x1,
+});
+const pvPng = await fetch(`${B}/api/preview?path=${encodeURIComponent('/' + pngName)}&session=${encodeURIComponent(sid)}`);
+ok('preview keeps raster images inline', pvPng.headers.get('content-type') === 'image/png' && pvPng.headers.get('content-security-policy'), pvPng.headers.get('content-type'));
+await pvPng.arrayBuffer();
+
+// 10. move
+const moved = await call('/api/move', { method: 'POST', body: { from: `/${utf8Name}`, to: `/${TAG}-moved.txt` } });
+const oldDl = await call(`/api/download?path=${encodeURIComponent('/' + utf8Name)}`, { raw: true });
+const newDl = await call(`/api/download?path=${encodeURIComponent('/' + TAG + '-moved.txt')}`, { raw: true });
+ok('move renames', moved.status === 200 && oldDl.status === 404 && newDl.status === 200, `${moved.status}/${oldDl.status}/${newDl.status}`);
+await newDl.arrayBuffer();
+
+// 11. server-side copy (file + tree)
+const cp = await call('/api/copy', {
+  method: 'POST',
+  body: { fromSession: sid, fromPath: `/${TAG}-moved.txt`, toSession: sid, toPath: `/${TAG}-copied.txt` },
+});
+const cpDl = await fetch(`${B}/api/download?path=${encodeURIComponent('/' + TAG + '-copied.txt')}`, { headers: { 'x-dav-session': sid } });
+ok('copy file content', cp.status === 200 && (await cpDl.text()) === utf8Body, `status=${cp.status}`);
+const cpNo = await call('/api/copy', {
+  method: 'POST',
+  body: { fromSession: sid, fromPath: `/${TAG}-moved.txt`, toSession: sid, toPath: `/${TAG}-copied.txt`, overwrite: false },
+});
+ok('copy without overwrite -> 409', cpNo.status === 409, `got ${cpNo.status}`);
+const cpTree = await call('/api/copy', {
+  method: 'POST',
+  body: { fromSession: sid, fromPath: '/docs', toSession: sid, toPath: `/${TAG}-docs-copy` },
+});
+const treeList = await call(`/api/list?path=/${TAG}-docs-copy/2026`);
+ok('copy directory tree', cpTree.status === 200 && treeList.status === 200 && (treeList.data.items || []).some((i) => i.name === 'q1-report.md'), JSON.stringify(cpTree.data));
+
+// 12. baseUrl with path prefix (Nextcloud/坚果云 style)
+const pref = await connect(DAV.replace(/\/$/, '/docs/'));
+const prefSid = pref.data?.session;
+const prefList = await call('/api/list?path=/', { session: prefSid });
+const prefPaths = (prefList.data?.items || []).map((i) => i.path);
+ok('prefix: paths are root-relative', prefPaths.includes('/2026') && !prefPaths.some((p) => p.includes('/docs/')), JSON.stringify(prefPaths));
+const prefNested = await call('/api/list?path=/2026', { session: prefSid });
+const prefDl = await call('/api/download?path=/readme.txt', { session: prefSid, raw: true });
+ok('prefix: navigate + download', prefNested.status === 200 && prefDl.status === 200, `${prefNested.status}/${prefDl.status}`);
+await prefDl.arrayBuffer();
+
+// 13. embedded node (this davx's own DAV) + server-to-server copy
+const emb = await call('/api/connect', { method: 'POST', session: null, body: { embedded: true } });
+const esid = emb.data?.session;
+ok('embedded connect returns own DAV URL', emb.status === 200 && !!esid && /^http:\/\/.+\/dav\/$/.test(emb.data.webdavUrl || ''), JSON.stringify(emb.data?.webdavUrl));
+const nodeUp = await fetch(`${B}/api/upload?dir=/&name=${encodeURIComponent(`${TAG}-node.txt`)}`, {
+  method: 'PUT', headers: { 'x-dav-session': esid }, body: 'node-to-node\n',
+});
+const nodeList = await call('/api/list?path=/', { session: esid });
+ok('embedded node accepts uploads', nodeUp.status === 200 && (nodeList.data.items || []).some((i) => i.name === `${TAG}-node.txt`), `${nodeUp.status}`);
+const e2m = await call('/api/copy', {
+  method: 'POST',
+  body: { fromSession: esid, fromPath: `/${TAG}-node.txt`, toSession: sid, toPath: `/${TAG}-from-node.txt` },
+});
+const e2mDl = await fetch(`${B}/api/download?path=${encodeURIComponent('/' + TAG + '-from-node.txt')}`, { headers: { 'x-dav-session': sid } });
+ok('embedded -> remote direct copy', e2m.status === 200 && (await e2mDl.text()) === 'node-to-node\n', `status=${e2m.status}`);
+const m2e = await call('/api/copy', {
+  method: 'POST',
+  body: { fromSession: sid, fromPath: `/${TAG}-from-node.txt`, toSession: esid, toPath: `/${TAG}-back.txt` },
+});
+const m2eDl = await fetch(`${B}/api/download?path=${encodeURIComponent('/' + TAG + '-back.txt')}`, { headers: { 'x-dav-session': esid } });
+ok('remote -> embedded direct copy', m2e.status === 200 && (await m2eDl.text()) === 'node-to-node\n', `status=${m2e.status}`);
+await call('/api/delete', { method: 'POST', session: esid, body: { paths: [`/${TAG}-node.txt`, `/${TAG}-back.txt`] } });
+
+// 14. delete batch
+const del = await call('/api/delete', {
+  method: 'POST',
+  body: { paths: [`/${TAG}-dir`, `/${TAG}-tree`, `/${TAG}-zip`, `/${TAG}-moved.txt`, `/${TAG}-copied.txt`, `/${TAG}-docs-copy`, `/${TAG}-big.bin`, `/${TAG}-evil.html`, `/${TAG}-dot.png`, `/${TAG}-from-node.txt`] },
+});
+const finalList = await call('/api/list?path=/');
+const leftovers = (finalList.data.items || []).filter((i) => i.name.startsWith(TAG));
+const embFinal = await call('/api/list?path=/', { session: esid });
+const embLeft = (embFinal.data.items || []).filter((i) => i.name.startsWith(TAG));
+ok('delete batch', del.status === 200 && del.data.done.length === 10, JSON.stringify(del.data));
+ok('no test leftovers', leftovers.length === 0 && embLeft.length === 0, JSON.stringify([...leftovers, ...embLeft].map((i) => i.name)));
+
+const pass = results.filter((r) => r.pass).length;
+console.log(`\n${pass}/${results.length} checks passed`);
+if (pass !== results.length) {
+  for (const r of results.filter((x) => !x.pass)) console.log(` - ${r.name}: ${r.detail}`);
+  process.exitCode = 1;
+}

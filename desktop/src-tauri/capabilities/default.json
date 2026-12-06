@@ -1,1 +1,20 @@
-ew0KICAiaWRlbnRpZmllciI6ICJkZWZhdWx0IiwNCiAgImRlc2NyaXB0aW9uIjogIkRhdlggZGVza3RvcCB3aW5kb3cgc2VydmVkIGJ5IHRoZSBsb2NhbCBub2RlIiwNCiAgIndpbmRvd3MiOiBbDQogICAgIm1haW4iDQogIF0sDQogICJyZW1vdGUiOiB7DQogICAgInVybHMiOiBbDQogICAgICAiaHR0cDovLzEyNy4wLjAuMToqIg0KICAgIF0NCiAgfSwNCiAgInBlcm1pc3Npb25zIjogWw0KICAgICJjb3JlOmRlZmF1bHQiLA0KICAgICJhbGxvdy10cmF5LXNldC1zdGF0dXMiLA0KICAgICJhbGxvdy1kZXNrdG9wLXN0YXRlIiwNCiAgICAiYWxsb3ctZGVza3RvcC1ub3RpZnkiLA0KICAgICJhbGxvdy1zaG93LW1haW4iLA0KICAgICJhbGxvdy1xdWl0LWFwcCINCiAgXQ0KfQ==
+{
+  "identifier": "default",
+  "description": "DavX desktop window served by the local node",
+  "windows": [
+    "main"
+  ],
+  "remote": {
+    "urls": [
+      "http://127.0.0.1:*"
+    ]
+  },
+  "permissions": [
+    "core:default",
+    "allow-tray-set-status",
+    "allow-desktop-state",
+    "allow-desktop-notify",
+    "allow-show-main",
+    "allow-quit-app"
+  ]
+}

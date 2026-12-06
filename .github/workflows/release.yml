@@ -1,1 +1,166 @@
-bmFtZTogUmVsZWFzZQ0KDQpvbjoNCiAgcHVzaDoNCiAgICBicmFuY2hlczogW21haW5dDQogIHdvcmtmbG93X2Rpc3BhdGNoOg0KDQpwZXJtaXNzaW9uczoNCiAgY29udGVudHM6IHdyaXRlDQoNCmNvbmN1cnJlbmN5Og0KICBncm91cDogcmVsZWFzZS0ke3sgZ2l0aHViLnJlZiB9fQ0KICBjYW5jZWwtaW4tcHJvZ3Jlc3M6IGZhbHNlDQoNCmpvYnM6DQogIHBvcnRhYmxlOg0KICAgIHJ1bnMtb246IHdpbmRvd3MtbGF0ZXN0DQogICAgc3RlcHM6DQogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQNCg0KICAgICAgLSB1c2VzOiBhY3Rpb25zL3NldHVwLW5vZGVAdjQNCiAgICAgICAgd2l0aDoNCiAgICAgICAgICBub2RlLXZlcnNpb246ICcyNCcNCiAgICAgICAgICBjYWNoZTogbnBtDQoNCiAgICAgIC0gdXNlczogZHRvbG5heS9ydXN0LXRvb2xjaGFpbkBzdGFibGUNCg0KICAgICAgLSB1c2VzOiBTd2F0aW5lbS9ydXN0LWNhY2hlQHYyDQogICAgICAgIHdpdGg6DQogICAgICAgICAgd29ya3NwYWNlczogZGVza3RvcC9zcmMtdGF1cmkgLT4gdGFyZ2V0DQoNCiAgICAgIC0gbmFtZTogUmVhZCB2ZXJzaW9uIGFuZCBzdG9wIGlmIGFscmVhZHkgcmVsZWFzZWQNCiAgICAgICAgaWQ6IG1ldGENCiAgICAgICAgc2hlbGw6IHB3c2gNCiAgICAgICAgZW52Og0KICAgICAgICAgIEdIX1RPS0VOOiAke3sgc2VjcmV0cy5HSVRIVUJfVE9LRU4gfX0NCiAgICAgICAgcnVuOiB8DQogICAgICAgICAgJEVycm9yQWN0aW9uUHJlZmVyZW5jZSA9ICdTdG9wJw0KICAgICAgICAgICRyb290VmVyc2lvbiA9IChHZXQtQ29udGVudCBwYWNrYWdlLmpzb24gLVJhdyB8IENvbnZlcnRGcm9tLUpzb24pLnZlcnNpb24NCiAgICAgICAgICAkZGVza3RvcFZlcnNpb24gPSAoR2V0LUNvbnRlbnQgZGVza3RvcC9wYWNrYWdlLmpzb24gLVJhdyB8IENvbnZlcnRGcm9tLUpzb24pLnZlcnNpb24NCiAgICAgICAgICAkY29uZlZlcnNpb24gPSAoR2V0LUNvbnRlbnQgZGVza3RvcC9zcmMtdGF1cmkvdGF1cmkuY29uZi5qc29uIC1SYXcgfCBDb252ZXJ0RnJvbS1Kc29uKS52ZXJzaW9uDQogICAgICAgICAgV3JpdGUtSG9zdCAidmVyc2lvbnM6IHJvb3Q9JHJvb3RWZXJzaW9uIGRlc2t0b3A9JGRlc2t0b3BWZXJzaW9uIHRhdXJpPSRjb25mVmVyc2lvbiINCiAgICAgICAgICBpZiAoJHJvb3RWZXJzaW9uIC1uZSAkZGVza3RvcFZlcnNpb24gLW9yICRyb290VmVyc2lvbiAtbmUgJGNvbmZWZXJzaW9uKSB7DQogICAgICAgICAgICB0aHJvdyAidmVyc2lvbiBtaXNtYXRjaDogcm9vdD0kcm9vdFZlcnNpb24gZGVza3RvcD0kZGVza3RvcFZlcnNpb24gdGF1cmk9JGNvbmZWZXJzaW9uIg0KICAgICAgICAgIH0NCiAgICAgICAgICAkaGVhZGVycyA9IEB7DQogICAgICAgICAgICBBdXRob3JpemF0aW9uID0gIkJlYXJlciAkZW52OkdIX1RPS0VOIg0KICAgICAgICAgICAgQWNjZXB0ICAgICAgICA9ICdhcHBsaWNhdGlvbi92bmQuZ2l0aHViK2pzb24nDQogICAgICAgICAgICAnVXNlci1BZ2VudCcgID0gJ2RhdngtY2knDQogICAgICAgICAgfQ0KICAgICAgICAgICRyZXBvID0gJyR7eyBnaXRodWIucmVwb3NpdG9yeSB9fScNCiAgICAgICAgICAkZXhpc3RzID0gJGZhbHNlDQogICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICRyZWwgPSBJbnZva2UtUmVzdE1ldGhvZCAtTWV0aG9kIEdldCAtVXJpICJodHRwczovL2FwaS5naXRodWIuY29tL3JlcG9zLyRyZXBvL3JlbGVhc2VzL3RhZ3MvdiRyb290VmVyc2lvbiIgLUhlYWRlcnMgJGhlYWRlcnMNCiAgICAgICAgICAgICRleGlzdHMgPSAkdHJ1ZQ0KICAgICAgICAgICAgV3JpdGUtSG9zdCAicmVsZWFzZSB2JHJvb3RWZXJzaW9uIGFscmVhZHkgZXhpc3RzOiAkKCRyZWwuaHRtbF91cmwpIg0KICAgICAgICAgIH0gY2F0Y2ggew0KICAgICAgICAgICAgJGNvZGUgPSBbaW50XSRfLkV4Y2VwdGlvbi5SZXNwb25zZS5TdGF0dXNDb2RlDQogICAgICAgICAgICBpZiAoJGNvZGUgLW5lIDQwNCkgeyB0aHJvdyB9DQogICAgICAgICAgICBXcml0ZS1Ib3N0ICJyZWxlYXNlIHYkcm9vdFZlcnNpb24gbm90IGZvdW5kOyB3aWxsIGJ1aWxkLiINCiAgICAgICAgICB9DQogICAgICAgICAgInZlcnNpb249JHJvb3RWZXJzaW9uIiA+PiAkZW52OkdJVEhVQl9PVVRQVVQNCiAgICAgICAgICAiZXhpc3RzPSQoJGV4aXN0cy5Ub1N0cmluZygpLlRvTG93ZXIoKSkiID4+ICRlbnY6R0lUSFVCX09VVFBVVA0KDQogICAgICAtIG5hbWU6IEluc3RhbGwgYXBwIGRlcGVuZGVuY2llcw0KICAgICAgICBpZjogc3RlcHMubWV0YS5vdXRwdXRzLmV4aXN0cyA9PSAnZmFsc2UnDQogICAgICAgIHJ1bjogbnBtIGNpIC0tb21pdD1kZXYgLS1uby1hdWRpdCAtLW5vLWZ1bmQNCg0KICAgICAgLSBuYW1lOiBJbnN0YWxsIGRlc2t0b3AgYnVpbGQgdG9vbGluZw0KICAgICAgICBpZjogc3RlcHMubWV0YS5vdXRwdXRzLmV4aXN0cyA9PSAnZmFsc2UnDQogICAgICAgIHJ1bjogbnBtIGNpIC0tcHJlZml4IGRlc2t0b3AgLS1uby1hdWRpdCAtLW5vLWZ1bmQNCg0KICAgICAgLSBuYW1lOiBHZW5lcmF0ZSBpY29ucw0KICAgICAgICBpZjogc3RlcHMubWV0YS5vdXRwdXRzLmV4aXN0cyA9PSAnZmFsc2UnDQogICAgICAgIHdvcmtpbmctZGlyZWN0b3J5OiBkZXNrdG9wDQogICAgICAgIHJ1bjogbnB4IHRhdXJpIGljb24gYXBwLWljb24uc3ZnDQoNCiAgICAgIC0gbmFtZTogQnVpbGQgcG9ydGFibGUgZXhlDQogICAgICAgIGlmOiBzdGVwcy5tZXRhLm91dHB1dHMuZXhpc3RzID09ICdmYWxzZScNCiAgICAgICAgd29ya2luZy1kaXJlY3Rvcnk6IGRlc2t0b3ANCiAgICAgICAgcnVuOiBucHggdGF1cmkgYnVpbGQgLS1uby1idW5kbGUNCg0KICAgICAgLSBuYW1lOiBQYWNrYWdlIHBvcnRhYmxlICsgdXBkYXRlIHppcHMgYW5kIG1hbmlmZXN0DQogICAgICAgIGlmOiBzdGVwcy5tZXRhLm91dHB1dHMuZXhpc3RzID09ICdmYWxzZScNCiAgICAgICAgaWQ6IHBhY2thZ2UNCiAgICAgICAgc2hlbGw6IHB3c2gNCiAgICAgICAgcnVuOiB8DQogICAgICAgICAgJEVycm9yQWN0aW9uUHJlZmVyZW5jZSA9ICdTdG9wJw0KICAgICAgICAgICR2ZXJzaW9uID0gJyR7eyBzdGVwcy5tZXRhLm91dHB1dHMudmVyc2lvbiB9fScNCiAgICAgICAgICAkc3RhZ2UgPSBKb2luLVBhdGggJGVudjpSVU5ORVJfVEVNUCAiRGF2WC0kdmVyc2lvbi13aW42NCINCiAgICAgICAgICBOZXctSXRlbSAtSXRlbVR5cGUgRGlyZWN0b3J5IC1QYXRoICRzdGFnZSAtRm9yY2UgfCBPdXQtTnVsbA0KICAgICAgICAgIENvcHktSXRlbSAiZGVza3RvcC9zcmMtdGF1cmkvdGFyZ2V0L3JlbGVhc2UvZGF2eC1kZXNrdG9wLmV4ZSIgJHN0YWdlDQogICAgICAgICAgQ29weS1JdGVtICJwYWNrYWdlLmpzb24iICRzdGFnZQ0KICAgICAgICAgIENvcHktSXRlbSAic2VydmVyIiAkc3RhZ2UgLVJlY3Vyc2UNCiAgICAgICAgICBDb3B5LUl0ZW0gInB1YmxpYyIgJHN0YWdlIC1SZWN1cnNlDQogICAgICAgICAgQ29weS1JdGVtICJub2RlX21vZHVsZXMiICRzdGFnZSAtUmVjdXJzZQ0KICAgICAgICAgIENvcHktSXRlbSAoR2V0LUNvbW1hbmQgbm9kZSkuU291cmNlIChKb2luLVBhdGggJHN0YWdlICJub2RlLmV4ZSIpDQoNCiAgICAgICAgICAkemlwRnVsbCA9ICJEYXZYLSR2ZXJzaW9uLXdpbjY0LnppcCINCiAgICAgICAgICBpZiAoVGVzdC1QYXRoICR6aXBGdWxsKSB7IFJlbW92ZS1JdGVtICR6aXBGdWxsIC1Gb3JjZSB9DQogICAgICAgICAgQ29tcHJlc3MtQXJjaGl2ZSAtUGF0aCAoSm9pbi1QYXRoICRzdGFnZSAnKicpIC1EZXN0aW5hdGlvblBhdGggJHppcEZ1bGwgLUNvbXByZXNzaW9uTGV2ZWwgT3B0aW1hbA0KDQogICAgICAgICAgIyBVcGRhdGUgcGFja2FnZSBvbWl0cyBub2RlLmV4ZTogZXhpc3RpbmcgaW5zdGFsbHMgYWxyZWFkeSBoYXZlIGl0Lg0KICAgICAgICAgICR1cGRhdGVTdGFnZSA9IEpvaW4tUGF0aCAkZW52OlJVTk5FUl9URU1QICJEYXZYLSR2ZXJzaW9uLXVwZGF0ZSINCiAgICAgICAgICBOZXctSXRlbSAtSXRlbVR5cGUgRGlyZWN0b3J5IC1QYXRoICR1cGRhdGVTdGFnZSAtRm9yY2UgfCBPdXQtTnVsbA0KICAgICAgICAgIENvcHktSXRlbSAiZGVza3RvcC9zcmMtdGF1cmkvdGFyZ2V0L3JlbGVhc2UvZGF2eC1kZXNrdG9wLmV4ZSIgJHVwZGF0ZVN0YWdlDQogICAgICAgICAgQ29weS1JdGVtICJwYWNrYWdlLmpzb24iICR1cGRhdGVTdGFnZQ0KICAgICAgICAgIENvcHktSXRlbSAic2VydmVyIiAkdXBkYXRlU3RhZ2UgLVJlY3Vyc2UNCiAgICAgICAgICBDb3B5LUl0ZW0gInB1YmxpYyIgJHVwZGF0ZVN0YWdlIC1SZWN1cnNlDQogICAgICAgICAgQ29weS1JdGVtICJub2RlX21vZHVsZXMiICR1cGRhdGVTdGFnZSAtUmVjdXJzZQ0KICAgICAgICAgICR6aXBVcGRhdGUgPSAiRGF2WC0kdmVyc2lvbi11cGRhdGUuemlwIg0KICAgICAgICAgIGlmIChUZXN0LVBhdGggJHppcFVwZGF0ZSkgeyBSZW1vdmUtSXRlbSAkemlwVXBkYXRlIC1Gb3JjZSB9DQogICAgICAgICAgQ29tcHJlc3MtQXJjaGl2ZSAtUGF0aCAoSm9pbi1QYXRoICR1cGRhdGVTdGFnZSAnKicpIC1EZXN0aW5hdGlvblBhdGggJHppcFVwZGF0ZSAtQ29tcHJlc3Npb25MZXZlbCBPcHRpbWFsDQoNCiAgICAgICAgICAkc2hhID0gKEdldC1GaWxlSGFzaCAkemlwVXBkYXRlIC1BbGdvcml0aG0gU0hBMjU2KS5IYXNoLlRvTG93ZXIoKQ0KICAgICAgICAgICR1cmwgPSAiaHR0cHM6Ly9naXRodWIuY29tLyR7eyBnaXRodWIucmVwb3NpdG9yeSB9fS9yZWxlYXNlcy9kb3dubG9hZC92JHZlcnNpb24vJHppcFVwZGF0ZSINCiAgICAgICAgICAkbWFuaWZlc3QgPSBbb3JkZXJlZF1Aew0KICAgICAgICAgICAgdmVyc2lvbiA9ICR2ZXJzaW9uDQogICAgICAgICAgICBub3RlcyAgID0gIuino+WOi+WNs+eUqOeahOWujOaVtOeJiOivt+S4i+i9vSB3aW42NCDljIXvvJvlt7Llronoo4XnlKjmiLfkvJroh6rliqjkvb/nlKjkuI3lkKsgbm9kZS5leGUg55qE5pu05paw5YyF44CC6K6+572uIOKGkiDlhbPkuo4g5Y+v5qOA5p+l5pu05paw77yM5paw54mI5pys6Z2Z6buY5LiL6L295bm25Zyo5LiL5qyh5ZCv5Yqo5pe25a6J6KOF44CCIg0KICAgICAgICAgICAgdXJsICAgICA9ICR1cmwNCiAgICAgICAgICAgIHNoYTI1NiAgPSAkc2hhDQogICAgICAgICAgfQ0KICAgICAgICAgICRqc29uID0gJG1hbmlmZXN0IHwgQ29udmVydFRvLUpzb24gLURlcHRoIDMNCiAgICAgICAgICBbSU8uRmlsZV06OldyaXRlQWxsVGV4dCgoSm9pbi1QYXRoICRQV0QgImxhdGVzdC5qc29uIiksICRqc29uLCAoTmV3LU9iamVjdCBUZXh0LlVURjhFbmNvZGluZygkZmFsc2UpKSkNCiAgICAgICAgICBXcml0ZS1Ib3N0ICJmdWxsICR6aXBGdWxsIGJ5dGVzPSQoKEdldC1JdGVtICR6aXBGdWxsKS5MZW5ndGgpIg0KICAgICAgICAgIFdyaXRlLUhvc3QgInVwZGF0ZSAkemlwVXBkYXRlIHNoYTI1Nj0kc2hhIGJ5dGVzPSQoKEdldC1JdGVtICR6aXBVcGRhdGUpLkxlbmd0aCkiDQoNCiAgICAgIC0gbmFtZTogUHVibGlzaCBHaXRIdWIgcmVsZWFzZQ0KICAgICAgICBpZjogc3RlcHMubWV0YS5vdXRwdXRzLmV4aXN0cyA9PSAnZmFsc2UnDQogICAgICAgIHNoZWxsOiBwd3NoDQogICAgICAgIGVudjoNCiAgICAgICAgICBHSF9UT0tFTjogJHt7IHNlY3JldHMuR0lUSFVCX1RPS0VOIH19DQogICAgICAgIHJ1bjogfA0KICAgICAgICAgICRFcnJvckFjdGlvblByZWZlcmVuY2UgPSAnU3RvcCcNCiAgICAgICAgICAkdmVyc2lvbiA9ICcke3sgc3RlcHMubWV0YS5vdXRwdXRzLnZlcnNpb24gfX0nDQogICAgICAgICAgJHRhZyA9ICJ2JHZlcnNpb24iDQogICAgICAgICAgJHJlcG8gPSAnJHt7IGdpdGh1Yi5yZXBvc2l0b3J5IH19Jw0KICAgICAgICAgICRoZWFkZXJzID0gQHsNCiAgICAgICAgICAgIEF1dGhvcml6YXRpb24gPSAiQmVhcmVyICRlbnY6R0hfVE9LRU4iDQogICAgICAgICAgICBBY2NlcHQgICAgICAgID0gJ2FwcGxpY2F0aW9uL3ZuZC5naXRodWIranNvbicNCiAgICAgICAgICAgICdVc2VyLUFnZW50JyAgPSAnZGF2eC1jaScNCiAgICAgICAgICB9DQogICAgICAgICAgJHBheWxvYWQgPSBbb3JkZXJlZF1Aew0KICAgICAgICAgICAgdGFnX25hbWUgICA9ICR0YWcNCiAgICAgICAgICAgIG5hbWUgICAgICAgPSAiRGF2WCAkdGFnIg0KICAgICAgICAgICAgYm9keSAgICAgICA9IChHZXQtQ29udGVudCAiLmdpdGh1Yi9yZWxlYXNlLW5vdGVzLm1kIiAtUmF3KQ0KICAgICAgICAgICAgZHJhZnQgICAgICA9ICRmYWxzZQ0KICAgICAgICAgICAgcHJlcmVsZWFzZSA9ICRmYWxzZQ0KICAgICAgICAgICAgbGF0ZXN0ICAgICA9ICR0cnVlDQogICAgICAgICAgfSB8IENvbnZlcnRUby1Kc29uDQogICAgICAgICAgJHJlbGVhc2UgPSBJbnZva2UtUmVzdE1ldGhvZCAtTWV0aG9kIFBvc3QgYA0KICAgICAgICAgICAgLVVyaSAiaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy8kcmVwby9yZWxlYXNlcyIgYA0KICAgICAgICAgICAgLUhlYWRlcnMgJGhlYWRlcnMgYA0KICAgICAgICAgICAgLUNvbnRlbnRUeXBlICdhcHBsaWNhdGlvbi9qc29uOyBjaGFyc2V0PXV0Zi04JyBgDQogICAgICAgICAgICAtQm9keSAoW1RleHQuRW5jb2RpbmddOjpVVEY4LkdldEJ5dGVzKCRwYXlsb2FkKSkNCiAgICAgICAgICBXcml0ZS1Ib3N0ICJjcmVhdGVkIHJlbGVhc2UgJCgkcmVsZWFzZS5odG1sX3VybCkgaWQ9JCgkcmVsZWFzZS5pZCkiDQoNCiAgICAgICAgICBmb3JlYWNoICgkZmlsZSBpbiBAKCJEYXZYLSR2ZXJzaW9uLXdpbjY0LnppcCIsICJEYXZYLSR2ZXJzaW9uLXVwZGF0ZS56aXAiLCAibGF0ZXN0Lmpzb24iKSkgew0KICAgICAgICAgICAgJG5hbWUgPSBTcGxpdC1QYXRoICRmaWxlIC1MZWFmDQogICAgICAgICAgICAkdXBsb2FkID0gSW52b2tlLVJlc3RNZXRob2QgLU1ldGhvZCBQb3N0IGANCiAgICAgICAgICAgICAgLVVyaSAiaHR0cHM6Ly91cGxvYWRzLmdpdGh1Yi5jb20vcmVwb3MvJHJlcG8vcmVsZWFzZXMvJCgkcmVsZWFzZS5pZCkvYXNzZXRzP25hbWU9JG5hbWUiIGANCiAgICAgICAgICAgICAgLUhlYWRlcnMgJGhlYWRlcnMgYA0KICAgICAgICAgICAgICAtQ29udGVudFR5cGUgJ2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbScgYA0KICAgICAgICAgICAgICAtSW5GaWxlIChKb2luLVBhdGggJFBXRCAkZmlsZSkNCiAgICAgICAgICAgIFdyaXRlLUhvc3QgInVwbG9hZGVkICRuYW1lICgkKCR1cGxvYWQuc2l6ZSkgYnl0ZXMpIg0KICAgICAgICAgIH0NCg==
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  portable:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: desktop/src-tauri -> target
+
+      - name: Read version and stop if already released
+        id: meta
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $rootVersion = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          $desktopVersion = (Get-Content desktop/package.json -Raw | ConvertFrom-Json).version
+          $confVersion = (Get-Content desktop/src-tauri/tauri.conf.json -Raw | ConvertFrom-Json).version
+          Write-Host "versions: root=$rootVersion desktop=$desktopVersion tauri=$confVersion"
+          if ($rootVersion -ne $desktopVersion -or $rootVersion -ne $confVersion) {
+            throw "version mismatch: root=$rootVersion desktop=$desktopVersion tauri=$confVersion"
+          }
+          $headers = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept        = 'application/vnd.github+json'
+            'User-Agent'  = 'davx-ci'
+          }
+          $repo = '${{ github.repository }}'
+          $exists = $false
+          try {
+            $rel = Invoke-RestMethod -Method Get -Uri "https://api.github.com/repos/$repo/releases/tags/v$rootVersion" -Headers $headers
+            $exists = $true
+            Write-Host "release v$rootVersion already exists: $($rel.html_url)"
+          } catch {
+            $code = [int]$_.Exception.Response.StatusCode
+            if ($code -ne 404) { throw }
+            Write-Host "release v$rootVersion not found; will build."
+          }
+          "version=$rootVersion" >> $env:GITHUB_OUTPUT
+          "exists=$($exists.ToString().ToLower())" >> $env:GITHUB_OUTPUT
+
+      - name: Install app dependencies
+        if: steps.meta.outputs.exists == 'false'
+        run: npm ci --omit=dev --no-audit --no-fund
+
+      - name: Install desktop build tooling
+        if: steps.meta.outputs.exists == 'false'
+        run: npm ci --prefix desktop --no-audit --no-fund
+
+      - name: Generate icons
+        if: steps.meta.outputs.exists == 'false'
+        working-directory: desktop
+        run: npx tauri icon app-icon.svg
+
+      - name: Build portable exe
+        if: steps.meta.outputs.exists == 'false'
+        working-directory: desktop
+        run: npx tauri build --no-bundle
+
+      - name: Package portable + update zips and manifest
+        if: steps.meta.outputs.exists == 'false'
+        id: package
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $version = '${{ steps.meta.outputs.version }}'
+          $stage = Join-Path $env:RUNNER_TEMP "DavX-$version-win64"
+          New-Item -ItemType Directory -Path $stage -Force | Out-Null
+          Copy-Item "desktop/src-tauri/target/release/davx-desktop.exe" $stage
+          Copy-Item "package.json" $stage
+          Copy-Item "server" $stage -Recurse
+          Copy-Item "public" $stage -Recurse
+          Copy-Item "node_modules" $stage -Recurse
+          Copy-Item (Get-Command node).Source (Join-Path $stage "node.exe")
+
+          $zipFull = "DavX-$version-win64.zip"
+          if (Test-Path $zipFull) { Remove-Item $zipFull -Force }
+          Compress-Archive -Path (Join-Path $stage '*') -DestinationPath $zipFull -CompressionLevel Optimal
+
+          # Update package omits node.exe: existing installs already have it.
+          $updateStage = Join-Path $env:RUNNER_TEMP "DavX-$version-update"
+          New-Item -ItemType Directory -Path $updateStage -Force | Out-Null
+          Copy-Item "desktop/src-tauri/target/release/davx-desktop.exe" $updateStage
+          Copy-Item "package.json" $updateStage
+          Copy-Item "server" $updateStage -Recurse
+          Copy-Item "public" $updateStage -Recurse
+          Copy-Item "node_modules" $updateStage -Recurse
+          $zipUpdate = "DavX-$version-update.zip"
+          if (Test-Path $zipUpdate) { Remove-Item $zipUpdate -Force }
+          Compress-Archive -Path (Join-Path $updateStage '*') -DestinationPath $zipUpdate -CompressionLevel Optimal
+
+          $sha = (Get-FileHash $zipUpdate -Algorithm SHA256).Hash.ToLower()
+          $url = "https://github.com/${{ github.repository }}/releases/download/v$version/$zipUpdate"
+          $manifest = [ordered]@{
+            version = $version
+            notes   = "解压即用的完整版请下载 win64 包；已安装用户会自动使用不含 node.exe 的更新包。设置 → 关于 可检查更新，新版本静默下载并在下次启动时安装。"
+            url     = $url
+            sha256  = $sha
+          }
+          $json = $manifest | ConvertTo-Json -Depth 3
+          [IO.File]::WriteAllText((Join-Path $PWD "latest.json"), $json, (New-Object Text.UTF8Encoding($false)))
+          Write-Host "full $zipFull bytes=$((Get-Item $zipFull).Length)"
+          Write-Host "update $zipUpdate sha256=$sha bytes=$((Get-Item $zipUpdate).Length)"
+
+      - name: Publish GitHub release
+        if: steps.meta.outputs.exists == 'false'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $version = '${{ steps.meta.outputs.version }}'
+          $tag = "v$version"
+          $repo = '${{ github.repository }}'
+          $headers = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept        = 'application/vnd.github+json'
+            'User-Agent'  = 'davx-ci'
+          }
+          $payload = [ordered]@{
+            tag_name   = $tag
+            name       = "DavX $tag"
+            body       = (Get-Content ".github/release-notes.md" -Raw)
+            draft      = $false
+            prerelease = $false
+            latest     = $true
+          } | ConvertTo-Json
+          $release = Invoke-RestMethod -Method Post `
+            -Uri "https://api.github.com/repos/$repo/releases" `
+            -Headers $headers `
+            -ContentType 'application/json; charset=utf-8' `
+            -Body ([Text.Encoding]::UTF8.GetBytes($payload))
+          Write-Host "created release $($release.html_url) id=$($release.id)"
+
+          foreach ($file in @("DavX-$version-win64.zip", "DavX-$version-update.zip", "latest.json")) {
+            $name = Split-Path $file -Leaf
+            $upload = Invoke-RestMethod -Method Post `
+              -Uri "https://uploads.github.com/repos/$repo/releases/$($release.id)/assets?name=$name" `
+              -Headers $headers `
+              -ContentType 'application/octet-stream' `
+              -InFile (Join-Path $PWD $file)
+            Write-Host "uploaded $name ($($upload.size) bytes)"
+          }

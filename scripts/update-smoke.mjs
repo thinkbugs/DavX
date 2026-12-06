@@ -1,1 +1,220 @@
-Ly8gVXBkYXRlIHBpcGVsaW5lIHNtb2tlOiBjaGVjayAvIHNpbGVudCBkb3dubG9hZCAvIHBlbmRpbmcgaGFuZG9mZiAvIGVycm9yIHBhdGhzLgppbXBvcnQgaHR0cCBmcm9tICdub2RlOmh0dHAnOwppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcyc7CmltcG9ydCBmc3AgZnJvbSAnbm9kZTpmcy9wcm9taXNlcyc7CmltcG9ydCBvcyBmcm9tICdub2RlOm9zJzsKaW1wb3J0IHBhdGggZnJvbSAnbm9kZTpwYXRoJzsKaW1wb3J0IGNyeXB0byBmcm9tICdub2RlOmNyeXB0byc7CmltcG9ydCB7IGZpbGVVUkxUb1BhdGgsIHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCc7Cgpjb25zdCByb290ID0gZmlsZVVSTFRvUGF0aChuZXcgVVJMKCcuLicsIGltcG9ydC5tZXRhLnVybCkpOwpjb25zdCB6aXBCb2R5ID0gQnVmZmVyLmZyb20oJ1BLXHgwM1x4MDQgZGF2eCBmYWtlIHBvcnRhYmxlIHBheWxvYWRcbicucmVwZWF0KDIwMCkpOwpjb25zdCBnb29kU2hhID0gY3J5cHRvLmNyZWF0ZUhhc2goJ3NoYTI1NicpLnVwZGF0ZSh6aXBCb2R5KS5kaWdlc3QoJ2hleCcpOwoKbGV0IHBhc3MgPSAwOwpsZXQgZmFpbCA9IDA7CmZ1bmN0aW9uIG9rKGNvbmQsIG1zZywgZXh0cmEgPSAnJykgewogIGlmIChjb25kKSB7IHBhc3MrKzsgY29uc29sZS5sb2coYCAgUEFTUyAke21zZ31gKTsgfQogIGVsc2UgeyBmYWlsKys7IGNvbnNvbGUubG9nKGAgIEZBSUwgJHttc2d9JHtleHRyYSA/ICcgOjogJyArIGV4dHJhIDogJyd9YCk7IH0KfQoKbGV0IGxhdGVzdCA9IG51bGw7CmxldCBsYXRlc3RTdGF0dXMgPSAyMDA7CmxldCBhcGlSZWxlYXNlID0gbnVsbDsKbGV0IGFzc2V0ID0geyBzdGF0dXM6IDIwMCwgYm9keTogemlwQm9keSB9Owpjb25zdCBzZXJ2ZXIgPSBodHRwLmNyZWF0ZVNlcnZlcigocmVxLCByZXMpID0+IHsKICBpZiAocmVxLnVybC5zdGFydHNXaXRoKCcvbGF0ZXN0Lmpzb24nKSkgewogICAgaWYgKCFsYXRlc3QpIHsKICAgICAgcmVzLndyaXRlSGVhZChsYXRlc3RTdGF0dXMpLmVuZCgpOwogICAgICByZXR1cm47CiAgICB9CiAgICByZXMud3JpdGVIZWFkKDIwMCwgeyAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL2pzb24nIH0pOwogICAgcmVzLmVuZChKU09OLnN0cmluZ2lmeShsYXRlc3QpKTsKICAgIHJldHVybjsKICB9CiAgaWYgKHJlcS51cmwuc3RhcnRzV2l0aCgnL2Fzc2V0LnppcCcpKSB7CiAgICByZXMud3JpdGVIZWFkKGFzc2V0LnN0YXR1cywgeyAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL3ppcCcgfSk7CiAgICByZXMuZW5kKGFzc2V0LmJvZHkpOwogICAgcmV0dXJuOwogIH0KICBpZiAocmVxLnVybC5zdGFydHNXaXRoKCcvcmVwb3MvdGhpbmtidWdzL0RhdlgvcmVsZWFzZXMvbGF0ZXN0JykpIHsKICAgIGlmICghYXBpUmVsZWFzZSkgeyByZXMud3JpdGVIZWFkKDQwNCkuZW5kKCk7IHJldHVybjsgfQogICAgcmVzLndyaXRlSGVhZCgyMDAsIHsgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJyB9KTsKICAgIHJlcy5lbmQoSlNPTi5zdHJpbmdpZnkoYXBpUmVsZWFzZSkpOwogICAgcmV0dXJuOwogIH0KICBpZiAocmVxLnVybC5pbmNsdWRlcygnL3JlbGVhc2VzL2Fzc2V0cy8xJykpIHsKICAgIHJlcy53cml0ZUhlYWQoMjAwLCB7ICdDb250ZW50LVR5cGUnOiAnYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtJyB9KTsKICAgIHJlcy5lbmQoSlNPTi5zdHJpbmdpZnkoewogICAgICB2ZXJzaW9uOiAnMS40LjAnLAogICAgICBub3RlczogJ2FwaSBmbG93JywKICAgICAgdXJsOiAnaHR0cHM6Ly9naXRodWIuY29tL3RoaW5rYnVncy9EYXZYL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjQuMC9EYXZYLTEuNC4wLXdpbjY0LnppcCcsCiAgICAgIHNoYTI1NjogZ29vZFNoYSwKICAgIH0pKTsKICAgIHJldHVybjsKICB9CiAgaWYgKHJlcS51cmwuaW5jbHVkZXMoJy9yZWxlYXNlcy9hc3NldHMvMicpKSB7CiAgICByZXMud3JpdGVIZWFkKDIwMCwgeyAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbScgfSk7CiAgICByZXMuZW5kKHppcEJvZHkpOwogICAgcmV0dXJuOwogIH0KICByZXMud3JpdGVIZWFkKDQwNCkuZW5kKCk7Cn0pOwphd2FpdCBuZXcgUHJvbWlzZSgocikgPT4gc2VydmVyLmxpc3RlbigwLCAnMTI3LjAuMC4xJywgcikpOwpjb25zdCBiYXNlID0gYGh0dHA6Ly8xMjcuMC4wLjE6JHtzZXJ2ZXIuYWRkcmVzcygpLnBvcnR9YDsKcHJvY2Vzcy5lbnYuREFWWF9VUERBVEVfVVJMID0gYCR7YmFzZX0vbGF0ZXN0Lmpzb25gOwoKbGV0IHNlcSA9IDA7CmFzeW5jIGZ1bmN0aW9uIGxvYWRVcGRhdGVyKCkgewogIGNvbnN0IGhyZWYgPSBwYXRoVG9GaWxlVVJMKHBhdGguam9pbihyb290LCAnc2VydmVyJywgJ3VwZGF0ZS5qcycpKS5ocmVmICsgYD9jYXNlPSR7c2VxKyt9YDsKICByZXR1cm4gaW1wb3J0KGhyZWYpOwp9Cgpjb25zdCBtb2QgPSBhd2FpdCBsb2FkVXBkYXRlcigpOwpjb25zdCB7IGNvbXBhcmVWZXJzaW9ucywgY3JlYXRlVXBkYXRlciB9ID0gbW9kOwoKZnVuY3Rpb24gdGVtcERpcigpIHsKICByZXR1cm4gZnMubWtkdGVtcFN5bmMocGF0aC5qb2luKG9zLnRtcGRpcigpLCAnZGF2eC11cGQtJykpOwp9Cgpjb25zb2xlLmxvZygnIyB2ZXJzaW9uIGNvbXBhcmUnKTsKb2soY29tcGFyZVZlcnNpb25zKCcxLjAuMCcsICcxLjAuMCcpID09PSAwLCAnZXF1YWwgdmVyc2lvbnMnKTsKb2soY29tcGFyZVZlcnNpb25zKCcwLjIuMCcsICcwLjEwLjAnKSA8IDAsICdtaW5vciAxMCA+IDInKTsKb2soY29tcGFyZVZlcnNpb25zKCd2Mi4xLjMnLCAnMi4xLjInKSA+IDAsICd2IHByZWZpeCArIHBhdGNoJyk7Cm9rKGNvbXBhcmVWZXJzaW9ucygnMS4yJywgJzEuMi4wJykgPT09IDAsICdtaXNzaW5nIHBhdGNoIGlzIHplcm8nKTsKCmNvbnNvbGUubG9nKCcjIG5vIHJlbGVhc2UnKTsKbGF0ZXN0ID0gbnVsbDsKbGF0ZXN0U3RhdHVzID0gNDA0Owp7CiAgY29uc3QgZGlyID0gdGVtcERpcigpOwogIGNvbnN0IHUgPSBjcmVhdGVVcGRhdGVyKHsgZGF0YURpcjogZGlyLCBjdXJyZW50VmVyc2lvbjogJzEuMC4wJywgZGVza3RvcDogdHJ1ZSwgYXV0b0NoZWNrOiBmYWxzZSB9KTsKICBjb25zdCBzID0gYXdhaXQgdS5jaGVjaygpOwogIG9rKHMuc3RhdGUgPT09ICduby1yZWxlYXNlJywgJ3N0YXRlIG5vLXJlbGVhc2UnLCBzLnN0YXRlKTsKICBvayhzLmF2YWlsYWJsZSA9PT0gZmFsc2UsICdub3QgYXZhaWxhYmxlJyk7Cn0KCmNvbnNvbGUubG9nKCcjIG5ld2VyIHJlbGVhc2UgZG93bmxvYWRzIHNpbGVudGx5Jyk7CmxhdGVzdCA9IHsgdmVyc2lvbjogJzEuMS4wJywgbm90ZXM6ICdmaXhlcycsIHVybDogJy9hc3NldC56aXAnLCBzaGEyNTY6IGdvb2RTaGEgfTsKewogIGNvbnN0IGRpciA9IHRlbXBEaXIoKTsKICBjb25zdCB1ID0gY3JlYXRlVXBkYXRlcih7IGRhdGFEaXI6IGRpciwgY3VycmVudFZlcnNpb246ICcxLjAuMCcsIGRlc2t0b3A6IHRydWUsIGF1dG9DaGVjazogZmFsc2UgfSk7CiAgY29uc3QgcyA9IGF3YWl0IHUuY2hlY2soKTsKICBvayhzLnN0YXRlID09PSAnZG93bmxvYWRlZCcsICdzdGF0ZSBkb3dubG9hZGVkJywgYCR7cy5zdGF0ZX0gJHtzLmVycm9yfWApOwogIG9rKHMuYXZhaWxhYmxlID09PSB0cnVlICYmIHMubGF0ZXN0ID09PSAnMS4xLjAnLCAnbGF0ZXN0IDEuMS4wIGF2YWlsYWJsZScpOwogIG9rKEJvb2xlYW4ocy5wZW5kaW5nICYmIHMucGVuZGluZy52ZXJzaW9uID09PSAnMS4xLjAnKSwgJ3BlbmRpbmcgcmVjb3JkZWQnKTsKICBjb25zdCB7IHppcCwganNvbiB9ID0gdS5wZW5kaW5nUGF0aHMoKTsKICBvayhmcy5leGlzdHNTeW5jKHppcCkgJiYgZnMuZXhpc3RzU3luYyhqc29uKSwgJ3BlbmRpbmcgemlwICsgbWFuaWZlc3Qgb24gZGlzaycpOwogIGlmIChmcy5leGlzdHNTeW5jKHppcCkpIHsKICAgIG9rKGZzLnJlYWRGaWxlU3luYyh6aXApLmVxdWFscyh6aXBCb2R5KSwgJ2Rvd25sb2FkZWQgYnl0ZXMgbWF0Y2gnKTsKICAgIGNvbnN0IGluZm8gPSBKU09OLnBhcnNlKGZzLnJlYWRGaWxlU3luYyhqc29uLCAndXRmOCcpKTsKICAgIG9rKGluZm8uc2hhMjU2ID09PSBnb29kU2hhICYmIGluZm8udmVyc2lvbiA9PT0gJzEuMS4wJyAmJiBpbmZvLnppcCA9PT0gJ3BlbmRpbmctdXBkYXRlLnppcCcsICdwZW5kaW5nIG1hbmlmZXN0IGZpZWxkcycpOwogIH0KICBjb25zdCBzdCA9IEpTT04ucGFyc2UoZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihkaXIsICd1cGRhdGUtc3RhdHVzLmpzb24nKSwgJ3V0ZjgnKSk7CiAgb2soc3Quc3RhdGUgPT09ICdkb3dubG9hZGVkJyAmJiBzdC5jdXJyZW50ID09PSAnMS4wLjAnLCAnc3RhdHVzIHBlcnNpc3RlZCcpOwp9Cgpjb25zb2xlLmxvZygnIyByZXN0YXJ0IHBpY2tzIHVwIHBlbmRpbmcnKTsKewogIGNvbnN0IGRpciA9IHRlbXBEaXIoKTsKICBjb25zdCB1MSA9IGNyZWF0ZVVwZGF0ZXIoeyBkYXRhRGlyOiBkaXIsIGN1cnJlbnRWZXJzaW9uOiAnMS4wLjAnLCBkZXNrdG9wOiB0cnVlLCBhdXRvQ2hlY2s6IGZhbHNlIH0pOwogIGF3YWl0IHUxLmNoZWNrKCk7CiAgY29uc3QgdTIgPSBjcmVhdGVVcGRhdGVyKHsgZGF0YURpcjogZGlyLCBjdXJyZW50VmVyc2lvbjogJzEuMC4wJywgZGVza3RvcDogdHJ1ZSwgYXV0b0NoZWNrOiBmYWxzZSB9KTsKICBjb25zdCBzID0gdTIuc3RhdHVzKCk7CiAgb2socy5zdGF0ZSA9PT0gJ2Rvd25sb2FkZWQnICYmIHMuYXZhaWxhYmxlID09PSB0cnVlLCAnbG9hZFN0YXR1cyBzZWVzIHBlbmRpbmcnLCBzLnN0YXRlKTsKICBvayhzLnBlbmRpbmcgJiYgcy5wZW5kaW5nLnNoYTI1NiA9PT0gZ29vZFNoYSwgJ3BlbmRpbmcgaGFzaCBzdXJ2aXZlcyByZXN0YXJ0Jyk7Cn0KCmNvbnNvbGUubG9nKCcjIHNoYSBtaXNtYXRjaCBpcyByZWplY3RlZCcpOwpsYXRlc3QgPSB7IHZlcnNpb246ICcxLjIuMCcsIG5vdGVzOiAnJywgdXJsOiAnL2Fzc2V0LnppcCcsIHNoYTI1NjogJ2YnLnJlcGVhdCg2NCkgfTsKewogIGNvbnN0IGRpciA9IHRlbXBEaXIoKTsKICBjb25zdCB1ID0gY3JlYXRlVXBkYXRlcih7IGRhdGFEaXI6IGRpciwgY3VycmVudFZlcnNpb246ICcxLjAuMCcsIGRlc2t0b3A6IHRydWUsIGF1dG9DaGVjazogZmFsc2UgfSk7CiAgY29uc3QgcyA9IGF3YWl0IHUuY2hlY2soKTsKICBvayhzLnN0YXRlID09PSAnZXJyb3InLCAnc3RhdGUgZXJyb3InLCBgJHtzLnN0YXRlfSAke3MuZXJyb3J9YCk7CiAgb2soL1NIQS0yNTYvLnRlc3Qocy5lcnJvciB8fCAnJyksICdlcnJvciBtZW50aW9ucyBzaGEnLCBzLmVycm9yKTsKICBvayghZnMuZXhpc3RzU3luYyh1LnBlbmRpbmdQYXRocygpLnppcCksICdubyBwZW5kaW5nIHppcCBrZXB0Jyk7Cn0KCmNvbnNvbGUubG9nKCcjIG1pc3NpbmcgaGFzaCAvIGJhZCB1cmwnKTsKbGF0ZXN0ID0geyB2ZXJzaW9uOiAnMS4zLjAnLCBub3RlczogJycsIHVybDogJy9hc3NldC56aXAnIH07CnsKICBjb25zdCB1ID0gY3JlYXRlVXBkYXRlcih7IGRhdGFEaXI6IHRlbXBEaXIoKSwgY3VycmVudFZlcnNpb246ICcxLjAuMCcsIGRlc2t0b3A6IHRydWUsIGF1dG9DaGVjazogZmFsc2UgfSk7CiAgY29uc3QgcyA9IGF3YWl0IHUuY2hlY2soKTsKICBvayhzLnN0YXRlID09PSAnZXJyb3InICYmIC9TSEEtMjU2Ly50ZXN0KHMuZXJyb3IgfHwgJycpLCAnbWlzc2luZyBzaGEgZXJyb3JzJywgcy5lcnJvcik7Cn0KbGF0ZXN0ID0geyB2ZXJzaW9uOiAnMS4zLjAnLCBub3RlczogJycsIHVybDogJ2Z0cDovL2V4YW1wbGUuY29tL2EuemlwJywgc2hhMjU2OiBnb29kU2hhIH07CnsKICBjb25zdCB1ID0gY3JlYXRlVXBkYXRlcih7IGRhdGFEaXI6IHRlbXBEaXIoKSwgY3VycmVudFZlcnNpb246ICcxLjAuMCcsIGRlc2t0b3A6IHRydWUsIGF1dG9DaGVjazogZmFsc2UgfSk7CiAgY29uc3QgcyA9IGF3YWl0IHUuY2hlY2soKTsKICBvayhzLnN0YXRlID09PSAnZXJyb3InICYmIC/ljY/orq4vLnRlc3Qocy5lcnJvciB8fCAnJyksICdub24taHR0cCBwcm90b2NvbCByZWplY3RlZCcsIHMuZXJyb3IpOwp9Cgpjb25zb2xlLmxvZygnIyBjdXJyZW50IHZlcnNpb24gY2xlYW5zIHN0YWxlIHBlbmRpbmcnKTsKbGF0ZXN0ID0geyB2ZXJzaW9uOiAnMS4wLjAnLCBub3RlczogJycsIHVybDogJy9hc3NldC56aXAnLCBzaGEyNTY6IGdvb2RTaGEgfTsKewogIGNvbnN0IGRpciA9IHRlbXBEaXIoKTsKICBmcy53cml0ZUZpbGVTeW5jKHBhdGguam9pbihkaXIsICdwZW5kaW5nLXVwZGF0ZS56aXAnKSwgJ29sZCcpOwogIGZzLndyaXRlRmlsZVN5bmMocGF0aC5qb2luKGRpciwgJ3BlbmRpbmctdXBkYXRlLmpzb24nKSwgSlNPTi5zdHJpbmdpZnkoeyB2ZXJzaW9uOiAnMS4wLjAnLCBzaGEyNTY6IGdvb2RTaGEgfSkpOwogIGNvbnN0IHUgPSBjcmVhdGVVcGRhdGVyKHsgZGF0YURpcjogZGlyLCBjdXJyZW50VmVyc2lvbjogJzEuMC4wJywgZGVza3RvcDogdHJ1ZSwgYXV0b0NoZWNrOiBmYWxzZSB9KTsKICBjb25zdCBzID0gYXdhaXQgdS5jaGVjaygpOwogIG9rKHMuc3RhdGUgPT09ICdjdXJyZW50JywgJ3N0YXRlIGN1cnJlbnQnLCBzLnN0YXRlKTsKICBvayhzLmF2YWlsYWJsZSA9PT0gZmFsc2UsICdub3QgYXZhaWxhYmxlJyk7CiAgb2soIWZzLmV4aXN0c1N5bmMocGF0aC5qb2luKGRpciwgJ3BlbmRpbmctdXBkYXRlLnppcCcpKSwgJ3N0YWxlIHBlbmRpbmcgcmVtb3ZlZCcpOwp9Cgpjb25zb2xlLmxvZygnIyB3ZWIgbW9kZSBuZXZlciBkb3dubG9hZHMnKTsKbGF0ZXN0ID0geyB2ZXJzaW9uOiAnMS4xLjAnLCBub3RlczogJ3gnLCB1cmw6ICcvYXNzZXQuemlwJywgc2hhMjU2OiBnb29kU2hhIH07CnsKICBjb25zdCBkaXIgPSB0ZW1wRGlyKCk7CiAgY29uc3QgdSA9IGNyZWF0ZVVwZGF0ZXIoeyBkYXRhRGlyOiBkaXIsIGN1cnJlbnRWZXJzaW9uOiAnMS4wLjAnLCBkZXNrdG9wOiBmYWxzZSwgYXV0b0NoZWNrOiBmYWxzZSB9KTsKICBjb25zdCBzID0gYXdhaXQgdS5jaGVjaygpOwogIG9rKHMuc3RhdGUgPT09ICdhdmFpbGFibGUnLCAnc3RhdGUgYXZhaWxhYmxlJywgcy5zdGF0ZSk7CiAgb2socy5hdmFpbGFibGUgPT09IHRydWUgJiYgIXMucGVuZGluZywgJ2F2YWlsYWJsZSB3aXRob3V0IHBlbmRpbmcnKTsKICBvayghZnMuZXhpc3RzU3luYyh1LnBlbmRpbmdQYXRocygpLnppcCksICdubyB6aXAgaW4gd2ViIG1vZGUnKTsKICBvayhzLmRlc2t0b3AgPT09IGZhbHNlLCAnZGVza3RvcCBmbGFnIGZhbHNlJyk7Cn0KCmNvbnNvbGUubG9nKCcjIGV4aXN0aW5nIHBlbmRpbmcgaXMgcmV1c2VkIChubyByZS1kb3dubG9hZCknKTsKbGF0ZXN0ID0geyB2ZXJzaW9uOiAnMS4xLjAnLCBub3RlczogJ2ZpeGVzJywgdXJsOiAnL2Fzc2V0LnppcCcsIHNoYTI1NjogZ29vZFNoYSB9Owp7CiAgY29uc3QgZGlyID0gdGVtcERpcigpOwogIGNvbnN0IHUgPSBjcmVhdGVVcGRhdGVyKHsgZGF0YURpcjogZGlyLCBjdXJyZW50VmVyc2lvbjogJzEuMC4wJywgZGVza3RvcDogdHJ1ZSwgYXV0b0NoZWNrOiBmYWxzZSB9KTsKICBhd2FpdCB1LmNoZWNrKCk7CiAgYXNzZXQgPSB7IHN0YXR1czogNTAwLCBib2R5OiBCdWZmZXIuZnJvbSgnc2hvdWxkIG5vdCBkb3dubG9hZCcpIH07CiAgY29uc3QgdTIgPSBjcmVhdGVVcGRhdGVyKHsgZGF0YURpcjogZGlyLCBjdXJyZW50VmVyc2lvbjogJzEuMC4wJywgZGVza3RvcDogdHJ1ZSwgYXV0b0NoZWNrOiBmYWxzZSB9KTsKICBjb25zdCBzID0gYXdhaXQgdTIuY2hlY2soKTsKICBvayhzLnN0YXRlID09PSAnZG93bmxvYWRlZCcgJiYgIXMuZXJyb3IsICdyZXVzZXMgcGVuZGluZyB3aXRob3V0IGZldGNoJywgYCR7cy5zdGF0ZX0gJHtzLmVycm9yfWApOwogIGFzc2V0ID0geyBzdGF0dXM6IDIwMCwgYm9keTogemlwQm9keSB9Owp9Cgpjb25zb2xlLmxvZygnIyBHaXRIdWIgQVBJIGZsb3cgKGFwaS5naXRodWIuY29tICsgYXNzZXQgZW5kcG9pbnRzKScpOwpkZWxldGUgcHJvY2Vzcy5lbnYuREFWWF9VUERBVEVfVVJMOwpwcm9jZXNzLmVudi5EQVZYX1VQREFURV9BUEkgPSBiYXNlOwpjb25zdCBhcGlNb2QgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChwYXRoLmpvaW4ocm9vdCwgJ3NlcnZlcicsICd1cGRhdGUuanMnKSkuaHJlZiArIGA/YXBpPSR7c2VxKyt9YCk7CmFwaVJlbGVhc2UgPSB7CiAgdGFnX25hbWU6ICd2MS40LjAnLAogIGJvZHk6ICdyZWxlYXNlIGJvZHknLAogIGFzc2V0czogWwogICAgeyBpZDogMSwgbmFtZTogJ2xhdGVzdC5qc29uJyB9LAogICAgeyBpZDogMiwgbmFtZTogJ0RhdlgtMS40LjAtd2luNjQuemlwJyB9LAogIF0sCn07CnsKICBjb25zdCBkaXIgPSB0ZW1wRGlyKCk7CiAgY29uc3QgdSA9IGFwaU1vZC5jcmVhdGVVcGRhdGVyKHsgZGF0YURpcjogZGlyLCBjdXJyZW50VmVyc2lvbjogJzEuMy4wJywgZGVza3RvcDogdHJ1ZSwgYXV0b0NoZWNrOiBmYWxzZSB9KTsKICBjb25zdCBzID0gYXdhaXQgdS5jaGVjaygpOwogIG9rKHMuc3RhdGUgPT09ICdkb3dubG9hZGVkJyAmJiBzLmxhdGVzdCA9PT0gJzEuNC4wJywgJ0FQSSByZWxlYXNlIGRvd25sb2FkcyB0aHJvdWdoIGFzc2V0cycsIGAke3Muc3RhdGV9ICR7cy5lcnJvcn1gKTsKICBjb25zdCB6aXAgPSB1LnBlbmRpbmdQYXRocygpLnppcDsKICBvayhmcy5leGlzdHNTeW5jKHppcCkgJiYgZnMucmVhZEZpbGVTeW5jKHppcCkuZXF1YWxzKHppcEJvZHkpLCAnQVBJIGFzc2V0IGJ5dGVzIG1hdGNoJyk7Cn0KYXBpUmVsZWFzZSA9IG51bGw7CnsKICBjb25zdCB1ID0gYXBpTW9kLmNyZWF0ZVVwZGF0ZXIoeyBkYXRhRGlyOiB0ZW1wRGlyKCksIGN1cnJlbnRWZXJzaW9uOiAnMS4zLjAnLCBkZXNrdG9wOiB0cnVlLCBhdXRvQ2hlY2s6IGZhbHNlIH0pOwogIGNvbnN0IHMgPSBhd2FpdCB1LmNoZWNrKCk7CiAgb2socy5zdGF0ZSA9PT0gJ25vLXJlbGVhc2UnICYmIHMuYXZhaWxhYmxlID09PSBmYWxzZSwgJ0FQSSA0MDQgLT4gbm8gcmVsZWFzZScsIHMuc3RhdGUpOwp9CgpzZXJ2ZXIuY2xvc2UoKTsKY29uc29sZS5sb2coYFxudXBkYXRlIHNtb2tlOiAke3Bhc3N9IHBhc3NlZCwgJHtmYWlsfSBmYWlsZWRgKTsKcHJvY2Vzcy5leGl0Q29kZSA9IGZhaWwgPyAxIDogMDsK
+// Update pipeline smoke: check / silent download / pending handoff / error paths.
+import http from 'node:http';
+import fs from 'node:fs';
+import fsp from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+const root = fileURLToPath(new URL('..', import.meta.url));
+const zipBody = Buffer.from('PK\x03\x04 davx fake portable payload\n'.repeat(200));
+const goodSha = crypto.createHash('sha256').update(zipBody).digest('hex');
+
+let pass = 0;
+let fail = 0;
+function ok(cond, msg, extra = '') {
+  if (cond) { pass++; console.log(`  PASS ${msg}`); }
+  else { fail++; console.log(`  FAIL ${msg}${extra ? ' :: ' + extra : ''}`); }
+}
+
+let latest = null;
+let latestStatus = 200;
+let apiRelease = null;
+let asset = { status: 200, body: zipBody };
+const server = http.createServer((req, res) => {
+  if (req.url.startsWith('/latest.json')) {
+    if (!latest) {
+      res.writeHead(latestStatus).end();
+      return;
+    }
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    res.end(JSON.stringify(latest));
+    return;
+  }
+  if (req.url.startsWith('/asset.zip')) {
+    res.writeHead(asset.status, { 'Content-Type': 'application/zip' });
+    res.end(asset.body);
+    return;
+  }
+  if (req.url.startsWith('/repos/thinkbugs/DavX/releases/latest')) {
+    if (!apiRelease) { res.writeHead(404).end(); return; }
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    res.end(JSON.stringify(apiRelease));
+    return;
+  }
+  if (req.url.includes('/releases/assets/1')) {
+    res.writeHead(200, { 'Content-Type': 'application/octet-stream' });
+    res.end(JSON.stringify({
+      version: '1.4.0',
+      notes: 'api flow',
+      url: 'https://github.com/thinkbugs/DavX/releases/download/v1.4.0/DavX-1.4.0-win64.zip',
+      sha256: goodSha,
+    }));
+    return;
+  }
+  if (req.url.includes('/releases/assets/2')) {
+    res.writeHead(200, { 'Content-Type': 'application/octet-stream' });
+    res.end(zipBody);
+    return;
+  }
+  res.writeHead(404).end();
+});
+await new Promise((r) => server.listen(0, '127.0.0.1', r));
+const base = `http://127.0.0.1:${server.address().port}`;
+process.env.DAVX_UPDATE_URL = `${base}/latest.json`;
+
+let seq = 0;
+async function loadUpdater() {
+  const href = pathToFileURL(path.join(root, 'server', 'update.js')).href + `?case=${seq++}`;
+  return import(href);
+}
+
+const mod = await loadUpdater();
+const { compareVersions, createUpdater } = mod;
+
+function tempDir() {
+  return fs.mkdtempSync(path.join(os.tmpdir(), 'davx-upd-'));
+}
+
+console.log('# version compare');
+ok(compareVersions('1.0.0', '1.0.0') === 0, 'equal versions');
+ok(compareVersions('0.2.0', '0.10.0') < 0, 'minor 10 > 2');
+ok(compareVersions('v2.1.3', '2.1.2') > 0, 'v prefix + patch');
+ok(compareVersions('1.2', '1.2.0') === 0, 'missing patch is zero');
+
+console.log('# no release');
+latest = null;
+latestStatus = 404;
+{
+  const dir = tempDir();
+  const u = createUpdater({ dataDir: dir, currentVersion: '1.0.0', desktop: true, autoCheck: false });
+  const s = await u.check();
+  ok(s.state === 'no-release', 'state no-release', s.state);
+  ok(s.available === false, 'not available');
+}
+
+console.log('# newer release downloads silently');
+latest = { version: '1.1.0', notes: 'fixes', url: '/asset.zip', sha256: goodSha };
+{
+  const dir = tempDir();
+  const u = createUpdater({ dataDir: dir, currentVersion: '1.0.0', desktop: true, autoCheck: false });
+  const s = await u.check();
+  ok(s.state === 'downloaded', 'state downloaded', `${s.state} ${s.error}`);
+  ok(s.available === true && s.latest === '1.1.0', 'latest 1.1.0 available');
+  ok(Boolean(s.pending && s.pending.version === '1.1.0'), 'pending recorded');
+  const { zip, json } = u.pendingPaths();
+  ok(fs.existsSync(zip) && fs.existsSync(json), 'pending zip + manifest on disk');
+  if (fs.existsSync(zip)) {
+    ok(fs.readFileSync(zip).equals(zipBody), 'downloaded bytes match');
+    const info = JSON.parse(fs.readFileSync(json, 'utf8'));
+    ok(info.sha256 === goodSha && info.version === '1.1.0' && info.zip === 'pending-update.zip', 'pending manifest fields');
+  }
+  const st = JSON.parse(fs.readFileSync(path.join(dir, 'update-status.json'), 'utf8'));
+  ok(st.state === 'downloaded' && st.current === '1.0.0', 'status persisted');
+}
+
+console.log('# restart picks up pending');
+{
+  const dir = tempDir();
+  const u1 = createUpdater({ dataDir: dir, currentVersion: '1.0.0', desktop: true, autoCheck: false });
+  await u1.check();
+  const u2 = createUpdater({ dataDir: dir, currentVersion: '1.0.0', desktop: true, autoCheck: false });
+  const s = u2.status();
+  ok(s.state === 'downloaded' && s.available === true, 'loadStatus sees pending', s.state);
+  ok(s.pending && s.pending.sha256 === goodSha, 'pending hash survives restart');
+}
+
+console.log('# sha mismatch is rejected');
+latest = { version: '1.2.0', notes: '', url: '/asset.zip', sha256: 'f'.repeat(64) };
+{
+  const dir = tempDir();
+  const u = createUpdater({ dataDir: dir, currentVersion: '1.0.0', desktop: true, autoCheck: false });
+  const s = await u.check();
+  ok(s.state === 'error', 'state error', `${s.state} ${s.error}`);
+  ok(/SHA-256/.test(s.error || ''), 'error mentions sha', s.error);
+  ok(!fs.existsSync(u.pendingPaths().zip), 'no pending zip kept');
+}
+
+console.log('# missing hash / bad url');
+latest = { version: '1.3.0', notes: '', url: '/asset.zip' };
+{
+  const u = createUpdater({ dataDir: tempDir(), currentVersion: '1.0.0', desktop: true, autoCheck: false });
+  const s = await u.check();
+  ok(s.state === 'error' && /SHA-256/.test(s.error || ''), 'missing sha errors', s.error);
+}
+latest = { version: '1.3.0', notes: '', url: 'ftp://example.com/a.zip', sha256: goodSha };
+{
+  const u = createUpdater({ dataDir: tempDir(), currentVersion: '1.0.0', desktop: true, autoCheck: false });
+  const s = await u.check();
+  ok(s.state === 'error' && /协议/.test(s.error || ''), 'non-http protocol rejected', s.error);
+}
+
+console.log('# current version cleans stale pending');
+latest = { version: '1.0.0', notes: '', url: '/asset.zip', sha256: goodSha };
+{
+  const dir = tempDir();
+  fs.writeFileSync(path.join(dir, 'pending-update.zip'), 'old');
+  fs.writeFileSync(path.join(dir, 'pending-update.json'), JSON.stringify({ version: '1.0.0', sha256: goodSha }));
+  const u = createUpdater({ dataDir: dir, currentVersion: '1.0.0', desktop: true, autoCheck: false });
+  const s = await u.check();
+  ok(s.state === 'current', 'state current', s.state);
+  ok(s.available === false, 'not available');
+  ok(!fs.existsSync(path.join(dir, 'pending-update.zip')), 'stale pending removed');
+}
+
+console.log('# web mode never downloads');
+latest = { version: '1.1.0', notes: 'x', url: '/asset.zip', sha256: goodSha };
+{
+  const dir = tempDir();
+  const u = createUpdater({ dataDir: dir, currentVersion: '1.0.0', desktop: false, autoCheck: false });
+  const s = await u.check();
+  ok(s.state === 'available', 'state available', s.state);
+  ok(s.available === true && !s.pending, 'available without pending');
+  ok(!fs.existsSync(u.pendingPaths().zip), 'no zip in web mode');
+  ok(s.desktop === false, 'desktop flag false');
+}
+
+console.log('# existing pending is reused (no re-download)');
+latest = { version: '1.1.0', notes: 'fixes', url: '/asset.zip', sha256: goodSha };
+{
+  const dir = tempDir();
+  const u = createUpdater({ dataDir: dir, currentVersion: '1.0.0', desktop: true, autoCheck: false });
+  await u.check();
+  asset = { status: 500, body: Buffer.from('should not download') };
+  const u2 = createUpdater({ dataDir: dir, currentVersion: '1.0.0', desktop: true, autoCheck: false });
+  const s = await u2.check();
+  ok(s.state === 'downloaded' && !s.error, 'reuses pending without fetch', `${s.state} ${s.error}`);
+  asset = { status: 200, body: zipBody };
+}
+
+console.log('# GitHub API flow (api.github.com + asset endpoints)');
+delete process.env.DAVX_UPDATE_URL;
+process.env.DAVX_UPDATE_API = base;
+const apiMod = await import(pathToFileURL(path.join(root, 'server', 'update.js')).href + `?api=${seq++}`);
+apiRelease = {
+  tag_name: 'v1.4.0',
+  body: 'release body',
+  assets: [
+    { id: 1, name: 'latest.json' },
+    { id: 2, name: 'DavX-1.4.0-win64.zip' },
+  ],
+};
+{
+  const dir = tempDir();
+  const u = apiMod.createUpdater({ dataDir: dir, currentVersion: '1.3.0', desktop: true, autoCheck: false });
+  const s = await u.check();
+  ok(s.state === 'downloaded' && s.latest === '1.4.0', 'API release downloads through assets', `${s.state} ${s.error}`);
+  const zip = u.pendingPaths().zip;
+  ok(fs.existsSync(zip) && fs.readFileSync(zip).equals(zipBody), 'API asset bytes match');
+}
+apiRelease = null;
+{
+  const u = apiMod.createUpdater({ dataDir: tempDir(), currentVersion: '1.3.0', desktop: true, autoCheck: false });
+  const s = await u.check();
+  ok(s.state === 'no-release' && s.available === false, 'API 404 -> no release', s.state);
+}
+
+server.close();
+console.log(`\nupdate smoke: ${pass} passed, ${fail} failed`);
+process.exitCode = fail ? 1 : 0;

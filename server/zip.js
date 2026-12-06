@@ -1,1 +1,100 @@
-Ly8gTWluaW1hbCBzdHJlYW1pbmcgWklQIHdyaXRlciAoZGVmbGF0ZSwgbm8gWklQNjQpLgovLyBFbm91Z2ggZm9yICJkb3dubG9hZCBhIGZvbGRlciIsIHdoaWNoIFdlYkRBViBjYW5ub3QgZG8gaW4gb25lIHJlcXVlc3QuCmltcG9ydCB7IGRlZmxhdGVSYXdTeW5jIH0gZnJvbSAnbm9kZTp6bGliJzsKCmNvbnN0IENSQ19UQUJMRSA9ICgoKSA9PiB7CiAgY29uc3QgdCA9IG5ldyBJbnQzMkFycmF5KDI1Nik7CiAgZm9yIChsZXQgbiA9IDA7IG4gPCAyNTY7IG4rKykgewogICAgbGV0IGMgPSBuOwogICAgZm9yIChsZXQgayA9IDA7IGsgPCA4OyBrKyspIGMgPSBjICYgMSA/IDB4ZWRiODgzMjAgXiAoYyA+Pj4gMSkgOiBjID4+PiAxOwogICAgdFtuXSA9IGM7CiAgfQogIHJldHVybiB0Owp9KSgpOwoKZXhwb3J0IGZ1bmN0aW9uIGNyYzMyKGJ1ZikgewogIGxldCBjID0gLTE7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCBidWYubGVuZ3RoOyBpKyspIGMgPSBDUkNfVEFCTEVbKGMgXiBidWZbaV0pICYgMHhmZl0gXiAoYyA+Pj4gOCk7CiAgcmV0dXJuIChjIF4gLTEpID4+PiAwOwp9CgpmdW5jdGlvbiBkb3NUaW1lKGQpIHsKICBjb25zdCB0aW1lID0gKChkLmdldEhvdXJzKCkgJiAzMSkgPDwgMTEpIHwgKChkLmdldE1pbnV0ZXMoKSAmIDYzKSA8PCA1KSB8ICgoZC5nZXRTZWNvbmRzKCkgLyAyKSAmIDMxKTsKICBjb25zdCBkYXRlID0gKCgoZC5nZXRGdWxsWWVhcigpIC0gMTk4MCkgJiAxMjcpIDw8IDkpIHwgKCgoZC5nZXRNb250aCgpICsgMSkgJiAxNSkgPDwgNSkgfCAoZC5nZXREYXRlKCkgJiAzMSk7CiAgcmV0dXJuIHsgdGltZSwgZGF0ZSB9Owp9CgpleHBvcnQgY2xhc3MgWmlwV3JpdGVyIHsKICBjb25zdHJ1Y3RvcihzaW5rKSB7CiAgICB0aGlzLnNpbmsgPSBzaW5rOyAvLyAoYnVmZmVyKSA9PiBQcm9taXNlPHZvaWQ+CiAgICB0aGlzLmVudHJpZXMgPSBbXTsKICAgIHRoaXMub2Zmc2V0ID0gMDsKICB9CgogIGFzeW5jIGFkZEZpbGUobmFtZSwgZGF0YSwgbXRpbWUgPSBuZXcgRGF0ZSgpKSB7CiAgICBjb25zdCBpbnB1dCA9IEJ1ZmZlci5pc0J1ZmZlcihkYXRhKSA/IGRhdGEgOiBCdWZmZXIuZnJvbShkYXRhKTsKICAgIGNvbnN0IGNvbXByZXNzZWQgPSBkZWZsYXRlUmF3U3luYyhpbnB1dCwgeyBsZXZlbDogNiB9KTsKICAgIGNvbnN0IHVzZURlZmxhdGUgPSBjb21wcmVzc2VkLmxlbmd0aCA8IGlucHV0Lmxlbmd0aDsKICAgIGNvbnN0IGJvZHkgPSB1c2VEZWZsYXRlID8gY29tcHJlc3NlZCA6IGlucHV0OwogICAgY29uc3QgY3JjID0gY3JjMzIoaW5wdXQpOwogICAgY29uc3QgbmFtZUJ1ZiA9IEJ1ZmZlci5mcm9tKG5hbWUsICd1dGY4Jyk7CiAgICBjb25zdCB7IHRpbWUsIGRhdGUgfSA9IGRvc1RpbWUobXRpbWUpOwoKICAgIGNvbnN0IGxvY2FsID0gQnVmZmVyLmFsbG9jKDMwKTsKICAgIGxvY2FsLndyaXRlVUludDMyTEUoMHgwNDAzNGI1MCwgMCk7CiAgICBsb2NhbC53cml0ZVVJbnQxNkxFKDIwLCA0KTsKICAgIGxvY2FsLndyaXRlVUludDE2TEUoMHgwODAwLCA2KTsgLy8gVVRGLTggZmlsZW5hbWUgZmxhZwogICAgbG9jYWwud3JpdGVVSW50MTZMRSh1c2VEZWZsYXRlID8gOCA6IDAsIDgpOwogICAgbG9jYWwud3JpdGVVSW50MTZMRSh0aW1lLCAxMCk7CiAgICBsb2NhbC53cml0ZVVJbnQxNkxFKGRhdGUsIDEyKTsKICAgIGxvY2FsLndyaXRlVUludDMyTEUoY3JjLCAxNCk7CiAgICBsb2NhbC53cml0ZVVJbnQzMkxFKGJvZHkubGVuZ3RoLCAxOCk7CiAgICBsb2NhbC53cml0ZVVJbnQzMkxFKGlucHV0Lmxlbmd0aCwgMjIpOwogICAgbG9jYWwud3JpdGVVSW50MTZMRShuYW1lQnVmLmxlbmd0aCwgMjYpOwogICAgbG9jYWwud3JpdGVVSW50MTZMRSgwLCAyOCk7CgogICAgYXdhaXQgdGhpcy5zaW5rKGxvY2FsKTsKICAgIGF3YWl0IHRoaXMuc2luayhuYW1lQnVmKTsKICAgIGF3YWl0IHRoaXMuc2luayhib2R5KTsKCiAgICB0aGlzLmVudHJpZXMucHVzaCh7IG5hbWVCdWYsIGNyYywgY29tcFNpemU6IGJvZHkubGVuZ3RoLCBzaXplOiBpbnB1dC5sZW5ndGgsIHRpbWUsIGRhdGUsIG9mZnNldDogdGhpcy5vZmZzZXQsIG1ldGhvZDogdXNlRGVmbGF0ZSA/IDggOiAwIH0pOwogICAgdGhpcy5vZmZzZXQgKz0gbG9jYWwubGVuZ3RoICsgbmFtZUJ1Zi5sZW5ndGggKyBib2R5Lmxlbmd0aDsKICB9CgogIGFzeW5jIGZpbmlzaCgpIHsKICAgIGNvbnN0IHN0YXJ0ID0gdGhpcy5vZmZzZXQ7CiAgICBmb3IgKGNvbnN0IGUgb2YgdGhpcy5lbnRyaWVzKSB7CiAgICAgIGNvbnN0IGNkID0gQnVmZmVyLmFsbG9jKDQ2KTsKICAgICAgY2Qud3JpdGVVSW50MzJMRSgweDAyMDE0YjUwLCAwKTsKICAgICAgY2Qud3JpdGVVSW50MTZMRSgyMCwgNCk7CiAgICAgIGNkLndyaXRlVUludDE2TEUoMjAsIDYpOwogICAgICBjZC53cml0ZVVJbnQxNkxFKDB4MDgwMCwgOCk7CiAgICAgIGNkLndyaXRlVUludDE2TEUoZS5tZXRob2QsIDEwKTsKICAgICAgY2Qud3JpdGVVSW50MTZMRShlLnRpbWUsIDEyKTsKICAgICAgY2Qud3JpdGVVSW50MTZMRShlLmRhdGUsIDE0KTsKICAgICAgY2Qud3JpdGVVSW50MzJMRShlLmNyYywgMTYpOwogICAgICBjZC53cml0ZVVJbnQzMkxFKGUuY29tcFNpemUsIDIwKTsKICAgICAgY2Qud3JpdGVVSW50MzJMRShlLnNpemUsIDI0KTsKICAgICAgY2Qud3JpdGVVSW50MTZMRShlLm5hbWVCdWYubGVuZ3RoLCAyOCk7CiAgICAgIGNkLndyaXRlVUludDE2TEUoMCwgMzApOwogICAgICBjZC53cml0ZVVJbnQxNkxFKDAsIDMyKTsKICAgICAgY2Qud3JpdGVVSW50MTZMRSgwLCAzNCk7CiAgICAgIGNkLndyaXRlVUludDE2TEUoMCwgMzYpOwogICAgICBjZC53cml0ZVVJbnQzMkxFKDAsIDM4KTsKICAgICAgY2Qud3JpdGVVSW50MzJMRShlLm9mZnNldCwgNDIpOwogICAgICBhd2FpdCB0aGlzLnNpbmsoY2QpOwogICAgICBhd2FpdCB0aGlzLnNpbmsoZS5uYW1lQnVmKTsKICAgICAgdGhpcy5vZmZzZXQgKz0gY2QubGVuZ3RoICsgZS5uYW1lQnVmLmxlbmd0aDsKICAgIH0KICAgIGNvbnN0IGVuZCA9IEJ1ZmZlci5hbGxvYygyMik7CiAgICBlbmQud3JpdGVVSW50MzJMRSgweDA2MDU0YjUwLCAwKTsKICAgIGVuZC53cml0ZVVJbnQxNkxFKDAsIDQpOwogICAgZW5kLndyaXRlVUludDE2TEUoMCwgNik7CiAgICBlbmQud3JpdGVVSW50MTZMRSh0aGlzLmVudHJpZXMubGVuZ3RoLCA4KTsKICAgIGVuZC53cml0ZVVJbnQxNkxFKHRoaXMuZW50cmllcy5sZW5ndGgsIDEwKTsKICAgIGVuZC53cml0ZVVJbnQzMkxFKHRoaXMub2Zmc2V0IC0gc3RhcnQsIDEyKTsKICAgIGVuZC53cml0ZVVJbnQzMkxFKHN0YXJ0LCAxNik7CiAgICBlbmQud3JpdGVVSW50MTZMRSgwLCAyMCk7CiAgICBhd2FpdCB0aGlzLnNpbmsoZW5kKTsKICB9Cn0K
+// Minimal streaming ZIP writer (deflate, no ZIP64).
+// Enough for "download a folder", which WebDAV cannot do in one request.
+import { deflateRawSync } from 'node:zlib';
+
+const CRC_TABLE = (() => {
+  const t = new Int32Array(256);
+  for (let n = 0; n < 256; n++) {
+    let c = n;
+    for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+    t[n] = c;
+  }
+  return t;
+})();
+
+export function crc32(buf) {
+  let c = -1;
+  for (let i = 0; i < buf.length; i++) c = CRC_TABLE[(c ^ buf[i]) & 0xff] ^ (c >>> 8);
+  return (c ^ -1) >>> 0;
+}
+
+function dosTime(d) {
+  const time = ((d.getHours() & 31) << 11) | ((d.getMinutes() & 63) << 5) | ((d.getSeconds() / 2) & 31);
+  const date = (((d.getFullYear() - 1980) & 127) << 9) | (((d.getMonth() + 1) & 15) << 5) | (d.getDate() & 31);
+  return { time, date };
+}
+
+export class ZipWriter {
+  constructor(sink) {
+    this.sink = sink; // (buffer) => Promise<void>
+    this.entries = [];
+    this.offset = 0;
+  }
+
+  async addFile(name, data, mtime = new Date()) {
+    const input = Buffer.isBuffer(data) ? data : Buffer.from(data);
+    const compressed = deflateRawSync(input, { level: 6 });
+    const useDeflate = compressed.length < input.length;
+    const body = useDeflate ? compressed : input;
+    const crc = crc32(input);
+    const nameBuf = Buffer.from(name, 'utf8');
+    const { time, date } = dosTime(mtime);
+
+    const local = Buffer.alloc(30);
+    local.writeUInt32LE(0x04034b50, 0);
+    local.writeUInt16LE(20, 4);
+    local.writeUInt16LE(0x0800, 6); // UTF-8 filename flag
+    local.writeUInt16LE(useDeflate ? 8 : 0, 8);
+    local.writeUInt16LE(time, 10);
+    local.writeUInt16LE(date, 12);
+    local.writeUInt32LE(crc, 14);
+    local.writeUInt32LE(body.length, 18);
+    local.writeUInt32LE(input.length, 22);
+    local.writeUInt16LE(nameBuf.length, 26);
+    local.writeUInt16LE(0, 28);
+
+    await this.sink(local);
+    await this.sink(nameBuf);
+    await this.sink(body);
+
+    this.entries.push({ nameBuf, crc, compSize: body.length, size: input.length, time, date, offset: this.offset, method: useDeflate ? 8 : 0 });
+    this.offset += local.length + nameBuf.length + body.length;
+  }
+
+  async finish() {
+    const start = this.offset;
+    for (const e of this.entries) {
+      const cd = Buffer.alloc(46);
+      cd.writeUInt32LE(0x02014b50, 0);
+      cd.writeUInt16LE(20, 4);
+      cd.writeUInt16LE(20, 6);
+      cd.writeUInt16LE(0x0800, 8);
+      cd.writeUInt16LE(e.method, 10);
+      cd.writeUInt16LE(e.time, 12);
+      cd.writeUInt16LE(e.date, 14);
+      cd.writeUInt32LE(e.crc, 16);
+      cd.writeUInt32LE(e.compSize, 20);
+      cd.writeUInt32LE(e.size, 24);
+      cd.writeUInt16LE(e.nameBuf.length, 28);
+      cd.writeUInt16LE(0, 30);
+      cd.writeUInt16LE(0, 32);
+      cd.writeUInt16LE(0, 34);
+      cd.writeUInt16LE(0, 36);
+      cd.writeUInt32LE(0, 38);
+      cd.writeUInt32LE(e.offset, 42);
+      await this.sink(cd);
+      await this.sink(e.nameBuf);
+      this.offset += cd.length + e.nameBuf.length;
+    }
+    const end = Buffer.alloc(22);
+    end.writeUInt32LE(0x06054b50, 0);
+    end.writeUInt16LE(0, 4);
+    end.writeUInt16LE(0, 6);
+    end.writeUInt16LE(this.entries.length, 8);
+    end.writeUInt16LE(this.entries.length, 10);
+    end.writeUInt32LE(this.offset - start, 12);
+    end.writeUInt32LE(start, 16);
+    end.writeUInt16LE(0, 20);
+    await this.sink(end);
+  }
+}

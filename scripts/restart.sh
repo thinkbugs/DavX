@@ -1,1 +1,30 @@
-IyEvYmluL2Jhc2gKIyBSZXN0YXJ0IGhlbHBlci4gVXNlcyBhIHBpZGZpbGUgc28gd2UgbmV2ZXIgcGtpbGwgYnkgYSBwYXR0ZXJuIHRoYXQgYWxzbwojIG1hdGNoZXMgdGhpcyB2ZXJ5IGNvbW1hbmQgbGluZS4KY2QgL21udC93b3JrL2RhdngKUE9SVD0iJHsxOi04Nzg3fSIKCnN0b3AoKSB7CiAgbG9jYWwgbmFtZT0iJDEiCiAgbG9jYWwgZj0iL3RtcC8kbmFtZS5waWQiCiAgaWYgWyAtZiAiJGYiIF07IHRoZW4KICAgIGtpbGwgLTkgIiQoY2F0ICIkZiIpIiAyPi9kZXYvbnVsbAogICAgcm0gLWYgIiRmIgogIGZpCn0KCnN0b3AgYXBwCnN0b3AgbW9jawpzbGVlcCAxCgpzZXRzaWQgbm9kZSBtb2NrL3dlYmRhdi1zZXJ2ZXIuanMgPC9kZXYvbnVsbCA+L3RtcC9tb2NrLmxvZyAyPiYxICYKZWNobyAkISA+IC90bXAvbW9jay5waWQKc2V0c2lkIG5vZGUgc2VydmVyL2luZGV4LmpzIDwvZGV2L251bGwgPi90bXAvYXBwLmxvZyAyPiYxICYKZWNobyAkISA+IC90bXAvYXBwLnBpZAoKZm9yIGkgaW4gJChzZXEgMSA0MCk7IGRvCiAgaWYgY3VybCAtcyAtbyAvZGV2L251bGwgImh0dHA6Ly8xMjcuMC4wLjE6JFBPUlQvIjsgdGhlbiBicmVhazsgZmkKICBzbGVlcCAwLjI1CmRvbmUKZWNobyAiYXBwOiAgJChoZWFkIC0xIC90bXAvYXBwLmxvZykiCmVjaG8gIm1vY2s6ICQoaGVhZCAtMSAvdG1wL21vY2subG9nKSIK
+#!/bin/bash
+# Restart helper. Uses a pidfile so we never pkill by a pattern that also
+# matches this very command line.
+cd /mnt/work/davx
+PORT="${1:-8787}"
+
+stop() {
+  local name="$1"
+  local f="/tmp/$name.pid"
+  if [ -f "$f" ]; then
+    kill -9 "$(cat "$f")" 2>/dev/null
+    rm -f "$f"
+  fi
+}
+
+stop app
+stop mock
+sleep 1
+
+setsid node mock/webdav-server.js </dev/null >/tmp/mock.log 2>&1 &
+echo $! > /tmp/mock.pid
+setsid node server/index.js </dev/null >/tmp/app.log 2>&1 &
+echo $! > /tmp/app.pid
+
+for i in $(seq 1 40); do
+  if curl -s -o /dev/null "http://127.0.0.1:$PORT/"; then break; fi
+  sleep 0.25
+done
+echo "app:  $(head -1 /tmp/app.log)"
+echo "mock: $(head -1 /tmp/mock.log)"

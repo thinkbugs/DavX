@@ -1,1 +1,156 @@
-Ly8gTG9jYWwgZmlsZXN5c3RlbSBicm93c2luZy9jb3B5IEFQSSB0ZXN0cyBvbiBhIHRocm93YXdheSBkZXNrdG9wLW1vZGUgbm9kZS4KaW1wb3J0IHsgc3Bhd24gfSBmcm9tICdub2RlOmNoaWxkX3Byb2Nlc3MnOwppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcyc7CmltcG9ydCBuZXQgZnJvbSAnbm9kZTpuZXQnOwppbXBvcnQgb3MgZnJvbSAnbm9kZTpvcyc7CmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCc7Cgpjb25zdCBST09UID0gcGF0aC5yZXNvbHZlKCcuJyk7CmNvbnN0IFRNUCA9IGZzLm1rZHRlbXBTeW5jKHBhdGguam9pbihvcy50bXBkaXIoKSwgJ2RhdngtbG9jYWxmcy0nKSk7CmNvbnN0IEZTUk9PVCA9IHBhdGguam9pbihUTVAsICdmcycpOwpjb25zdCBTVE9SRSA9IHBhdGguam9pbihUTVAsICdkYXRhJyk7CmNvbnN0IENPTkZJRyA9IHBhdGguam9pbihUTVAsICdjb25maWcuanNvbicpOwpjb25zdCBVU0VSID0gJ2RhdngnOwpjb25zdCBQQVNTID0gJ2RhdngnOwpjb25zdCBBVVRIID0gJ0Jhc2ljICcgKyBCdWZmZXIuZnJvbShgJHtVU0VSfToke1BBU1N9YCkudG9TdHJpbmcoJ2Jhc2U2NCcpOwpjb25zdCBUQUcgPSBgbGYtJHtEYXRlLm5vdygpLnRvU3RyaW5nKDM2KX1gOwpjb25zdCByZXN1bHRzID0gW107CmNvbnN0IG9rID0gKG5hbWUsIGNvbmQsIGRldGFpbCA9ICcnKSA9PiB7CiAgcmVzdWx0cy5wdXNoKHsgbmFtZSwgcGFzczogISFjb25kLCBkZXRhaWwgfSk7CiAgaWYgKCFjb25kKSBjb25zb2xlLmxvZyhgRkFJTCAgJHtuYW1lfSAgJHtkZXRhaWx9YCk7Cn07CmNvbnN0IHNsZWVwID0gKG1zKSA9PiBuZXcgUHJvbWlzZSgocikgPT4gc2V0VGltZW91dChyLCBtcykpOwoKY29uc3QgZnJlZVBvcnQgPSAoKSA9PiBuZXcgUHJvbWlzZSgocmVzb2x2ZSkgPT4gewogIGNvbnN0IHMgPSBuZXQuY3JlYXRlU2VydmVyKCk7CiAgcy5saXN0ZW4oMCwgJzEyNy4wLjAuMScsICgpID0+IHsgY29uc3QgcCA9IHMuYWRkcmVzcygpLnBvcnQ7IHMuY2xvc2UoKCkgPT4gcmVzb2x2ZShwKSk7IH0pOwp9KTsKCmZzLm1rZGlyU3luYyhwYXRoLmpvaW4oRlNST09ULCAnc3ViJyksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwpmcy53cml0ZUZpbGVTeW5jKHBhdGguam9pbihGU1JPT1QsICdhLnR4dCcpLCAnbG9jYWwtYVxuJyk7CmZzLndyaXRlRmlsZVN5bmMocGF0aC5qb2luKEZTUk9PVCwgJ3N1YicsICdiLnR4dCcpLCAnbG9jYWwtYlxuJyk7Cgpjb25zdCBQT1JUID0gYXdhaXQgZnJlZVBvcnQoKTsKY29uc3QgQkFTRSA9IGBodHRwOi8vMTI3LjAuMC4xOiR7UE9SVH1gOwpsZXQgbm9kZTsKYXN5bmMgZnVuY3Rpb24gcmVxKHAsIHsgbWV0aG9kID0gJ0dFVCcsIGJvZHksIGhlYWRlcnMgPSB7fSB9ID0ge30pIHsKICBjb25zdCBoID0geyBBdXRob3JpemF0aW9uOiBBVVRILCAuLi5oZWFkZXJzIH07CiAgaWYgKGJvZHkgIT09IHVuZGVmaW5lZCkgaFsnQ29udGVudC1UeXBlJ10gPSAnYXBwbGljYXRpb24vanNvbic7CiAgY29uc3QgcmVzID0gYXdhaXQgZmV0Y2goQkFTRSArIHAsIHsgbWV0aG9kLCBoZWFkZXJzOiBoLCBib2R5OiBib2R5ID09PSB1bmRlZmluZWQgPyB1bmRlZmluZWQgOiBKU09OLnN0cmluZ2lmeShib2R5KSB9KTsKICBjb25zdCBjdCA9IHJlcy5oZWFkZXJzLmdldCgnY29udGVudC10eXBlJykgfHwgJyc7CiAgcmV0dXJuIHsgc3RhdHVzOiByZXMuc3RhdHVzLCBkYXRhOiBjdC5pbmNsdWRlcygnanNvbicpID8gYXdhaXQgcmVzLmpzb24oKSA6IGF3YWl0IHJlcy50ZXh0KCkgfTsKfQpjb25zdCBlbmMgPSBlbmNvZGVVUklDb21wb25lbnQ7Cgp0cnkgewogIG5vZGUgPSBzcGF3bihwcm9jZXNzLmV4ZWNQYXRoLCBbJ3NlcnZlci9pbmRleC5qcyddLCB7CiAgICBjd2Q6IFJPT1QsCiAgICBzdGRpbzogJ2lnbm9yZScsCiAgICBlbnY6IHsKICAgICAgLi4ucHJvY2Vzcy5lbnYsIFBPUlQ6IFN0cmluZyhQT1JUKSwgREFWWF9IT1NUOiAnMTI3LjAuMC4xJywKICAgICAgREFWWF9DT05GSUc6IENPTkZJRywgREFWWF9ST09UOiBTVE9SRSwgREFWWF9ERVNLVE9QOiAnMScsIERBVlhfU1VQRVJWSVNFRDogJzAnLAogICAgfSwKICB9KTsKICBsZXQgdXAgPSBmYWxzZTsKICBmb3IgKGxldCBpID0gMDsgaSA8IDgwOyBpKyspIHsKICAgIHRyeSB7IGlmICgoYXdhaXQgcmVxKCcvYXBpL3NldHRpbmdzJykpLnN0YXR1cyA9PT0gMjAwKSB7IHVwID0gdHJ1ZTsgYnJlYWs7IH0gfSBjYXRjaCB7IC8qIHN0YXJ0aW5nICovIH0KICAgIGF3YWl0IHNsZWVwKDE1MCk7CiAgfQogIGlmICghdXApIHRocm93IG5ldyBFcnJvcigndGVtcCBub2RlIGRpZCBub3Qgc3RhcnQnKTsKICBvaygnZGVza3RvcCBub2RlIHJlcG9ydHMgbG9jYWwgZmlsZXN5c3RlbSBhY2Nlc3MnLCAoYXdhaXQgcmVxKCcvYXBpL3NldHRpbmdzJykpLmRhdGEucnVudGltZS5sb2NhbEZzID09PSB0cnVlKTsKCiAgY29uc3Qgcm9vdHMgPSBhd2FpdCByZXEoJy9hcGkvbG9jYWwvcm9vdHMnKTsKICBvaygncm9vdHMgbGlzdHMgc3BlY2lhbCBmb2xkZXJzIGFuZCBkcml2ZXMnLCByb290cy5zdGF0dXMgPT09IDIwMCAmJiByb290cy5kYXRhLmhvbWUKICAgICYmIEFycmF5LmlzQXJyYXkocm9vdHMuZGF0YS5yb290cykgJiYgcm9vdHMuZGF0YS5yb290cy5sZW5ndGggPj0gMSwgSlNPTi5zdHJpbmdpZnkocm9vdHMuZGF0YS5ob21lKSk7CgogIGNvbnN0IGxpc3QgPSBhd2FpdCByZXEoYC9hcGkvbG9jYWwvbGlzdD9wYXRoPSR7ZW5jKEZTUk9PVCl9YCk7CiAgY29uc3QgbmFtZXMgPSAobGlzdC5kYXRhLml0ZW1zIHx8IFtdKS5tYXAoKGkpID0+IGkubmFtZSk7CiAgb2soJ2xpc3RzIGFueSBsb2NhbCBkaXJlY3RvcnknLCBsaXN0LnN0YXR1cyA9PT0gMjAwICYmIG5hbWVzLmluY2x1ZGVzKCdhLnR4dCcpICYmIG5hbWVzLmluY2x1ZGVzKCdzdWInKSwgSlNPTi5zdHJpbmdpZnkobmFtZXMpKTsKICBjb25zdCBmaWxlTGlzdCA9IGF3YWl0IHJlcShgL2FwaS9sb2NhbC9saXN0P3BhdGg9JHtlbmMocGF0aC5qb2luKEZTUk9PVCwgJ2EudHh0JykpfWApOwogIG9rKCdyZWplY3RzIGxpc3RpbmcgYSBmaWxlIGFzIGEgZGlyZWN0b3J5JywgZmlsZUxpc3Quc3RhdHVzID09PSA0MDAsIFN0cmluZyhmaWxlTGlzdC5zdGF0dXMpKTsKCiAgY29uc3QgdXAxID0gYXdhaXQgZmV0Y2goYCR7QkFTRX0vYXBpL2xvY2FsL3VwbG9hZD9kaXI9JHtlbmMoRlNST09UKX0mbmFtZT0ke2VuYygndXBsb2FkZWQudHh0Jyl9YCwgewogICAgbWV0aG9kOiAnUFVUJywgaGVhZGVyczogeyBBdXRob3JpemF0aW9uOiBBVVRIIH0sIGJvZHk6ICd1cGxvYWRlZFxuJywKICB9KTsKICBvaygndXBsb2FkIHRvIGEgbG9jYWwgZGlyZWN0b3J5JywgdXAxLnN0YXR1cyA9PT0gMjAwICYmIGZzLnJlYWRGaWxlU3luYyhwYXRoLmpvaW4oRlNST09ULCAndXBsb2FkZWQudHh0JyksICd1dGY4JykgPT09ICd1cGxvYWRlZFxuJywgU3RyaW5nKHVwMS5zdGF0dXMpKTsKCiAgY29uc3QgcHYgPSBhd2FpdCBmZXRjaChgJHtCQVNFfS9hcGkvbG9jYWwvcHJldmlldz9wYXRoPSR7ZW5jKHBhdGguam9pbihGU1JPT1QsICd1cGxvYWRlZC50eHQnKSl9YCwgeyBoZWFkZXJzOiB7IEF1dGhvcml6YXRpb246IEFVVEggfSB9KTsKICBjb25zdCBwdlRleHQgPSBhd2FpdCBwdi50ZXh0KCk7CiAgb2soJ2xvY2FsIHByZXZpZXcga2VlcHMgdGV4dCBpbmxpbmUnLCBwdi5zdGF0dXMgPT09IDIwMCAmJiAvdGV4dFwvcGxhaW4vLnRlc3QocHYuaGVhZGVycy5nZXQoJ2NvbnRlbnQtdHlwZScpIHx8ICcnKSAmJiBwdlRleHQgPT09ICd1cGxvYWRlZFxuJywgcHYuaGVhZGVycy5nZXQoJ2NvbnRlbnQtdHlwZScpKTsKCiAgLy8gY29uZmxpY3QgcG9saWN5IGFwcGxpZXMgdG8gbG9jYWwgdXBsb2FkcwogIGF3YWl0IHJlcSgnL2FwaS9zZXR0aW5ncycsIHsgbWV0aG9kOiAnUEFUQ0gnLCBib2R5OiB7IHRyYW5zZmVyOiB7IGNvbmZsaWN0OiAnc2tpcCcgfSB9IH0pOwogIGNvbnN0IHNraXBVcCA9IGF3YWl0IGZldGNoKGAke0JBU0V9L2FwaS9sb2NhbC91cGxvYWQ/ZGlyPSR7ZW5jKEZTUk9PVCl9Jm5hbWU9JHtlbmMoJ2EudHh0Jyl9YCwgewogICAgbWV0aG9kOiAnUFVUJywgaGVhZGVyczogeyBBdXRob3JpemF0aW9uOiBBVVRIIH0sIGJvZHk6ICdub3BlXG4nLAogIH0pOwogIGNvbnN0IHNraXBKc29uID0gYXdhaXQgc2tpcFVwLmpzb24oKTsKICBvaygnbG9jYWwgdXBsb2FkIGhvbm91cnMgc2tpcCcsIHNraXBVcC5zdGF0dXMgPT09IDQwOSAmJiBza2lwSnNvbi5za2lwcGVkID09PSB0cnVlLCBgJHtza2lwVXAuc3RhdHVzfWApOwogIGF3YWl0IHJlcSgnL2FwaS9zZXR0aW5ncycsIHsgbWV0aG9kOiAnUEFUQ0gnLCBib2R5OiB7IHRyYW5zZmVyOiB7IGNvbmZsaWN0OiAncmVuYW1lJyB9IH0gfSk7CiAgY29uc3QgcmVuVXAgPSBhd2FpdCBmZXRjaChgJHtCQVNFfS9hcGkvbG9jYWwvdXBsb2FkP2Rpcj0ke2VuYyhGU1JPT1QpfSZuYW1lPSR7ZW5jKCdhLnR4dCcpfWAsIHsKICAgIG1ldGhvZDogJ1BVVCcsIGhlYWRlcnM6IHsgQXV0aG9yaXphdGlvbjogQVVUSCB9LCBib2R5OiAncmVuYW1lZFxuJywKICB9KTsKICBjb25zdCByZW5Kc29uID0gYXdhaXQgcmVuVXAuanNvbigpOwogIG9rKCdsb2NhbCB1cGxvYWQgaG9ub3VycyByZW5hbWUnLCByZW5VcC5zdGF0dXMgPT09IDIwMCAmJiByZW5Kc29uLnBhdGguZW5kc1dpdGgoJ2EgKDEpLnR4dCcpCiAgICAmJiBmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKEZTUk9PVCwgJ2EgKDEpLnR4dCcpLCAndXRmOCcpID09PSAncmVuYW1lZFxuJywgSlNPTi5zdHJpbmdpZnkocmVuSnNvbikpOwoKICAvLyBzZXJ2ZXItc2lkZSBsb2NhbCA8LT4gcmVtb3RlIGNvcGllcwogIGNvbnN0IGVtYiA9IGF3YWl0IHJlcSgnL2FwaS9jb25uZWN0JywgeyBtZXRob2Q6ICdQT1NUJywgYm9keTogeyBlbWJlZGRlZDogdHJ1ZSB9IH0pOwogIGNvbnN0IHNpZCA9IGVtYi5kYXRhPy5zZXNzaW9uOwogIG9rKCdlbWJlZGRlZCBzZXNzaW9uIGZvciBwZWVyIGNvcGllcycsIGVtYi5zdGF0dXMgPT09IDIwMCAmJiAhIXNpZCk7CiAgYXdhaXQgcmVxKCcvYXBpL3NldHRpbmdzJywgeyBtZXRob2Q6ICdQQVRDSCcsIGJvZHk6IHsgdHJhbnNmZXI6IHsgY29uZmxpY3Q6ICdvdmVyd3JpdGUnIH0gfSB9KTsKCiAgY29uc3QgdG9SZW1vdGUgPSBhd2FpdCByZXEoJy9hcGkvbG9jYWwvY29weScsIHsKICAgIG1ldGhvZDogJ1BPU1QnLAogICAgYm9keTogeyBkaXJlY3Rpb246ICd1cGxvYWQnLCBsb2NhbFBhdGg6IHBhdGguam9pbihGU1JPT1QsICdhLnR4dCcpLCB0b1Nlc3Npb246IHNpZCwgdG9EaXI6ICcvJyB9LAogIH0pOwogIGNvbnN0IHJlbW90ZUdldCA9IGF3YWl0IGZldGNoKGAke0JBU0V9L2FwaS9kb3dubG9hZD9wYXRoPSR7ZW5jKCcvYS50eHQnKX1gLCB7IGhlYWRlcnM6IHsgQXV0aG9yaXphdGlvbjogQVVUSCwgJ3gtZGF2LXNlc3Npb24nOiBzaWQgfSB9KTsKICBvaygnbG9jYWwgZmlsZSAtPiByZW1vdGUgY29weScsIHRvUmVtb3RlLnN0YXR1cyA9PT0gMjAwICYmIChhd2FpdCByZW1vdGVHZXQudGV4dCgpKSA9PT0gJ2xvY2FsLWFcbicsIGAke3RvUmVtb3RlLnN0YXR1c31gKTsKCiAgY29uc3QgZGlyVG9SZW1vdGUgPSBhd2FpdCByZXEoJy9hcGkvbG9jYWwvY29weScsIHsKICAgIG1ldGhvZDogJ1BPU1QnLAogICAgYm9keTogeyBkaXJlY3Rpb246ICd1cGxvYWQnLCBsb2NhbFBhdGg6IHBhdGguam9pbihGU1JPT1QsICdzdWInKSwgdG9TZXNzaW9uOiBzaWQsIHRvRGlyOiAnLycgfSwKICB9KTsKICBjb25zdCByZW1vdGVTdWIgPSBhd2FpdCByZXEoJy9hcGkvbGlzdD9wYXRoPSUyRnN1YicsIHsgaGVhZGVyczogeyAneC1kYXYtc2Vzc2lvbic6IHNpZCB9IH0pOwogIG9rKCdsb2NhbCBkaXJlY3RvcnkgLT4gcmVtb3RlIHRyZWUnLCBkaXJUb1JlbW90ZS5zdGF0dXMgPT09IDIwMCAmJiAocmVtb3RlU3ViLmRhdGEuaXRlbXMgfHwgW10pLnNvbWUoKGkpID0+IGkubmFtZSA9PT0gJ2IudHh0JyksIEpTT04uc3RyaW5naWZ5KHJlbW90ZVN1Yi5kYXRhKSk7CgogIGNvbnN0IG5ld0ZzID0gcGF0aC5qb2luKFRNUCwgJ2Rvd25sb2FkcycpOwogIGZzLm1rZGlyU3luYyhuZXdGcywgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgYXdhaXQgZmV0Y2goYCR7QkFTRX0vYXBpL3VwbG9hZD9kaXI9JTJGJm5hbWU9JHtlbmMoYCR7VEFHfS1yZW1vdGUudHh0YCl9YCwgewogICAgbWV0aG9kOiAnUFVUJywgaGVhZGVyczogeyBBdXRob3JpemF0aW9uOiBBVVRILCAneC1kYXYtc2Vzc2lvbic6IHNpZCB9LCBib2R5OiAncmVtb3RlLWZpbGVcbicsCiAgfSk7CiAgY29uc3QgdG9Mb2NhbCA9IGF3YWl0IHJlcSgnL2FwaS9sb2NhbC9jb3B5JywgewogICAgbWV0aG9kOiAnUE9TVCcsCiAgICBib2R5OiB7IGRpcmVjdGlvbjogJ2Rvd25sb2FkJywgZnJvbVNlc3Npb246IHNpZCwgZnJvbVBhdGg6IGAvJHtUQUd9LXJlbW90ZS50eHRgLCB0b0RpcjogbmV3RnMgfSwKICB9KTsKICBvaygncmVtb3RlIGZpbGUgLT4gbG9jYWwgY29weScsIHRvTG9jYWwuc3RhdHVzID09PSAyMDAgJiYgZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihuZXdGcywgYCR7VEFHfS1yZW1vdGUudHh0YCksICd1dGY4JykgPT09ICdyZW1vdGUtZmlsZVxuJywgYCR7dG9Mb2NhbC5zdGF0dXN9YCk7CiAgY29uc3QgdHJlZVRvTG9jYWwgPSBhd2FpdCByZXEoJy9hcGkvbG9jYWwvY29weScsIHsKICAgIG1ldGhvZDogJ1BPU1QnLAogICAgYm9keTogeyBkaXJlY3Rpb246ICdkb3dubG9hZCcsIGZyb21TZXNzaW9uOiBzaWQsIGZyb21QYXRoOiAnL3N1YicsIHRvRGlyOiBuZXdGcyB9LAogIH0pOwogIG9rKCdyZW1vdGUgZGlyZWN0b3J5IC0+IGxvY2FsIHRyZWUnLCB0cmVlVG9Mb2NhbC5zdGF0dXMgPT09IDIwMCAmJiBmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKG5ld0ZzLCAnc3ViJywgJ2IudHh0JyksICd1dGY4JykgPT09ICdsb2NhbC1iXG4nLCBgJHt0cmVlVG9Mb2NhbC5zdGF0dXN9YCk7CgogIC8vIGNvbmZsaWN0IG9uIHJlbW90ZSAtPiBsb2NhbAogIGF3YWl0IHJlcSgnL2FwaS9zZXR0aW5ncycsIHsgbWV0aG9kOiAnUEFUQ0gnLCBib2R5OiB7IHRyYW5zZmVyOiB7IGNvbmZsaWN0OiAnc2tpcCcgfSB9IH0pOwogIGNvbnN0IHNraXBEb3duID0gYXdhaXQgcmVxKCcvYXBpL2xvY2FsL2NvcHknLCB7CiAgICBtZXRob2Q6ICdQT1NUJywKICAgIGJvZHk6IHsgZGlyZWN0aW9uOiAnZG93bmxvYWQnLCBmcm9tU2Vzc2lvbjogc2lkLCBmcm9tUGF0aDogYC8ke1RBR30tcmVtb3RlLnR4dGAsIHRvRGlyOiBuZXdGcyB9LAogIH0pOwogIG9rKCdyZW1vdGUgLT4gbG9jYWwgaG9ub3VycyBza2lwJywgc2tpcERvd24uc3RhdHVzID09PSAyMDAgJiYgc2tpcERvd24uZGF0YS5za2lwcGVkID09PSB0cnVlLCBKU09OLnN0cmluZ2lmeShza2lwRG93bi5kYXRhKSk7CiAgYXdhaXQgcmVxKCcvYXBpL3NldHRpbmdzJywgeyBtZXRob2Q6ICdQQVRDSCcsIGJvZHk6IHsgdHJhbnNmZXI6IHsgY29uZmxpY3Q6ICdyZW5hbWUnIH0gfSB9KTsKICBjb25zdCByZW5Eb3duID0gYXdhaXQgcmVxKCcvYXBpL2xvY2FsL2NvcHknLCB7CiAgICBtZXRob2Q6ICdQT1NUJywKICAgIGJvZHk6IHsgZGlyZWN0aW9uOiAnZG93bmxvYWQnLCBmcm9tU2Vzc2lvbjogc2lkLCBmcm9tUGF0aDogYC8ke1RBR30tcmVtb3RlLnR4dGAsIHRvRGlyOiBuZXdGcyB9LAogIH0pOwogIG9rKCdyZW1vdGUgLT4gbG9jYWwgaG9ub3VycyByZW5hbWUnLCByZW5Eb3duLnN0YXR1cyA9PT0gMjAwICYmIHJlbkRvd24uZGF0YS5wYXRoLmVuZHNXaXRoKGAke1RBR30tcmVtb3RlICgxKS50eHRgKSwgSlNPTi5zdHJpbmdpZnkocmVuRG93bi5kYXRhKSk7Cn0gZmluYWxseSB7CiAgdHJ5IHsgbm9kZT8ua2lsbCgpOyB9IGNhdGNoIHsgLyogaWdub3JlICovIH0KICBhd2FpdCBzbGVlcCgzMDApOwogIGZzLnJtU3luYyhUTVAsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KTsKfQoKY29uc3QgcGFzcyA9IHJlc3VsdHMuZmlsdGVyKChyKSA9PiByLnBhc3MpLmxlbmd0aDsKY29uc29sZS5sb2coYFxuJHtwYXNzfS8ke3Jlc3VsdHMubGVuZ3RofSBsb2NhbC1mcyBjaGVja3MgcGFzc2VkYCk7CmlmIChwYXNzICE9PSByZXN1bHRzLmxlbmd0aCkgewogIGZvciAoY29uc3QgciBvZiByZXN1bHRzLmZpbHRlcigoeCkgPT4gIXgucGFzcykpIGNvbnNvbGUubG9nKGAgLSAke3IubmFtZX06ICR7ci5kZXRhaWx9YCk7CiAgcHJvY2Vzcy5leGl0Q29kZSA9IDE7Cn0K
+// Local filesystem browsing/copy API tests on a throwaway desktop-mode node.
+import { spawn } from 'node:child_process';
+import fs from 'node:fs';
+import net from 'node:net';
+import os from 'node:os';
+import path from 'node:path';
+
+const ROOT = path.resolve('.');
+const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'davx-localfs-'));
+const FSROOT = path.join(TMP, 'fs');
+const STORE = path.join(TMP, 'data');
+const CONFIG = path.join(TMP, 'config.json');
+const USER = 'davx';
+const PASS = 'davx';
+const AUTH = 'Basic ' + Buffer.from(`${USER}:${PASS}`).toString('base64');
+const TAG = `lf-${Date.now().toString(36)}`;
+const results = [];
+const ok = (name, cond, detail = '') => {
+  results.push({ name, pass: !!cond, detail });
+  if (!cond) console.log(`FAIL  ${name}  ${detail}`);
+};
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+const freePort = () => new Promise((resolve) => {
+  const s = net.createServer();
+  s.listen(0, '127.0.0.1', () => { const p = s.address().port; s.close(() => resolve(p)); });
+});
+
+fs.mkdirSync(path.join(FSROOT, 'sub'), { recursive: true });
+fs.writeFileSync(path.join(FSROOT, 'a.txt'), 'local-a\n');
+fs.writeFileSync(path.join(FSROOT, 'sub', 'b.txt'), 'local-b\n');
+
+const PORT = await freePort();
+const BASE = `http://127.0.0.1:${PORT}`;
+let node;
+async function req(p, { method = 'GET', body, headers = {} } = {}) {
+  const h = { Authorization: AUTH, ...headers };
+  if (body !== undefined) h['Content-Type'] = 'application/json';
+  const res = await fetch(BASE + p, { method, headers: h, body: body === undefined ? undefined : JSON.stringify(body) });
+  const ct = res.headers.get('content-type') || '';
+  return { status: res.status, data: ct.includes('json') ? await res.json() : await res.text() };
+}
+const enc = encodeURIComponent;
+
+try {
+  node = spawn(process.execPath, ['server/index.js'], {
+    cwd: ROOT,
+    stdio: 'ignore',
+    env: {
+      ...process.env, PORT: String(PORT), DAVX_HOST: '127.0.0.1',
+      DAVX_CONFIG: CONFIG, DAVX_ROOT: STORE, DAVX_DESKTOP: '1', DAVX_SUPERVISED: '0',
+    },
+  });
+  let up = false;
+  for (let i = 0; i < 80; i++) {
+    try { if ((await req('/api/settings')).status === 200) { up = true; break; } } catch { /* starting */ }
+    await sleep(150);
+  }
+  if (!up) throw new Error('temp node did not start');
+  ok('desktop node reports local filesystem access', (await req('/api/settings')).data.runtime.localFs === true);
+
+  const roots = await req('/api/local/roots');
+  ok('roots lists special folders and drives', roots.status === 200 && roots.data.home
+    && Array.isArray(roots.data.roots) && roots.data.roots.length >= 1, JSON.stringify(roots.data.home));
+
+  const list = await req(`/api/local/list?path=${enc(FSROOT)}`);
+  const names = (list.data.items || []).map((i) => i.name);
+  ok('lists any local directory', list.status === 200 && names.includes('a.txt') && names.includes('sub'), JSON.stringify(names));
+  const fileList = await req(`/api/local/list?path=${enc(path.join(FSROOT, 'a.txt'))}`);
+  ok('rejects listing a file as a directory', fileList.status === 400, String(fileList.status));
+
+  const up1 = await fetch(`${BASE}/api/local/upload?dir=${enc(FSROOT)}&name=${enc('uploaded.txt')}`, {
+    method: 'PUT', headers: { Authorization: AUTH }, body: 'uploaded\n',
+  });
+  ok('upload to a local directory', up1.status === 200 && fs.readFileSync(path.join(FSROOT, 'uploaded.txt'), 'utf8') === 'uploaded\n', String(up1.status));
+
+  const pv = await fetch(`${BASE}/api/local/preview?path=${enc(path.join(FSROOT, 'uploaded.txt'))}`, { headers: { Authorization: AUTH } });
+  const pvText = await pv.text();
+  ok('local preview keeps text inline', pv.status === 200 && /text\/plain/.test(pv.headers.get('content-type') || '') && pvText === 'uploaded\n', pv.headers.get('content-type'));
+
+  // conflict policy applies to local uploads
+  await req('/api/settings', { method: 'PATCH', body: { transfer: { conflict: 'skip' } } });
+  const skipUp = await fetch(`${BASE}/api/local/upload?dir=${enc(FSROOT)}&name=${enc('a.txt')}`, {
+    method: 'PUT', headers: { Authorization: AUTH }, body: 'nope\n',
+  });
+  const skipJson = await skipUp.json();
+  ok('local upload honours skip', skipUp.status === 409 && skipJson.skipped === true, `${skipUp.status}`);
+  await req('/api/settings', { method: 'PATCH', body: { transfer: { conflict: 'rename' } } });
+  const renUp = await fetch(`${BASE}/api/local/upload?dir=${enc(FSROOT)}&name=${enc('a.txt')}`, {
+    method: 'PUT', headers: { Authorization: AUTH }, body: 'renamed\n',
+  });
+  const renJson = await renUp.json();
+  ok('local upload honours rename', renUp.status === 200 && renJson.path.endsWith('a (1).txt')
+    && fs.readFileSync(path.join(FSROOT, 'a (1).txt'), 'utf8') === 'renamed\n', JSON.stringify(renJson));
+
+  // server-side local <-> remote copies
+  const emb = await req('/api/connect', { method: 'POST', body: { embedded: true } });
+  const sid = emb.data?.session;
+  ok('embedded session for peer copies', emb.status === 200 && !!sid);
+  await req('/api/settings', { method: 'PATCH', body: { transfer: { conflict: 'overwrite' } } });
+
+  const toRemote = await req('/api/local/copy', {
+    method: 'POST',
+    body: { direction: 'upload', localPath: path.join(FSROOT, 'a.txt'), toSession: sid, toDir: '/' },
+  });
+  const remoteGet = await fetch(`${BASE}/api/download?path=${enc('/a.txt')}`, { headers: { Authorization: AUTH, 'x-dav-session': sid } });
+  ok('local file -> remote copy', toRemote.status === 200 && (await remoteGet.text()) === 'local-a\n', `${toRemote.status}`);
+
+  const dirToRemote = await req('/api/local/copy', {
+    method: 'POST',
+    body: { direction: 'upload', localPath: path.join(FSROOT, 'sub'), toSession: sid, toDir: '/' },
+  });
+  const remoteSub = await req('/api/list?path=%2Fsub', { headers: { 'x-dav-session': sid } });
+  ok('local directory -> remote tree', dirToRemote.status === 200 && (remoteSub.data.items || []).some((i) => i.name === 'b.txt'), JSON.stringify(remoteSub.data));
+
+  const newFs = path.join(TMP, 'downloads');
+  fs.mkdirSync(newFs, { recursive: true });
+  await fetch(`${BASE}/api/upload?dir=%2F&name=${enc(`${TAG}-remote.txt`)}`, {
+    method: 'PUT', headers: { Authorization: AUTH, 'x-dav-session': sid }, body: 'remote-file\n',
+  });
+  const toLocal = await req('/api/local/copy', {
+    method: 'POST',
+    body: { direction: 'download', fromSession: sid, fromPath: `/${TAG}-remote.txt`, toDir: newFs },
+  });
+  ok('remote file -> local copy', toLocal.status === 200 && fs.readFileSync(path.join(newFs, `${TAG}-remote.txt`), 'utf8') === 'remote-file\n', `${toLocal.status}`);
+  const treeToLocal = await req('/api/local/copy', {
+    method: 'POST',
+    body: { direction: 'download', fromSession: sid, fromPath: '/sub', toDir: newFs },
+  });
+  ok('remote directory -> local tree', treeToLocal.status === 200 && fs.readFileSync(path.join(newFs, 'sub', 'b.txt'), 'utf8') === 'local-b\n', `${treeToLocal.status}`);
+
+  // conflict on remote -> local
+  await req('/api/settings', { method: 'PATCH', body: { transfer: { conflict: 'skip' } } });
+  const skipDown = await req('/api/local/copy', {
+    method: 'POST',
+    body: { direction: 'download', fromSession: sid, fromPath: `/${TAG}-remote.txt`, toDir: newFs },
+  });
+  ok('remote -> local honours skip', skipDown.status === 200 && skipDown.data.skipped === true, JSON.stringify(skipDown.data));
+  await req('/api/settings', { method: 'PATCH', body: { transfer: { conflict: 'rename' } } });
+  const renDown = await req('/api/local/copy', {
+    method: 'POST',
+    body: { direction: 'download', fromSession: sid, fromPath: `/${TAG}-remote.txt`, toDir: newFs },
+  });
+  ok('remote -> local honours rename', renDown.status === 200 && renDown.data.path.endsWith(`${TAG}-remote (1).txt`), JSON.stringify(renDown.data));
+} finally {
+  try { node?.kill(); } catch { /* ignore */ }
+  await sleep(300);
+  fs.rmSync(TMP, { recursive: true, force: true });
+}
+
+const pass = results.filter((r) => r.pass).length;
+console.log(`\n${pass}/${results.length} local-fs checks passed`);
+if (pass !== results.length) {
+  for (const r of results.filter((x) => !x.pass)) console.log(` - ${r.name}: ${r.detail}`);
+  process.exitCode = 1;
+}
