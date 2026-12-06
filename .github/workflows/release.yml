@@ -32,23 +32,35 @@ jobs:
       - name: Read version and stop if already released
         id: meta
         shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          $ErrorActionPreference = 'Stop'
           $rootVersion = (Get-Content package.json -Raw | ConvertFrom-Json).version
           $desktopVersion = (Get-Content desktop/package.json -Raw | ConvertFrom-Json).version
           $confVersion = (Get-Content desktop/src-tauri/tauri.conf.json -Raw | ConvertFrom-Json).version
+          Write-Host "versions: root=$rootVersion desktop=$desktopVersion tauri=$confVersion"
           if ($rootVersion -ne $desktopVersion -or $rootVersion -ne $confVersion) {
             throw "version mismatch: root=$rootVersion desktop=$desktopVersion tauri=$confVersion"
           }
-          "version=$rootVersion" >> $env:GITHUB_OUTPUT
-          gh release view "v$rootVersion" *> $null
-          if ($LASTEXITCODE -eq 0) {
-            "exists=true" >> $env:GITHUB_OUTPUT
-            Write-Host "Release v$rootVersion already exists; skipping build."
-          } else {
-            "exists=false" >> $env:GITHUB_OUTPUT
+          $headers = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept        = 'application/vnd.github+json'
+            'User-Agent'  = 'davx-ci'
           }
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          $repo = '${{ github.repository }}'
+          $exists = $false
+          try {
+            $rel = Invoke-RestMethod -Method Get -Uri "https://api.github.com/repos/$repo/releases/tags/v$rootVersion" -Headers $headers
+            $exists = $true
+            Write-Host "release v$rootVersion already exists: $($rel.html_url)"
+          } catch {
+            $code = [int]$_.Exception.Response.StatusCode
+            if ($code -ne 404) { throw }
+            Write-Host "release v$rootVersion not found; will build."
+          }
+          "version=$rootVersion" >> $env:GITHUB_OUTPUT
+          "exists=$($exists.ToString().ToLower())" >> $env:GITHUB_OUTPUT
 
       - name: Install app dependencies
         if: steps.meta.outputs.exists == 'false'
@@ -70,10 +82,11 @@ jobs:
 
       - name: Package portable zip and manifest
         if: steps.meta.outputs.exists == 'false'
+        id: package
         shell: pwsh
         run: |
-          $version = "${{ steps.meta.outputs.version }}"
-          $tag = "v$version"
+          $ErrorActionPreference = 'Stop'
+          $version = '${{ steps.meta.outputs.version }}'
           $stage = Join-Path $env:RUNNER_TEMP "DavX-$version-win64"
           New-Item -ItemType Directory -Path $stage -Force | Out-Null
           Copy-Item "desktop/src-tauri/target/release/davx-desktop.exe" $stage
@@ -84,9 +97,10 @@ jobs:
           Copy-Item (Get-Command node).Source (Join-Path $stage "node.exe")
 
           $zipName = "DavX-$version-win64.zip"
+          if (Test-Path $zipName) { Remove-Item $zipName -Force }
           Compress-Archive -Path (Join-Path $stage '*') -DestinationPath $zipName -CompressionLevel Optimal
           $sha = (Get-FileHash $zipName -Algorithm SHA256).Hash.ToLower()
-          $url = "https://github.com/${{ github.repository }}/releases/download/$tag/$zipName"
+          $url = "https://github.com/${{ github.repository }}/releases/download/v$version/$zipName"
           $manifest = [ordered]@{
             version = $version
             notes   = "便携版：解压后运行 davx-desktop.exe。设置 → 关于 可检查更新；新版本会静默下载并在下次启动时安装。"
@@ -95,22 +109,44 @@ jobs:
           }
           $json = $manifest | ConvertTo-Json -Depth 3
           [IO.File]::WriteAllText((Join-Path $PWD "latest.json"), $json, (New-Object Text.UTF8Encoding($false)))
-          "tag=$tag" >> $env:GITHUB_OUTPUT
-          "zip=$zipName" >> $env:GITHUB_OUTPUT
-          "sha=$sha" >> $env:GITHUB_OUTPUT
-        id: package
+          Write-Host "package $zipName sha256=$sha bytes=$((Get-Item $zipName).Length)"
 
       - name: Publish GitHub release
         if: steps.meta.outputs.exists == 'false'
         shell: pwsh
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          $tag = "v${{ steps.meta.outputs.version }}"
-          gh release create $tag `
-            "DavX-${{ steps.meta.outputs.version }}-win64.zip" `
-            "latest.json" `
-            --repo "${{ github.repository }}" `
-            --title "DavX $tag" `
-            --notes-file ".github/release-notes.md" `
-            --latest
+          $ErrorActionPreference = 'Stop'
+          $version = '${{ steps.meta.outputs.version }}'
+          $tag = "v$version"
+          $repo = '${{ github.repository }}'
+          $headers = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept        = 'application/vnd.github+json'
+            'User-Agent'  = 'davx-ci'
+          }
+          $payload = [ordered]@{
+            tag_name   = $tag
+            name       = "DavX $tag"
+            body       = (Get-Content ".github/release-notes.md" -Raw)
+            draft      = $false
+            prerelease = $false
+            latest     = $true
+          } | ConvertTo-Json
+          $release = Invoke-RestMethod -Method Post `
+            -Uri "https://api.github.com/repos/$repo/releases" `
+            -Headers $headers `
+            -ContentType 'application/json; charset=utf-8' `
+            -Body ([Text.Encoding]::UTF8.GetBytes($payload))
+          Write-Host "created release $($release.html_url) id=$($release.id)"
+
+          foreach ($file in @("DavX-$version-win64.zip", "latest.json")) {
+            $name = Split-Path $file -Leaf
+            $upload = Invoke-RestMethod -Method Post `
+              -Uri "https://uploads.github.com/repos/$repo/releases/$($release.id)/assets?name=$name" `
+              -Headers $headers `
+              -ContentType 'application/octet-stream' `
+              -InFile (Join-Path $PWD $file)
+            Write-Host "uploaded $name ($($upload.size) bytes)"
+          }
