@@ -2,7 +2,7 @@
 
 - 日期：2026-12-06
 - 环境：Windows 11 x64 / Node v24.22.1 / Rust 1.99 / VS BuildTools 18 / WebView2 158 / Tauri CLI 2.13
-- 结论：**264/264 PASS**（WebDAV 协议 28 + 控制面 API 32 + 设置 API 25 + 本机文件 15 + 远端本机文件通道 19 + 多账户权限 33 + 浏览器双节点 UI 34 + Windows 桌面客户端 41 + 重启链路 6 + 自动更新 31），页面无 console error；另有安装包更新真机演练（0.3.1 验证中）
+- 结论：**264/264 PASS**（WebDAV 协议 28 + 控制面 API 32 + 设置 API 25 + 本机文件 15 + 远端本机文件通道 19 + 多账户权限 33 + 浏览器双节点 UI 34 + Windows 桌面客户端 41 + 重启链路 6 + 自动更新 31），页面无 console error；另有安装包安装/通知/更新真机演练通过
 - 端口说明：本机 8787 被 FileDrop 占用，浏览器节点使用 **8790**；未终止该进程
 
 ## 本轮架构变更
@@ -87,7 +87,12 @@ npm run update                                   # 31 项更新：直连清单 +
 - 安装方式改为 **NSIS 安装包**（`bundle.targets=["nsis"]`，`installMode=currentUser`），安装目录在 `%LOCALAPPDATA%` 下，无需管理员；安装包内置 `node.exe`、`server/`、`public/`、`node_modules/` 与 `package.json`。
 - 安装器会给开始菜单/桌面快捷方式写入 `System.AppUserModel.ID=com.davx.desktop`；通知插件使用同一 identifier，因此安装后 Windows 通知显示 **DavX**。此前便携/开发运行没有注册应用身份，Windows 将其归到 **Windows PowerShell**，这是 Tauri 通知在未安装场景下的已知行为。
 - 更新改为下载 **同一个 setup.exe**：Node 写入 `pending-update.exe`，下次启动时 Tauri 壳启动隐藏助手等待旧进程退出 → `setup.exe /S` 静默安装 → 启动新版。当前用户安装目录可写，不需要 UAC。
-- 安装包真机演练：*（在 0.3.1 构建产物上执行：安装 → 启动 → 关闭到托盘 → 通知身份 → 写入 pending → 重启 → 静默安装）*。
+- 真机结果（0.3.1 官方 setup，27,090,950 字节，SHA-256 `21b478e9…d40204`，与 latest.json 一致）：
+  - 静默安装到 `%LOCALAPPDATA%\DavX`；`FileVersion/ProductName = DavX/0.3.1`；目录含 `davx-desktop.exe`、`node.exe`、`server/`、`public/`、`node_modules/`、`package.json`；开始菜单与桌面快捷方式已创建。
+  - 以安装目录的 `node.exe/server` 启动，配置使用 `%LOCALAPPDATA%\com.davx.desktop\config.json`，监听 `0.0.0.0:9966`，窗口 1120×720、托盘创建成功。
+  - 关闭窗口后进程仍存活（后台/托盘），通知截图应用名为 **DavX**（不再是 Windows PowerShell）。
+  - 更新演练：写入官方 setup 的 `pending-update.exe/json` → 重启安装版 → `update.log` 记录 `applying pending update v0.3.1` → 静默运行 setup → pending 清理 → 新版进程启动并重新拉起 Node。
+  - 安装版的 关于 → 检查更新 返回 `state=current, current=0.3.1, latest=0.3.1`，GitHub API + 系统代理链路正常。
 
 ## WebDAV 协议断言（28/28 PASS）
 

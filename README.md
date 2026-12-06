@@ -271,7 +271,7 @@ npm run update                                   # 31 项更新：版本比较�
 DAVX_BASE=http://127.0.0.1:8790 npm run test:ui  # 34 项浏览器端到端，会自行拉起第二台 davx 节点
 cd desktop && node verify.mjs && node restart-test.mjs  # 41 + 6 项桌面/重启验收（隔离数据目录，含托盘）
 
-合计 264 项自动化断言；另有安装包「下载安装包 → 写入 pending → 启动 → 哈希校验 → 静默安装 → 重启」的真机演练（见 `docs/TEST-REPORT.md`）。
+合计 264 项自动化断言；另有安装包「下载安装包 → 写入 pending → 启动 → 哈希校验 → 静默安装 → 重启」与安装后通知身份的真机演练（见 `docs/TEST-REPORT.md`）。
 ```
 
 `test:ui` 默认使用 `C:/Program Files/Google/Chrome/Application/chrome.exe`，可用 `CHROME_PATH` 指定；账号可用 `DAVX_USER` / `DAVX_PASS` 覆盖。Linux 旧脚本 `scripts/restart.sh`、`scripts/smoke.sh` 仍保留，但路径是 `/mnt/work` 且不含新功能断言。
