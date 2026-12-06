@@ -6,6 +6,10 @@
 - 安装后 Windows 通知显示 **DavX**（开发/便携运行才会显示 Windows PowerShell）。
 - 平台化打包：Windows 与 macOS 使用独立 Tauri 配置；macOS 资源内置 arm64 Node 与 server。
 
+## Android 安装（arm64）
+
+下载 `DavX-<version>-android-arm64.apk`，允许未知来源安装（Android 12+）。首次启动授予“所有文件访问”和通知权限；手机本身作为 davx 节点，内置 Node 服务与移动端单栏 UI。Android 首版手动更新。
+
 ## Windows 安装
 
 下载 `DavX-<version>-setup.exe`，双击安装（默认当前用户，无需管理员），从开始菜单/桌面启动。数据在 `%LOCALAPPDATA%\com.davx.desktop`，覆盖安装不丢失。

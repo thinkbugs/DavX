@@ -419,7 +419,7 @@ export function createSettings({ projectRoot }) {
     return {
       desktop,
       supervised,
-      platform: process.platform,
+      platform: process.env.DAVX_PLATFORM || process.platform,
       version,
       configPath: CONFIG_PATH,
       logDir: configDir,

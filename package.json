@@ -20,6 +20,6 @@
   "dependencies": {
     "express": "^4.19.2",
     "fast-xml-parser": "^4.4.1",
-    "undici": "^7.16.0"
+    "undici": "^6.21.3"
   }
 }

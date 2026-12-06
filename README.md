@@ -180,6 +180,17 @@ npx tauri build                   # 输出 src-tauri/target/release/bundle/nsis/
 - 发布由 `.github/workflows/release.yml` 完成：读取三处版本（必须一致）→ 生成图标 → 复制 `node.exe` 资源 → `tauri build`（NSIS）→ 收集安装包 → 计算 SHA-256 → 写 `latest.json` → GitHub REST API 创建 Release 并上传安装包与清单。已存在同版本 Release 时自动跳过。
 - 发新版：把三处版本号一起提升并推送到 `main`，工作流产出新的 setup；旧客户端下次检查即可更新。
 
+## Android 客户端（手机节点，arm64）
+
+- 同一 Release 提供 `DavX-<version>-android-arm64.apk`；本机构建产物在 `dist/`。Android 12+、arm64，侧载安装。
+- **手机本身是 davx 节点**：内置 nodejs-mobile 18.20.4 + 现有 server/public；手机存储可作为本机面板（需授予“所有文件访问”）。
+- 移动端单栏 UI：本机/远端切换、底部发送/接收、上传（系统文件选择器）、全屏设置。
+- 前台服务常驻：切后台/锁屏后节点与传输继续；通知栏可「停止」。
+- 数据在应用私有目录；首次启动授予“所有文件访问”和通知权限。
+- **让 PC 访问手机节点**：设置 → 网络 选「局域网 (0.0.0.0)」+ 固定端口，设置强密码；从通知栏「停止」后重开 App；PC 连接 `http://<手机IP>:<端口>/dav/`。默认仅监听 127.0.0.1。
+- 构建：`bash android/build.sh`（需 Android SDK/NDK 27.1、JDK 17、nodejs-mobile 18.20.4；脚本在 ASCII 临时目录编译）；签名密钥默认生成在 `android/davx.keystore`，请保留以支持覆盖安装。
+- 限制：首版仅 arm64；无 Android 自动更新；`MANAGE_EXTERNAL_STORAGE` 不适合上架 Google Play。
+
 ## macOS 客户端（Apple Silicon）
 
 - 同一 Release 附带 `DavX-<version>-macos-arm64.dmg`（Apple Silicon，由 GitHub Actions 的 macOS 14 runner 构建），与 Windows 安装包并列发布。

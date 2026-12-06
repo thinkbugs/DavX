@@ -10,6 +10,10 @@
 <div class="app">
   <header class="topbar">
     <h1 class="brand">DavX <small>文件传输</small></h1>
+    <div class="mobile-switch" id="mobileSwitch" role="tablist" aria-label="切换本机与远端">
+      <button type="button" role="tab" data-side="local" class="active">本机</button>
+      <button type="button" role="tab" data-side="remote">远端</button>
+    </div>
     <div class="topbar-right">
       <span class="server-name" id="serverName">未连接</span>
       <button class="btn" id="btnSettings">
@@ -36,6 +40,7 @@
           </div>
           <label class="role" id="localRole">节点存储</label>
           <input class="filter" id="filterLocal" placeholder="筛选名称..." />
+          <button type="button" class="btn sm pane-upload" data-upload="local" title="上传文件到本机当前目录">上传</button>
         </div>
       </div>
 
@@ -88,6 +93,7 @@
           </div>
           <label class="role" id="remoteRole">远端存储</label>
           <input class="filter" id="filterRemote" placeholder="筛选名称..." />
+          <button type="button" class="btn sm pane-upload" data-upload="remote" title="上传文件到远端当前目录">上传</button>
         </div>
       </div>
 
@@ -170,6 +176,7 @@
       </nav>
       <div class="settings-content">
         <section class="settings-sec" data-sec="general">
+          <p class="settings-note" id="androidRestartNote" hidden>Android：修改监听/端口/账户/存储后，请在通知栏点「停止」，再重新打开 DavX 生效。</p>
           <h4>外观</h4>
           <div class="card">
             <label class="field"><span class="field-label">主题</span><span class="field-control">
@@ -362,5 +369,7 @@
 <div class="toast" id="toast"></div>
 <div class="restart-mask" id="restartMask" hidden><div class="restart-box"><span class="spinner"></span>正在重启客户端…</div></div>
 <script type="module" src="./app.js"></script>
+<input type="file" id="uploadLocalInput" multiple hidden />
+<input type="file" id="uploadRemoteInput" multiple hidden />
 </body>
 </html>

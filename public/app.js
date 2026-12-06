@@ -903,6 +903,7 @@ function populateSettings() {
   $('startupNote').hidden = !win;
   $('updatePlatformNote').hidden = win;
   $('updateWinNote').hidden = !win;
+  $('androidRestartNote').hidden = (r.platform || '') !== 'android';
   $('setTheme').value = s.ui.theme;
   $('setAuth').checked = !!s.server.auth;
   $('setRemoteFiles').checked = !!s.security?.allowRemoteFiles;
@@ -1529,6 +1530,7 @@ $('connectForm').addEventListener('submit', async (e) => {
     const username = fd.get('username') || '';
     await doConnect(baseUrl, username, fd.get('password') || '');
     $('dlgConnect').close();
+    if (window.matchMedia('(max-width: 720px)').matches) setMobileSide('remote');
     if ($('connectRemember').checked) await rememberRemote(baseUrl, username);
   } catch (err) {
     $('connectErr').textContent = err.message;
@@ -1544,6 +1546,28 @@ if (new URLSearchParams(location.search).has('_davx_token')) {
 }
 
 // boot
+function setMobileSide(side) {
+  const s = side === 'remote' ? 'remote' : 'local';
+  document.body.classList.toggle('mobile-local', s === 'local');
+  document.body.classList.toggle('mobile-remote', s === 'remote');
+  for (const b of document.querySelectorAll('#mobileSwitch button')) b.classList.toggle('active', b.dataset.side === s);
+}
+$('mobileSwitch')?.addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-side]');
+  if (b) setMobileSide(b.dataset.side);
+});
+for (const side of ['local', 'remote']) {
+  const input = $(`upload${side === 'local' ? 'Local' : 'Remote'}Input`);
+  document.querySelectorAll(`[data-upload="${side}"]`).forEach((b) => {
+    b.onclick = () => input.click();
+  });
+  input.onchange = () => {
+    const files = [...input.files];
+    input.value = '';
+    if (files.length) runTransfer(() => uploadFiles(files, side));
+  };
+}
+setMobileSide('local');
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 window.scrollTo(0, 0);
 renderTasks();

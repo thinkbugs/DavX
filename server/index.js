@@ -1,4 +1,5 @@
 import express from 'express';
+import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -10,6 +11,7 @@ import { createLocalRouter } from './local-fs.js';
 import { createFsDavRouter } from './fs-dav.js';
 import { safePreviewType } from './mime.js';
 import { createUpdater } from './update.js';
+import { fetch as httpFetch } from 'undici';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.join(__dirname, '..');
@@ -21,7 +23,7 @@ const updater = createUpdater({
   dataDir: path.dirname(settings.configPath),
   currentVersion: settings.meta().version,
   desktop: settings.desktop,
-  platform: process.platform,
+  platform: process.env.DAVX_PLATFORM || process.platform,
 });
 const RUNTIME = settings.runtimeServer();
 const DAV_ROOT = RUNTIME.root;
@@ -188,7 +190,7 @@ app.post('/api/connect', async (req, res, next) => {
         if (client.username) {
           headers.Authorization = 'Basic ' + Buffer.from(`${client.username}:${client.password}`).toString('base64');
         }
-        const p = await fetch(filesUrl, { method: 'OPTIONS', headers, signal: AbortSignal.timeout(2500) });
+        const p = await httpFetch(filesUrl, { method: 'OPTIONS', headers, signal: AbortSignal.timeout(2500) });
         filesSupported = p.headers.get('x-davx-files') === '1';
         if (filesSupported && p.ok) {
           const fc = new DavClient({ baseUrl: filesUrl, username: client.username || '', password: client.password || '' });
@@ -555,4 +557,7 @@ httpServer = app.listen(PORT, HOST, () => {
   console.log(`davx listening on http://${HOST}:${actualPort}`);
   console.log(`embedded WebDAV: ${DAV_ROOT} -> http://${loopbackHost()}:${actualPort}/dav/ (${DAV_AUTH ? `${DAV_USER}/***` : 'no auth'})`);
   console.log(`settings: ${settings.configPath}${settings.desktop ? ' (desktop)' : ''}`);
+  if (process.env.DAVX_PORT_FILE) {
+    try { fs.writeFileSync(process.env.DAVX_PORT_FILE, String(actualPort)); } catch { /* ignore */ }
+  }
 });

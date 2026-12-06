@@ -139,6 +139,17 @@ async function mirrorRemoteToLocal(client, remoteDir, localDir, depth = 0) {
 function rootsInfo() {
   const home = os.homedir();
   const roots = [];
+  if (process.platform === 'android' || process.env.DAVX_ANDROID === '1') {
+    const shared = '/storage/emulated/0';
+    if (fs.existsSync(shared)) roots.push({ label: '手机存储', path: shared });
+    for (const [label, sub] of [['下载', 'Download'], ['文档', 'Documents'], ['图片', 'Pictures'], ['相机', 'DCIM']]) {
+      const p = path.join(shared, sub);
+      if (fs.existsSync(p)) roots.push({ label, path: p });
+    }
+    if (process.env.DAVX_ANDROID_FILES && fs.existsSync(process.env.DAVX_ANDROID_FILES)) {
+      roots.push({ label: '应用文件', path: process.env.DAVX_ANDROID_FILES });
+    }
+  }
   if (process.platform === 'win32') {
     for (let c = 65; c <= 90; c++) {
       const drive = `${String.fromCharCode(c)}:\\`;
