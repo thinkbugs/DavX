@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "davx desktop window",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

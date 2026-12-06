@@ -1,0 +1,116 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  portable:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: desktop/src-tauri -> target
+
+      - name: Read version and stop if already released
+        id: meta
+        shell: pwsh
+        run: |
+          $rootVersion = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          $desktopVersion = (Get-Content desktop/package.json -Raw | ConvertFrom-Json).version
+          $confVersion = (Get-Content desktop/src-tauri/tauri.conf.json -Raw | ConvertFrom-Json).version
+          if ($rootVersion -ne $desktopVersion -or $rootVersion -ne $confVersion) {
+            throw "version mismatch: root=$rootVersion desktop=$desktopVersion tauri=$confVersion"
+          }
+          "version=$rootVersion" >> $env:GITHUB_OUTPUT
+          gh release view "v$rootVersion" *> $null
+          if ($LASTEXITCODE -eq 0) {
+            "exists=true" >> $env:GITHUB_OUTPUT
+            Write-Host "Release v$rootVersion already exists; skipping build."
+          } else {
+            "exists=false" >> $env:GITHUB_OUTPUT
+          }
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Install app dependencies
+        if: steps.meta.outputs.exists == 'false'
+        run: npm ci --omit=dev --no-audit --no-fund
+
+      - name: Install desktop build tooling
+        if: steps.meta.outputs.exists == 'false'
+        run: npm ci --prefix desktop --no-audit --no-fund
+
+      - name: Generate icons
+        if: steps.meta.outputs.exists == 'false'
+        working-directory: desktop
+        run: npx tauri icon app-icon.svg
+
+      - name: Build portable exe
+        if: steps.meta.outputs.exists == 'false'
+        working-directory: desktop
+        run: npx tauri build --no-bundle
+
+      - name: Package portable zip and manifest
+        if: steps.meta.outputs.exists == 'false'
+        shell: pwsh
+        run: |
+          $version = "${{ steps.meta.outputs.version }}"
+          $tag = "v$version"
+          $stage = Join-Path $env:RUNNER_TEMP "DavX-$version-win64"
+          New-Item -ItemType Directory -Path $stage -Force | Out-Null
+          Copy-Item "desktop/src-tauri/target/release/davx-desktop.exe" $stage
+          Copy-Item "package.json" $stage
+          Copy-Item "server" $stage -Recurse
+          Copy-Item "public" $stage -Recurse
+          Copy-Item "node_modules" $stage -Recurse
+          Copy-Item (Get-Command node).Source (Join-Path $stage "node.exe")
+
+          $zipName = "DavX-$version-win64.zip"
+          Compress-Archive -Path (Join-Path $stage '*') -DestinationPath $zipName -CompressionLevel Optimal
+          $sha = (Get-FileHash $zipName -Algorithm SHA256).Hash.ToLower()
+          $url = "https://github.com/${{ github.repository }}/releases/download/$tag/$zipName"
+          $manifest = [ordered]@{
+            version = $version
+            notes   = "便携版：解压后运行 davx-desktop.exe。设置 → 关于 可检查更新；新版本会静默下载并在下次启动时安装。"
+            url     = $url
+            sha256  = $sha
+          }
+          $json = $manifest | ConvertTo-Json -Depth 3
+          [IO.File]::WriteAllText((Join-Path $PWD "latest.json"), $json, (New-Object Text.UTF8Encoding($false)))
+          "tag=$tag" >> $env:GITHUB_OUTPUT
+          "zip=$zipName" >> $env:GITHUB_OUTPUT
+          "sha=$sha" >> $env:GITHUB_OUTPUT
+        id: package
+
+      - name: Publish GitHub release
+        if: steps.meta.outputs.exists == 'false'
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $tag = "v${{ steps.meta.outputs.version }}"
+          gh release create $tag `
+            "DavX-${{ steps.meta.outputs.version }}-win64.zip" `
+            "latest.json" `
+            --repo "${{ github.repository }}" `
+            --title "DavX $tag" `
+            --notes-file ".github/release-notes.md" `
+            --latest

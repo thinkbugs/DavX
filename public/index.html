@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>文件传输 · davx</title>
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <h1>文件传输</h1>
+    <div class="topbar-right">
+      <span class="server-name" id="serverName">未连接</span>
+      <button class="btn" id="btnSettings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.14 12.94a7.07 7.07 0 0 0 0-1.88l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.61-.22l-2.39.96a7.3 7.3 0 0 0-1.62-.94l-.36-2.54a.5.5 0 0 0-.5-.42h-3.84a.5.5 0 0 0-.5.42l-.36 2.54a7.3 7.3 0 0 0-1.62.94l-2.39-.96a.5.5 0 0 0-.61.22L2.71 8.84a.5.5 0 0 0 .12.64l2.03 1.58a7.07 7.07 0 0 0 0 1.88L2.83 14.52a.5.5 0 0 0-.12.64l1.92 3.32a.5.5 0 0 0 .61.22l2.39-.96a7.3 7.3 0 0 0 1.62.94l.36 2.54a.5.5 0 0 0 .5.42h3.84a.5.5 0 0 0 .5-.42l.36-2.54a7.3 7.3 0 0 0 1.62-.94l2.39.96a.5.5 0 0 0 .61-.22l1.92-3.32a.5.5 0 0 0-.12-.64ZM12 15.52A3.52 3.52 0 1 1 15.52 12 3.52 3.52 0 0 1 12 15.52Z"/></svg>
+        设置
+      </button>
+      <button class="btn" id="btnConnect">连接远端</button>
+      <button class="btn" id="btnRefreshAll">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.65 6.35A7.95 7.95 0 0 0 12 4a8 8 0 1 0 7.73 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+        刷新目录
+      </button>
+    </div>
+  </header>
+
+  <main class="panes">
+    <!-- LOCAL ------------------------------------------------------------ -->
+    <section class="pane" id="paneLocal">
+      <div class="pane-head">
+        <h2>本机</h2>
+        <div class="pane-tools">
+          <div class="seg" id="localSource" hidden>
+            <button type="button" data-src="fs">本机文件</button>
+            <button type="button" data-src="node">节点存储</button>
+          </div>
+          <label class="role" id="localRole">节点存储</label>
+          <input class="filter" id="filterLocal" placeholder="筛选名称..." />
+        </div>
+      </div>
+
+      <div class="path-row">
+        <select class="roots" id="localRoots" hidden title="选择磁盘或位置"></select>
+        <button class="icon-btn" id="localUp" title="上一级">
+          <svg viewBox="0 0 24 24"><path d="M12 5l7 7h-4v7h-6v-7H5l7-7z"/></svg>
+        </button>
+        <input class="path-input" id="localPath" value="/" placeholder="输入路径，按回车打开" />
+        <button class="icon-btn" id="localGo" title="打开路径">
+          <svg viewBox="0 0 24 24"><path d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-2z"/></svg>
+        </button>
+      </div>
+
+      <div class="table" id="tableLocal">
+        <div class="thead">
+          <span class="c-check"><input type="checkbox" id="checkAllLocal" /></span>
+          <button class="c-name sortable" data-sort="name" data-pane="local">名称 <i class="caret">^</i></button>
+          <button class="c-date sortable" data-sort="mtime" data-pane="local">修改日期</button>
+          <button class="c-size sortable" data-sort="size" data-pane="local">大小</button>
+        </div>
+        <div class="tbody" id="bodyLocal" tabindex="0"></div>
+      </div>
+      <div class="pane-foot"><span id="countLocal">0 项</span><span class="dav-hint" id="localDavHint"></span></div>
+    </section>
+
+    <div class="transfer-rail">
+      <div class="rail-item">
+        <button type="button" class="transfer-btn" id="sendRight" title="发送到远端" aria-label="发送到远端" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+        </button>
+        <span class="rail-label" id="sendRightLabel">发送</span>
+      </div>
+      <div class="rail-item">
+        <button type="button" class="transfer-btn" id="sendLeft" title="下载到本机" aria-label="下载到本机" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20l1.41-1.41L7.83 13H20v-2H7.83l5.58-5.59L12 4l-8 8z"/></svg>
+        </button>
+        <span class="rail-label" id="sendLeftLabel">接收</span>
+      </div>
+    </div>
+
+    <!-- REMOTE ----------------------------------------------------------- -->
+    <section class="pane" id="paneRemote">
+      <div class="pane-head">
+        <h2>远端</h2>
+        <div class="pane-tools">
+          <div class="seg" id="remoteSource" hidden>
+            <button type="button" data-src="store">远端存储</button>
+            <button type="button" data-src="files">远端文件</button>
+          </div>
+          <label class="role" id="remoteRole">远端存储</label>
+          <input class="filter" id="filterRemote" placeholder="筛选名称..." />
+        </div>
+      </div>
+
+      <div class="path-row">
+        <button class="icon-btn" id="remoteUp" title="上一级">
+          <svg viewBox="0 0 24 24"><path d="M12 5l7 7h-4v7h-6v-7H5l7-7z"/></svg>
+        </button>
+        <input class="path-input" id="remotePath" placeholder="输入路径，按回车打开" />
+        <button class="icon-btn" id="remoteGo" title="打开路径">
+          <svg viewBox="0 0 24 24"><path d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-2z"/></svg>
+        </button>
+      </div>
+
+      <div class="table" id="tableRemote">
+        <div class="thead">
+          <span class="c-check"><input type="checkbox" id="checkAllRemote" /></span>
+          <button class="c-name sortable" data-sort="name" data-pane="remote">名称 <i class="caret">^</i></button>
+          <button class="c-date sortable" data-sort="mtime" data-pane="remote">修改日期</button>
+          <button class="c-size sortable" data-sort="size" data-pane="remote">大小</button>
+        </div>
+        <div class="tbody" id="bodyRemote" tabindex="0"></div>
+      </div>
+      <div class="pane-foot"><span id="countRemote">目录不可用</span></div>
+    </section>
+  </main>
+
+  <section class="tasks">
+    <button class="tasks-toggle" id="tasksToggle" aria-expanded="false">
+      <svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6z"/></svg>
+      传输任务
+      <span class="tasks-summary" id="tasksSummary">· 暂无任务</span>
+    </button>
+    <div class="tasks-body" id="tasksBody"></div>
+  </section>
+</div>
+
+<!-- connect dialog -->
+<dialog class="dialog" id="dlgConnect">
+  <form method="dialog" id="connectForm">
+    <h3>连接远端 WebDAV</h3>
+    <label id="connectPresetWrap" hidden>已保存的地址
+      <select id="connectPreset"></select>
+    </label>
+    <label>服务器地址
+      <input name="baseUrl" placeholder="https://dav.example.com/remote.php/dav/files/me/" required />
+    </label>
+    <div class="row2">
+      <label>用户名 <input name="username" autocomplete="username" /></label>
+      <label>密码 <input name="password" type="password" autocomplete="current-password" /></label>
+    </div>
+    <p class="tip">可填另一台 davx 的地址，例如 <code>http://192.168.1.20:8790/dav/</code>。凭据只保存在服务端内存中，不会写进浏览器存储。</p>
+    <label class="check-row"><input type="checkbox" id="connectRemember" /> 记住此地址（只保存地址与用户名，不保存密码）</label>
+    <menu>
+      <button value="cancel" class="btn">取消</button>
+      <button value="ok" class="btn-primary" id="btnConnectSubmit">连接</button>
+    </menu>
+    <p class="err" id="connectErr"></p>
+  </form>
+</dialog>
+
+<!-- settings dialog -->
+<dialog class="dialog settings" id="dlgSettings">
+  <div class="settings-shell">
+    <header class="settings-head">
+      <h3>设置</h3>
+      <button type="button" class="icon-btn" id="settingsClose" title="关闭">
+        <svg viewBox="0 0 24 24"><path d="M6.4 5 5 6.4 10.6 12 5 17.6 6.4 19l5.6-5.6 5.6 5.6 1.4-1.4L13.4 12 19 6.4 17.6 5 12 10.6z"/></svg>
+      </button>
+    </header>
+    <div class="settings-main">
+      <nav class="settings-nav" id="settingsNav">
+        <button type="button" data-sec="general" class="active">常规</button>
+        <button type="button" data-sec="network">网络与端口</button>
+        <button type="button" data-sec="account">账户</button>
+        <button type="button" data-sec="members">成员账户</button>
+        <button type="button" data-sec="storage">存储</button>
+        <button type="button" data-sec="remotes">远端地址簿</button>
+        <button type="button" data-sec="transfer">传输</button>
+        <button type="button" data-sec="about">关于</button>
+      </nav>
+      <div class="settings-content">
+        <section class="settings-sec" data-sec="general">
+          <h4>外观</h4>
+          <div class="card">
+            <label class="field"><span class="field-label">主题</span><span class="field-control">
+              <select id="setTheme">
+                <option value="system">跟随系统</option>
+                <option value="light">浅色</option>
+                <option value="dark">深色</option>
+              </select>
+            </span></label>
+          </div>
+          <h4>启动</h4>
+          <div class="card desktop-only">
+            <label class="switch-row"><span><strong>开机自启</strong><small>登录 Windows 后自动启动 davx</small></span><input type="checkbox" id="setAutostart" class="switch" /></label>
+            <label class="switch-row"><span><strong>自启时最小化</strong><small>仅通过开机自启启动时生效</small></span><input type="checkbox" id="setStartMin" class="switch" /></label>
+          </div>
+          <p class="settings-note desktop-only">自启命令会写入当前用户的 Windows 启动项。</p>
+          <p class="settings-note" id="webOnlyNote" hidden>当前是网页节点：开机自启、最小化等桌面能力仅在 Windows 客户端中可用。</p>
+        </section>
+
+        <section class="settings-sec" data-sec="network" hidden>
+          <h4>监听</h4>
+          <div class="card">
+            <label class="field"><span class="field-label">监听地址</span><span class="field-control">
+              <select id="setHostMode">
+                <option value="local">仅本机 (127.0.0.1)</option>
+                <option value="lan">局域网 (0.0.0.0)</option>
+                <option value="custom">自定义 IP</option>
+              </select>
+            </span></label>
+            <label class="field" id="setHostCustomWrap" hidden><span class="field-label">自定义 IP</span><span class="field-control"><input id="setHostCustom" placeholder="192.168.1.20" /></span></label>
+            <label class="field"><span class="field-label">端口</span><span class="field-control">
+              <select id="setPortMode"><option value="auto">自动（每次启动随机）</option><option value="fixed">固定</option></select>
+              <input id="setPort" type="number" min="1024" max="65535" placeholder="8787" hidden />
+            </span></label>
+            <div class="runtime-line">当前运行：<span id="setRuntimeAddr">—</span></div>
+            <div class="runtime-line">WebDAV：<span id="setRuntimeDav">—</span> <button type="button" class="link-btn" id="setCopyDav">复制</button></div>
+          </div>
+          <p class="restart-hint">修改监听地址或端口后需要重启节点生效。</p>
+        </section>
+
+        <section class="settings-sec" data-sec="account" hidden>
+          <h4>节点账户</h4>
+          <div class="card">
+            <label class="switch-row"><span><strong>启用认证</strong><small>关闭后同网络任何人都可读写本节点</small></span><input type="checkbox" id="setAuth" class="switch" /></label>
+            <label class="switch-row"><span><strong>允许其他节点浏览本机文件</strong><small>开启后，拥有本节点账号的节点可通过 /files/ 浏览/读写整台电脑（默认关闭）</small></span><input type="checkbox" id="setRemoteFiles" class="switch" /></label>
+            <label class="field"><span class="field-label">用户名</span><span class="field-control"><input id="setUser" autocomplete="off" /></span></label>
+            <label class="field"><span class="field-label">密码</span><span class="field-control"><input id="setPass" type="password" autocomplete="new-password" placeholder="留空表示不修改" /></span></label>
+            <label class="field"><span class="field-label">确认密码</span><span class="field-control"><input id="setPass2" type="password" autocomplete="new-password" placeholder="再次输入新密码" /></span></label>
+            <div class="runtime-line">这组账号用于 WebDAV 客户端、网页登录与远端节点互连。</div>
+          </div>
+          <p class="restart-hint">修改账户后需要重启节点生效。</p>
+        </section>
+
+        <section class="settings-sec" data-sec="members" hidden>
+          <h4>成员账户与目录权限</h4>
+          <div class="card">
+            <div class="runtime-line">最多 20 个成员，每个成员有独立密码、授权目录与只读开关。</div>
+            <div class="runtime-line">所有者：<strong id="memberOwner">—</strong>（完全访问整台电脑，控制台仅所有者可用）。成员只能访问共享存储与下方授权的目录，不能进入设置/控制台。</div>
+            <div class="runtime-line" id="memberEmpty">还没有成员账户。</div>
+            <div class="remote-list" id="memberList"></div>
+          </div>
+          <div class="card">
+            <h5 id="memberFormTitle">添加成员</h5>
+            <label class="field"><span class="field-label">用户名</span><span class="field-control"><input id="memberUser" autocomplete="off" placeholder="例如：guest" /></span></label>
+            <label class="field"><span class="field-label">密码</span><span class="field-control"><input id="memberPass" type="password" autocomplete="new-password" placeholder="编辑时留空表示不修改" /></span></label>
+            <label class="field"><span class="field-label">确认密码</span><span class="field-control"><input id="memberPass2" type="password" autocomplete="new-password" placeholder="再次输入" /></span></label>
+            <label class="switch-row"><span><strong>只读</strong><small>只能浏览/下载；共享存储与授权目录都不能写入</small></span><input type="checkbox" id="memberReadonly" class="switch" /></label>
+            <div class="runtime-line">授权目录（远端「远端文件」里只出现这些目录）：</div>
+            <div class="remote-list" id="memberRoots"></div>
+            <label class="field"><span class="field-label">目录名称</span><span class="field-control"><input id="memberRootName" placeholder="留空则用目录名" /></span></label>
+            <label class="field"><span class="field-label">目录路径</span><span class="field-control"><input id="memberRootPath" placeholder="输入绝对路径，或点右侧「选择…」" /><button type="button" class="btn sm" id="memberRootPick">选择…</button></span></label>
+            <div class="runtime-line">示例路径：<code>D:\资料\共享</code>（需真实存在的绝对路径；可直接用「选择…」浏览本机目录）</div>
+            <div class="actions-row">
+              <button type="button" class="btn sm" id="memberRootAdd">添加目录</button>
+              <button type="button" class="btn-primary sm" id="memberSave">加入列表</button>
+              <button type="button" class="btn sm" id="memberReset">清空</button>
+            </div>
+            <div class="runtime-line">成员改动在点底部「保存」后生效；已连接的对端需要重新连接。</div>
+          </div>
+        </section>
+
+        <section class="settings-sec" data-sec="storage" hidden>
+          <h4>本机存储</h4>
+          <div class="card">
+            <label class="field" id="setShareWrap" hidden><span class="field-label">共享位置</span><span class="field-control">
+              <select id="setSharePick"><option value="">选择盘符或常用目录…</option></select>
+            </span></label>
+            <label class="field"><span class="field-label">目录</span><span class="field-control"><input id="setRoot" /></span></label>
+            <div class="actions-row">
+              <button type="button" class="btn sm" id="setOpenStore">打开目录</button>
+              <button type="button" class="btn sm" id="setOpenConfig">配置文件</button>
+              <button type="button" class="btn sm" id="setOpenLogs">日志目录</button>
+            </div>
+            <div class="runtime-line">这是节点通过 WebDAV 对外共享的存储；左侧「本机文件」浏览的是运行 davx 的这台电脑，两者互不影响。把这里设为整盘（如 <code>C:\</code>）后，远端节点可浏览该盘下的所有目录与文档。</div>
+            <div class="runtime-line">共享范围越大，拥有节点账号的远端可见/可写的内容越多，请配合强密码或仅在本机回环使用。</div>
+          </div>
+          <p class="restart-hint">修改存储目录后需要重启节点生效，已有文件不会被迁移。</p>
+        </section>
+
+        <section class="settings-sec" data-sec="remotes" hidden>
+          <h4>远端地址簿</h4>
+          <div class="card">
+            <div class="remote-list" id="remoteList"></div>
+          </div>
+          <div class="card">
+            <h5 id="remoteFormTitle">添加远端</h5>
+            <label class="field"><span class="field-label">名称</span><span class="field-control"><input id="remoteName" placeholder="例如：办公室节点" /></span></label>
+            <label class="field"><span class="field-label">地址</span><span class="field-control"><input id="remoteUrl" placeholder="http://192.168.1.20:8790/dav/" /></span></label>
+            <label class="field"><span class="field-label">用户名</span><span class="field-control"><input id="remoteUser" placeholder="davx" /></span></label>
+            <div class="actions-row">
+              <button type="button" class="btn-primary sm" id="remoteAdd">添加</button>
+              <button type="button" class="btn sm" id="remoteReset">清空</button>
+            </div>
+            <div class="runtime-line">只保存地址与用户名，不保存密码；连接时再输入。修改后点底部「保存」生效。</div>
+          </div>
+        </section>
+
+        <section class="settings-sec" data-sec="transfer" hidden>
+          <h4>传输</h4>
+          <div class="card">
+            <label class="field"><span class="field-label">同名冲突</span><span class="field-control">
+              <select id="setConflict">
+                <option value="overwrite">覆盖目标</option>
+                <option value="skip">跳过已存在</option>
+                <option value="rename">自动重命名</option>
+              </select>
+            </span></label>
+            <label class="field"><span class="field-label">并发任务</span><span class="field-control">
+              <select id="setConcurrency"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select>
+            </span></label>
+            <label class="switch-row"><span><strong>传输后自动刷新</strong><small>关闭后需要手动点「刷新目录」</small></span><input type="checkbox" id="setAutoRefresh" class="switch" /></label>
+          </div>
+          <p class="settings-note">冲突策略由服务端执行；并发数、自动刷新在保存后立即生效。</p>
+        </section>
+
+        <section class="settings-sec" data-sec="about" hidden>
+          <h4>关于</h4>
+          <div class="card about-grid">
+            <div><span>版本</span><strong id="aboutVersion">—</strong></div>
+            <div><span>运行模式</span><strong id="aboutMode">—</strong></div>
+            <div><span>运行地址</span><strong id="aboutAddr">—</strong></div>
+            <div><span>WebDAV</span><strong id="aboutDav">—</strong></div>
+            <div><span>配置文件</span><strong id="aboutConfig" class="path-text">—</strong></div>
+            <div><span>存储目录</span><strong id="aboutStore" class="path-text">—</strong></div>
+          </div>
+          <div class="card">
+            <div class="update-head"><strong>自动更新</strong><span id="updateState" class="update-state">—</span></div>
+            <div class="runtime-line">当前版本 <span id="updateCurrent">—</span> · 最新版本 <span id="updateLatest">—</span></div>
+            <p class="update-notes" id="updateNotes"></p>
+            <div class="actions-row"><button type="button" class="btn sm" id="updateCheck">检查更新</button></div>
+            <div class="runtime-line">新版本会在后台静默下载，下次启动客户端时自动安装。</div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <footer class="settings-foot">
+      <span class="settings-msg" id="settingsMsg"></span>
+      <div class="settings-actions">
+        <button type="button" class="btn" id="settingsRestart" hidden>立即重启</button>
+        <button type="button" class="btn" id="settingsCancel">取消</button>
+        <button type="button" class="btn-primary" id="settingsSave">保存</button>
+      </div>
+    </footer>
+  </div>
+</dialog>
+
+<dialog class="dialog picker" id="dlgFolderPick">
+  <div class="picker-shell">
+    <div class="picker-head">
+      <h3>选择授权目录</h3>
+      <button type="button" class="icon-btn" id="fsPickClose" title="关闭">
+        <svg viewBox="0 0 24 24"><path d="M6.4 5 5 6.4 10.6 12 5 17.6 6.4 19l5.6-5.6 5.6 5.6 1.4-1.4L13.4 12 19 6.4 17.6 5 12 10.6z"/></svg>
+      </button>
+    </div>
+    <div class="picker-tools">
+      <select id="fsPickRoots" class="roots"></select>
+      <button type="button" class="btn sm" id="fsPickUp">上一级</button>
+    </div>
+    <div class="picker-path"><input id="fsPickPath" placeholder="输入绝对路径，按回车打开" /></div>
+    <div class="remote-list picker-list" id="fsPickList"></div>
+    <div class="picker-foot">
+      <button type="button" class="btn-primary sm" id="fsPickChoose">选择此目录</button>
+      <button type="button" class="btn sm" id="fsPickCancel">取消</button>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast"></div>
+<div class="restart-mask" id="restartMask" hidden><div class="restart-box"><span class="spinner"></span>正在重启客户端…</div></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "davx",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Two-pane WebDAV file manager & transfer app",
+  "scripts": {
+    "start": "node server/index.js",
+    "mock": "node mock/webdav-server.js",
+    "dev": "node server/index.js",
+    "smoke": "node scripts/smoke.mjs",
+    "dav": "node scripts/dav-smoke.mjs",
+    "test:ui": "node scripts/ui-e2e.mjs",
+    "settings": "node scripts/settings-smoke.mjs",
+    "localfs": "node scripts/local-fs-smoke.mjs",
+    "peerfiles": "node scripts/peer-files-smoke.mjs",
+    "accounts": "node scripts/accounts-smoke.mjs",
+    "update": "node scripts/update-smoke.mjs"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "fast-xml-parser": "^4.4.1"
+  }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a93ff"/>
+      <stop offset="1" stop-color="#1e40af"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eaf1ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="224" fill="url(#bg)"/>
+  <rect x="140" y="250" width="300" height="524" rx="44" fill="url(#card)"/>
+  <rect x="584" y="250" width="300" height="524" rx="44" fill="url(#card)"/>
+  <rect x="176" y="302" width="228" height="34" rx="17" fill="#3b7cf6"/>
+  <rect x="176" y="372" width="228" height="24" rx="12" fill="#c9d8f7"/>
+  <rect x="176" y="424" width="180" height="24" rx="12" fill="#c9d8f7"/>
+  <rect x="176" y="476" width="204" height="24" rx="12" fill="#c9d8f7"/>
+  <rect x="176" y="528" width="160" height="24" rx="12" fill="#c9d8f7"/>
+  <rect x="620" y="302" width="228" height="34" rx="17" fill="#3b7cf6"/>
+  <rect x="620" y="372" width="228" height="24" rx="12" fill="#c9d8f7"/>
+  <rect x="620" y="424" width="180" height="24" rx="12" fill="#c9d8f7"/>
+  <rect x="620" y="476" width="204" height="24" rx="12" fill="#c9d8f7"/>
+  <rect x="620" y="528" width="160" height="24" rx="12" fill="#c9d8f7"/>
+  <path d="M456 404 h96 l-26 -26 M552 404 l-26 26" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M568 628 h-96 l26 -26 M472 628 l26 26" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

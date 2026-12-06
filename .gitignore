@@ -1,0 +1,11 @@
+node_modules/
+desktop/node_modules/
+desktop/src-tauri/target/
+desktop/src-tauri/gen/
+docs/*.png
+.davx-data/
+.davx-*/
+.mock-root/
+*.log
+*.zip
+.davx-config.json
